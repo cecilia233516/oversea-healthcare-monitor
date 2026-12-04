@@ -133,4 +133,4 @@ jobs:
             exit 0
           fi
           git commit -m 'chore: 补齐一代基础文件并生成二代页面'
-          git push origin mainorigin main
+          git push origin main
