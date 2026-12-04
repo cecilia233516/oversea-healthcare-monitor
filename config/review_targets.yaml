@@ -1,0 +1,99 @@
+# 患者口碑监测：只采集 Google Maps 上可核实的具体医院／院区。
+# 通过 SerpApi 接口访问，不在项目内直接抓取 Google 页面，也不绕过验证码或访问限制。
+# 使用前请确认 SerpApi 与数据来源平台的条款允许你的使用、保存和公开展示方式。
+version: 1
+
+settings:
+  language: en
+  timeout_seconds: 60
+  request_delay_seconds: 0.4
+  initial_pages: 2
+  max_daily_pages: 10
+  snapshot_retention_days: 120
+  review_retention_days: 180
+  max_stored_reviews: 2500
+  translate_reviews: true
+  translation_batch_size: 8
+
+# mode=group_only：集团／品牌本身没有单一地图评分，不伪造评分。
+# locations：每个地点必须有明确查询词及标题、地址校验词，避免同名错配。
+# 首次运行会缓存地点 data_id；更换 query 或校验词后会重新核验地点。
+targets:
+  - {entity: "IHH Healthcare", mode: group_only, note: "集团总部无单一患者评分；请查看其下属具体医院。"}
+  - entity: "Mount Elizabeth Hospital"
+    locations:
+      - {name: "Mount Elizabeth Hospital（Orchard）", query: "Mount Elizabeth Hospital Orchard Singapore", title: "mount elizabeth", address: "singapore", gl: "sg"}
+  - entity: "Parkway East Hospital"
+    locations:
+      - {name: "Parkway East Hospital", query: "Parkway East Hospital Singapore", title: "parkway east", address: "singapore", gl: "sg"}
+  - {entity: "Parkway Pantai", mode: group_only, note: "运营品牌无单一地图地点；不将任一分院评分冒充品牌评分。"}
+  - entity: "Pantai Hospitals"
+    locations:
+      - {name: "Pantai Hospital Kuala Lumpur", query: "Pantai Hospital Kuala Lumpur Malaysia", title: "pantai hospital kuala lumpur", address: "kuala lumpur", gl: "my"}
+  - entity: "Gleneagles Kuala Lumpur"
+    locations:
+      - {name: "Gleneagles Hospital Kuala Lumpur", query: "Gleneagles Hospital Kuala Lumpur Malaysia", title: "gleneagles", address: "kuala lumpur", gl: "my"}
+  - entity: "Subang Jaya Medical Centre"
+    locations:
+      - {name: "Subang Jaya Medical Centre", query: "Subang Jaya Medical Centre Malaysia", title: "subang jaya medical", address: "subang jaya", gl: "my"}
+  - entity: "Island Hospital"
+    locations:
+      - {name: "Island Hospital Penang", query: "Island Hospital Penang Malaysia", title: "island hospital", address: "penang", gl: "my"}
+  - entity: "Prince Court Medical Centre"
+    locations:
+      - {name: "Prince Court Medical Centre", query: "Prince Court Medical Centre Kuala Lumpur Malaysia", title: "prince court", address: "kuala lumpur", gl: "my"}
+  - entity: "Fortis Healthcare"
+    locations:
+      - {name: "Fortis Memorial Research Institute（Gurugram）", query: "Fortis Memorial Research Institute Gurugram India", title: "fortis memorial", address: "gurugram", gl: "in"}
+      - {name: "Fortis Escorts Heart Institute（New Delhi）", query: "Fortis Escorts Heart Institute New Delhi India", title: "fortis escorts", address: "new delhi", gl: "in"}
+  - entity: "Acibadem Healthcare Group"
+    locations:
+      - {name: "Acibadem Maslak Hospital（Istanbul）", query: "Acibadem Maslak Hospital Istanbul Turkey", title: "maslak", address: "istanbul", gl: "tr"}
+      - {name: "Acibadem Altunizade Hospital（Istanbul）", query: "Acibadem Altunizade Hospital Istanbul Turkey", title: "altunizade", address: "istanbul", gl: "tr"}
+  - entity: "Bumrungrad International Hospital"
+    locations:
+      - {name: "Bumrungrad International Hospital（Bangkok）", query: "Bumrungrad International Hospital Bangkok Thailand", title: "bumrungrad", address: "bangkok", gl: "th"}
+  - entity: "Samitivej Hospitals"
+    locations:
+      - {name: "Samitivej Sukhumvit Hospital（Bangkok）", query: "Samitivej Sukhumvit Hospital Bangkok Thailand", title: "samitivej sukhumvit", address: "bangkok", gl: "th"}
+  - entity: "Bangkok Hospital Group"
+    locations:
+      - {name: "Bangkok Hospital Headquarters", query: "Bangkok Hospital Headquarters Thailand", title: "bangkok hospital", address: "bangkok", gl: "th"}
+  - entity: "MedPark Hospital"
+    locations:
+      - {name: "MedPark Hospital（Bangkok）", query: "MedPark Hospital Bangkok Thailand", title: "medpark", address: "bangkok", gl: "th"}
+  - {entity: "BDMS (Bangkok Dusit Medical Services)", mode: group_only, note: "集团总部无单一患者评分；请查看 Bangkok Hospital、MedPark 等具体院区。"}
+  - entity: "Thonburi Hospital"
+    locations:
+      - {name: "Thonburi Hospital（Bangkok）", query: "Thonburi Hospital Bangkok Thailand", title: "thonburi hospital", address: "bangkok", gl: "th"}
+  - entity: "Praram 9 Hospital"
+    locations:
+      - {name: "Praram 9 Hospital（Bangkok）", query: "Praram 9 Hospital Bangkok Thailand", title: "praram 9", address: "bangkok", gl: "th"}
+  - entity: "Phyathai Hospital Group"
+    locations:
+      - {name: "Phyathai 1 Hospital（Bangkok）", query: "Phyathai 1 Hospital Bangkok Thailand", title: "phyathai 1", address: "bangkok", gl: "th"}
+      - {name: "Phyathai 2 Hospital（Bangkok）", query: "Phyathai 2 Hospital Bangkok Thailand", title: "phyathai 2", address: "bangkok", gl: "th"}
+  - entity: "Sunway Medical Centre"
+    locations:
+      - {name: "Sunway Medical Centre（Bandar Sunway）", query: "Sunway Medical Centre Bandar Sunway Malaysia", title: "sunway medical centre", address: "selangor", gl: "my"}
+  - entity: "KPJ Healthcare"
+    locations:
+      - {name: "KPJ Damansara Specialist Hospital", query: "KPJ Damansara Specialist Hospital Malaysia", title: "kpj damansara", address: "petaling jaya", gl: "my"}
+      - {name: "KPJ Ampang Puteri Specialist Hospital", query: "KPJ Ampang Puteri Specialist Hospital Malaysia", title: "kpj ampang", address: "ampang", gl: "my"}
+  - entity: "Mahkota Medical Centre"
+    locations:
+      - {name: "Mahkota Medical Centre（Melaka）", query: "Mahkota Medical Centre Melaka Malaysia", title: "mahkota medical", address: "melaka", gl: "my"}
+  - entity: "Raffles Medical Group"
+    locations:
+      - {name: "Raffles Hospital（Singapore）", query: "Raffles Hospital Singapore", title: "raffles hospital", address: "singapore", gl: "sg"}
+  - entity: "Singapore General Hospital"
+    locations:
+      - {name: "Singapore General Hospital", query: "Singapore General Hospital Singapore", title: "singapore general hospital", address: "singapore", gl: "sg"}
+  - entity: "Apollo Hospitals"
+    locations:
+      - {name: "Apollo Hospitals（Greams Road, Chennai）", query: "Apollo Hospitals Greams Road Chennai India", title: "apollo", address: "chennai", gl: "in"}
+      - {name: "Apollo Hospitals（Bannerghatta Road, Bengaluru）", query: "Apollo Hospitals Bannerghatta Road Bengaluru India", title: "apollo", address: "bengaluru", gl: "in"}
+  - entity: "Aster DM Healthcare"
+    locations:
+      - {name: "Aster CMI Hospital（Bengaluru）", query: "Aster CMI Hospital Bengaluru India", title: "aster cmi", address: "bengaluru", gl: "in"}
+      - {name: "Aster Medcity（Kochi）", query: "Aster Medcity Kochi India", title: "aster medcity", address: "kochi", gl: "in"}
