@@ -1,0 +1,238 @@
+name: 每日运行
+
+on:
+  schedule:
+    - cron: '0 1 * * *'       # 北京时间 09:00（每天一次）
+  workflow_dispatch:          # 支持手动触发
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  run:
+    name: 抓取 → 筛选 → 富化 → 网页
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install requests pyyaml
+
+      - name: 运行流水线
+        id: pipeline
+        env:
+          HEAT_REQUIRED: "1"
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          FEISHU_APP_ID:     ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_BASE_TOKEN: ${{ secrets.FEISHU_BASE_TOKEN }}
+          FEISHU_TABLE_ID:   ${{ secrets.FEISHU_TABLE_ID }}
+        run: python src/run.py
+
+      # 把 7 天窗口数据 + 审计日志 commit 回仓
+      - name: 提交数据
+        if: always()
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ site/ index.html
+          if git diff --staged --quiet; then
+            echo "无数据变更"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%d) 每日更新"
+            for i in 1 2 3; do
+              if git push; then
+                echo "数据推送成功"
+                break
+              else
+                echo "数据推送失败，第 $i 次重试（等待 ${i}0s）..."
+                sleep ${i}0
+              fi
+              if [ $i -eq 3 ]; then
+                echo "⚠️ 数据推送 3 次重试均失败"
+                exit 1
+              fi
+            done
+          fi
+
+      # 更新 gh-pages 分支（带重试，防止 Pages 构建锁导致 force push 被拒）
+      - name: 部署到 gh-pages
+        if: always()
+        run: |
+          cp site/index.html /tmp/index.html
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages-new
+          git rm -rf . 2>/dev/null || true
+          cp /tmp/index.html .
+          git add index.html
+          git commit -m "GitHub Pages 更新 $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            if git push origin gh-pages-new:gh-pages --force; then
+              echo "gh-pages 推送成功"
+              break
+            else
+              echo "gh-pages 推送被拒，第 $i 次重试（等待 ${i}0s）..."
+              sleep ${i}0
+            fi
+            if [ $i -eq 5 ]; then
+              echo "⚠️ gh-pages 推送 5 次重试均失败，但流水线数据已提交"
+            fi
+          done
+
+  # 失败后自动重试（最多 2 次，间隔 30 分钟）
+  retry-1:
+    name: 重试 1（30分钟后）
+    needs: run
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install requests pyyaml
+
+      - name: 等待 30 分钟后重试
+        run: sleep 1800
+
+      - name: 运行流水线（重试 1）
+        env:
+          HEAT_REQUIRED: "1"
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          FEISHU_APP_ID:     ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_BASE_TOKEN: ${{ secrets.FEISHU_BASE_TOKEN }}
+          FEISHU_TABLE_ID:   ${{ secrets.FEISHU_TABLE_ID }}
+        run: python src/run.py
+
+      - name: 提交数据
+        if: always()
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ site/ index.html
+          if git diff --staged --quiet; then
+            echo "无数据变更"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%d) 每日更新（重试1）"
+            for i in 1 2 3; do
+              if git push; then
+                echo "数据推送成功"
+                break
+              else
+                echo "数据推送失败，第 $i 次重试（等待 ${i}0s）..."
+                sleep ${i}0
+              fi
+            done
+          fi
+
+      - name: 部署到 gh-pages
+        if: always()
+        run: |
+          cp site/index.html /tmp/index.html
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages-new
+          git rm -rf . 2>/dev/null || true
+          cp /tmp/index.html .
+          git add index.html
+          git commit -m "GitHub Pages 更新 $(date -u +%Y-%m-%d)（重试1）"
+          for i in 1 2 3 4 5; do
+            if git push origin gh-pages-new:gh-pages --force; then
+              echo "gh-pages 推送成功"
+              break
+            else
+              echo "gh-pages 推送被拒，第 $i 次重试（等待 ${i}0s）..."
+              sleep ${i}0
+            fi
+          done
+
+  retry-2:
+    name: 重试 2（60分钟后）
+    needs: retry-1
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install requests pyyaml
+
+      - name: 等待 30 分钟后重试
+        run: sleep 1800
+
+      - name: 运行流水线（重试 2）
+        env:
+          HEAT_REQUIRED: "1"
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          FEISHU_APP_ID:     ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_BASE_TOKEN: ${{ secrets.FEISHU_BASE_TOKEN }}
+          FEISHU_TABLE_ID:   ${{ secrets.FEISHU_TABLE_ID }}
+        run: python src/run.py
+
+      - name: 提交数据
+        if: always()
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ site/ index.html
+          if git diff --staged --quiet; then
+            echo "无数据变更"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%d) 每日更新（重试2）"
+            for i in 1 2 3; do
+              if git push; then
+                echo "数据推送成功"
+                break
+              else
+                echo "数据推送失败，第 $i 次重试（等待 ${i}0s）..."
+                sleep ${i}0
+              fi
+            done
+          fi
+
+      - name: 部署到 gh-pages
+        if: always()
+        run: |
+          cp site/index.html /tmp/index.html
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages-new
+          git rm -rf . 2>/dev/null || true
+          cp /tmp/index.html .
+          git add index.html
+          git commit -m "GitHub Pages 更新 $(date -u +%Y-%m-%d)（重试2）"
+          for i in 1 2 3 4 5; do
+            if git push origin gh-pages-new:gh-pages --force; then
+              echo "gh-pages 推送成功"
+              break
+            else
+              echo "gh-pages 推送被拒，第 $i 次重试（等待 ${i}0s）..."
+              sleep ${i}0
+            fi
+          done
