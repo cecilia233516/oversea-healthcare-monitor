@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "is_demo": true,
+  "source": "界面演示数据（非真实搜索指数）",
+  "items": [
+    {"entity": "IHH Healthcare", "value": 82, "delta": 6},
+    {"entity": "Mount Elizabeth Hospital", "value": 68, "delta": 2},
+    {"entity": "Parkway East Hospital", "value": 44, "delta": -1},
+    {"entity": "Parkway Pantai", "value": 61, "delta": 3},
+    {"entity": "Pantai Hospitals", "value": 65, "delta": 4},
+    {"entity": "Gleneagles Kuala Lumpur", "value": 70, "delta": 1},
+    {"entity": "Subang Jaya Medical Centre", "value": 57, "delta": -2},
+    {"entity": "Island Hospital", "value": 63, "delta": 5},
+    {"entity": "Prince Court Medical Centre", "value": 52, "delta": 0},
+    {"entity": "Fortis Healthcare", "value": 88, "delta": 9},
+    {"entity": "Acibadem Healthcare Group", "value": 49, "delta": -3},
+    {"entity": "Bumrungrad International Hospital", "value": 79, "delta": 7},
+    {"entity": "Samitivej Hospitals", "value": 66, "delta": 2},
+    {"entity": "Bangkok Hospital Group", "value": 73, "delta": 4},
+    {"entity": "MedPark Hospital", "value": 46, "delta": -1},
+    {"entity": "BDMS (Bangkok Dusit Medical Services)", "value": 76, "delta": 3},
+    {"entity": "Thonburi Hospital", "value": 43, "delta": -2},
+    {"entity": "Praram 9 Hospital", "value": 51, "delta": 1},
+    {"entity": "Phyathai Hospital Group", "value": 55, "delta": 0},
+    {"entity": "Sunway Medical Centre", "value": 71, "delta": 5},
+    {"entity": "KPJ Healthcare", "value": 77, "delta": 6},
+    {"entity": "Mahkota Medical Centre", "value": 69, "delta": 8},
+    {"entity": "Raffles Medical Group", "value": 62, "delta": -1},
+    {"entity": "Singapore General Hospital", "value": 74, "delta": 2},
+    {"entity": "Apollo Hospitals", "value": 85, "delta": 4},
+    {"entity": "Aster DM Healthcare", "value": 67, "delta": -2}
+  ]
+}
