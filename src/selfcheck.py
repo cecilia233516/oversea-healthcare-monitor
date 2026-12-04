@@ -17,7 +17,7 @@ def check(name, cond, detail=""):
 
 print("=" * 56); print("1. 模块导入"); print("=" * 56)
 mods = ["firecrawl_client","normalize","llm","filter","enrich",
-        "pipeline","probe_fetch","probe_pipeline","probe_feishu","search_heat"]
+        "pipeline","probe_fetch","probe_pipeline","probe_feishu","search_heat","patient_reviews"]
 loaded = {}
 for m in mods:
     try:
@@ -43,6 +43,7 @@ import yaml
 S = yaml.safe_load((ROOT/"config"/"sources.yaml").read_text(encoding="utf-8"))
 F = yaml.safe_load((ROOT/"config"/"filters.yaml").read_text(encoding="utf-8"))
 H = yaml.safe_load((ROOT/"config"/"search_heat.yaml").read_text(encoding="utf-8"))
+R = yaml.safe_load((ROOT/"config"/"review_targets.yaml").read_text(encoding="utf-8"))
 check("sources: 26 实体", len(S["entities"])==26, f"实际 {len(S['entities'])}")
 check("热度: 查询词与 26 实体一一对应",
       set(H["queries"]) == {e["name"] for e in S["entities"]})
@@ -55,6 +56,23 @@ check("filters: 11 事件类型", len(F["event_types"])==11)
 check("filters: 域名黑名单", len(F.get("blocked_domains",[]))>0)
 check("filters: 行业动态通道", F.get("industry_channel",{}).get("enabled"))
 check("filters: 地区门槛", "scope_regions" in F.get("industry_channel",{}))
+
+entities = {e["name"] for e in S["entities"]}
+targets = R.get("targets", [])
+target_names = [t.get("entity") for t in targets]
+locations = [loc for t in targets for loc in t.get("locations", [])]
+check("口碑: 目标与 26 实体一一对应",
+      len(target_names) == len(set(target_names)) and set(target_names) == entities)
+check("口碑: 29 个具体院区", len(locations) == 29, f"实际 {len(locations)}")
+check("口碑: 3 个集团／品牌不生成评分",
+      sum(t.get("mode") == "group_only" for t in targets) == 3)
+check("口碑: 每个具体院区均有查询词和双重校验词",
+      all(loc.get("query") and loc.get("title") and loc.get("address") for loc in locations))
+check("口碑: 集团模式不包含院区",
+      all(not t.get("locations") for t in targets if t.get("mode") == "group_only"))
+workflow = (ROOT/".github"/"workflows"/"daily.yml").read_text(encoding="utf-8")
+check("每日任务: 主任务与两次重试均启用口碑采集",
+      workflow.count('REVIEWS_REQUIRED: "1"') == 3)
 
 print("=" * 56); print("4. 模板"); print("=" * 56)
 for f in ["style.css","app.js"]:

@@ -113,6 +113,20 @@ def main():
     else:
         log("真实热度：未配置 SERPAPI_API_KEY，本次保留现有热度文件")
 
+    # ---- 0b. 患者评分与评论（仅在明确启用时消耗 SerpApi 额度） ----
+    if os.environ.get("REVIEWS_REQUIRED") == "1" or os.environ.get("REVIEWS_ENABLED") == "1":
+        import patient_reviews
+        log("患者口碑：开始采集 Google Maps 评分与最新评论（SerpApi）")
+        review_result = patient_reviews.collect()
+        log(
+            f"患者口碑：{review_result['date']}，{len(review_result['locations'])} 个院区，"
+            f"{len(review_result['reviews'])} 条留存评论，状态 {review_result['status']}"
+        )
+        if review_result.get("errors"):
+            log(f"患者口碑：{len(review_result['errors'])} 项异常已在页面标注")
+    else:
+        log("患者口碑：未启用，本次保留现有 patient-reviews.json")
+
     # ---- 1. 抓取 + 筛选 + 富化 ----
     llm.reset_usage()
     today_items, audit, stats = collect(S, F, log=log, workers=1)
@@ -164,7 +178,7 @@ def main():
     # ---- 5. 生成网页（7天窗口全量）----
     site_path = ROOT / "site" / "index.html"
     n = site.write(merged, S, site_path)
-    site.write(merged, S, ROOT / "index.html")
+    (ROOT / "index.html").write_bytes(site_path.read_bytes())
     log(f"网页: {site_path.relative_to(ROOT)} + index.html ({n:,} 字节, {len(merged)} 条)")
 
     # ---- 6. 统计 → Step Summary ----
