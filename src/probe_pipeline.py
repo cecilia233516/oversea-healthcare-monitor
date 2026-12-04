@@ -220,7 +220,6 @@ def main():
 
     if enr_failed:
         out("")
-        out("=" * 66)
         out(f"### ⚠️ 富化失败 {len(enr_failed)} 条（未入库）")
         for _, e in enr_failed[:8]:
             out(f"  {e}")
