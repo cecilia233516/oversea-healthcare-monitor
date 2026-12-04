@@ -1,0 +1,94 @@
+name: 一次性组装二代项目
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/assemble-v2.yml
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: python -m pip install requests pyyaml
+
+      - name: 从固定一代提交补齐未变文件
+        env:
+          V1_COMMIT: 375febf7de6b7b8c7a460df404bebeaa63e8ce49
+        run: |
+          set -euo pipefail
+          git clone --quiet https://github.com/fhstrategy/oversea-healthcare-monitor.git /tmp/oversea-v1
+          git -C /tmp/oversea-v1 checkout --quiet "$V1_COMMIT"
+          test "$(git -C /tmp/oversea-v1 rev-parse HEAD)" = "$V1_COMMIT"
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+
+          source = Path('/tmp/oversea-v1')
+          target = Path.cwd()
+          copied = 0
+          preserved = 0
+          for path in source.rglob('*'):
+              if not path.is_file() or '.git' in path.parts:
+                  continue
+              relative = path.relative_to(source)
+              destination = target / relative
+              if destination.exists():
+                  preserved += 1
+                  continue
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(path, destination)
+              copied += 1
+          obsolete = target / 'data/audit/2026-07-21.jsonl'
+          obsolete.unlink(missing_ok=True)
+          print(f'补齐 {copied} 个一代文件；保留 {preserved} 个已上传文件')
+          PY
+
+      - name: 离线测试与项目自检
+        run: |
+          python src/test_search_heat.py
+          python src/selfcheck.py
+
+      - name: 生成并校验二代页面
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import yaml
+          from src.sinks import site
+
+          root = Path.cwd()
+          items = json.loads((root / 'data/articles.json').read_text(encoding='utf-8'))
+          sources = yaml.safe_load((root / 'config/sources.yaml').read_text(encoding='utf-8'))
+          site.write(items, sources, root / 'site/index.html')
+          site.write(items, sources, root / 'index.html')
+          assert (root / 'site/index.html').read_bytes() == (root / 'index.html').read_bytes()
+          print(f'页面生成一致：{len(items)} 条新闻')
+          PY
+
+      - name: 提交完整项目并移除一次性任务
+        run: |
+          set -euo pipefail
+          rm -f .github/workflows/assemble-v2.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo '项目文件已完整，无需提交'
+            exit 0
+          fi
+          git commit -m 'chore: 补齐一代基础文件并生成二代页面'
+          git push origin main
