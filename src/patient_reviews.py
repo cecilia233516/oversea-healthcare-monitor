@@ -64,6 +64,17 @@ def _matches(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
     )
 
 
+def _selected_first(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
+    """用户指定首候选时，仍要求完整候选名称一致，避免误选其他机构。"""
+    expected = _norm(location.get("candidate_title") or location.get("title"))
+    actual = _norm(candidate.get("title") or candidate.get("name"))
+    return bool(expected) and actual == expected
+
+
+def _place_matches(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
+    return _selected_first(candidate, location) if location.get("select_first") else _matches(candidate, location)
+
+
 def _location_key(entity: str, location: Dict[str, Any]) -> str:
     raw = f"{entity}|{location['name']}"
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
@@ -112,24 +123,42 @@ def resolve_location(
         return {**cached, "query_signature": signature}
 
     settings = cfg.get("settings", {})
-    payload = fetcher({
-        "engine": "google_maps",
-        "type": "search",
-        "q": location["query"],
-        "hl": settings.get("language", "en"),
-        **({"gl": location["gl"]} if location.get("gl") else {}),
-    }, cfg, api_key)
-    candidates = []
-    if payload.get("place_results"):
-        candidates.append(payload["place_results"])
-    candidates.extend(payload.get("local_results") or [])
-    matched = [candidate for candidate in candidates if _matches(candidate, location)]
-    if len(matched) != 1:
+    queries = [location["query"], *(location.get("fallback_queries") or [])]
+    last_error = None
+    for query in queries:
+        try:
+            payload = fetcher({
+                "engine": "google_maps",
+                "type": "search",
+                "q": query,
+                "hl": settings.get("language", "en"),
+                **({"gl": location["gl"]} if location.get("gl") else {}),
+            }, cfg, api_key)
+        except Exception as exc:
+            last_error = exc
+            continue
+        candidates = []
+        if payload.get("place_results"):
+            candidates.append(payload["place_results"])
+        candidates.extend(payload.get("local_results") or [])
         titles = [str(c.get("title") or c.get("name") or "未命名") for c in candidates[:5]]
-        raise ReviewCollectionError(
+        if location.get("select_first"):
+            # 仅在配置明确授权时，选择该完整名称的第一个候选；仍不绕过名称核验。
+            matched = [candidate for candidate in candidates if _selected_first(candidate, location)]
+            if matched:
+                place = matched[0]
+                break
+        else:
+            matched = [candidate for candidate in candidates if _matches(candidate, location)]
+            if len(matched) == 1:
+                place = matched[0]
+                break
+        last_error = ReviewCollectionError(
             f"{entity} / {location['name']} 地点核验失败：唯一匹配数={len(matched)}；候选={titles}"
         )
-    place = matched[0]
+    else:
+        raise ReviewCollectionError(_safe_error(last_error or ReviewCollectionError("没有可用地图候选"), api_key))
+
     data_id = place.get("data_id")
     place_id = place.get("place_id")
     if not data_id and not place_id:
@@ -140,6 +169,9 @@ def resolve_location(
         "title": place.get("title") or place.get("name") or location["name"],
         "address": place.get("address") or place.get("formatted_address") or "",
         "maps_url": place.get("link") or place.get("gps_coordinates", {}).get("link") or "",
+        # 评论接口偶尔缺少评分字段；保留搜索候选中的真实评分和评论数作为同源兜底。
+        "rating": place.get("rating"),
+        "reviews": place.get("reviews"),
         "query_signature": signature,
     }
 
@@ -405,10 +437,10 @@ def collect(
             try:
                 resolved = resolve_location(entity_name, location, cached, cfg, api_key, fetcher)
                 place, raw_reviews, request_meta = fetch_location_reviews(resolved, known_ids, cfg, api_key, fetcher)
-                if not _matches(place, location):
+                if not _place_matches(place, location):
                     raise ReviewCollectionError(f"返回地点未通过名称／地址复核：{place.get('title') or '未命名'}")
-                rating = _numeric(place.get("rating"))
-                review_count = _integer(place.get("reviews"))
+                rating = _numeric(place.get("rating") if place.get("rating") is not None else resolved.get("rating"))
+                review_count = _integer(place.get("reviews") if place.get("reviews") is not None else resolved.get("reviews"))
                 snapshots, rating_delta, count_delta, previous_date = update_snapshots(
                     cached.get("snapshots", []), rating, review_count, day, settings
                 )
