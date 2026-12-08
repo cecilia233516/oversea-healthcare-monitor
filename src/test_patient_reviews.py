@@ -34,13 +34,19 @@ class FakeSerpApi:
         if self.fail and params["engine"] == "google_maps_reviews":
             raise pr.ReviewCollectionError("模拟评论接口失败")
         if params["engine"] == "google_maps":
-            location = next(loc for target in self.cfg["targets"] for loc in target.get("locations", []) if loc["query"] == params["q"])
+            location = next(
+                loc for target in self.cfg["targets"] for loc in target.get("locations", [])
+                if loc["query"] == params["q"] or params["q"] in (loc.get("fallback_queries") or [])
+            )
+            title = location["title"] if location.get("select_first") else location["query"]
             return {"place_results": {
-                "title": location["query"],
+                "title": title,
                 "address": location["address"].split("|")[0],
                 "data_id": "data:" + location["query"],
                 "place_id": "place:" + location["query"],
                 "link": "https://maps.example/place",
+                "rating": self.rating,
+                "reviews": self.count,
             }}
         assert params["engine"] == "google_maps_reviews"
         query = params["data_id"].removeprefix("data:")
@@ -57,7 +63,8 @@ class FakeSerpApi:
         }
         return {
             "place_info": {
-                "title": location["query"], "address": location["address"].split("|")[0],
+                "title": location["title"] if location.get("select_first") else location["query"],
+                "address": location["address"].split("|")[0],
                 "rating": self.rating, "reviews": self.count,
             },
             "search_metadata": {"google_maps_reviews_url": "https://maps.example/reviews"},
@@ -76,7 +83,9 @@ def main():
     first_api = FakeSerpApi(cfg)
     first = pr.collect(SOURCES, cfg, {}, "offline-test-key", first_api, write=False, now=DAY1)
     check(len(first["items"]) == 26, "26 个现有实体全部保留")
-    check(len(first["locations"]) == 29, "29 个具体院区完成地点与评论采集")
+    check(len(first["locations"]) == 32, "32 个具体院区完成地点与评论采集")
+    bangkok = next(item for item in first["items"] if item["entity"] == "Bangkok Hospital Group")
+    check(len(bangkok["locations"]) == 4, "Bangkok Hospital Group 覆盖曼谷 4 个医院实体")
     check(sum(item["mode"] == "group_only" for item in first["items"]) == 3, "3 个集团／品牌不生成虚构评分")
     check(first["baseline"] and first["status"] == "ok" and not first["is_demo"], "首次运行明确为真实基线，不是演示数据")
     check(all(item["ratingDelta"] is None for item in first["items"]), "首次基线没有虚假的日变化")
@@ -141,6 +150,47 @@ def main():
         if review["entity"] == "Bumrungrad International Hospital" and review["reviewId"] == "old-1"
     )
     check(edited_translation["textZh"].startswith("修订中文：Rude staff"), "评论编辑后清除旧译文并重新翻译")
+
+    singapore = next(
+        loc for target in BASE_CFG["targets"] for loc in target.get("locations", [])
+        if loc["name"] == "Singapore General Hospital"
+    )
+    duplicate_candidates = {
+        "place_results": {
+            "title": "Singapore General Hospital", "address": "Outram Road, Singapore",
+            "data_id": "first-candidate", "rating": 4.1, "reviews": 1234,
+        },
+        "local_results": [{
+            "title": "Singapore General Hospital", "address": "Outram Road, Singapore",
+            "data_id": "second-candidate",
+        }],
+    }
+    selected = pr.resolve_location(
+        "Singapore General Hospital", singapore, {}, BASE_CFG, "offline-test-key",
+        lambda params, cfg, key: duplicate_candidates,
+    )
+    check(selected["data_id"] == "first-candidate", "同名候选按完整名称选择第一个结果")
+    check(selected["rating"] == 4.1 and selected["reviews"] == 1234, "保留搜索候选的真实评分和评论数用于兜底")
+
+    apollo = next(
+        loc for target in BASE_CFG["targets"] for loc in target.get("locations", [])
+        if loc["name"] == "Apollo Hospitals（Greams Road, Chennai）"
+    )
+    fallback_calls = []
+
+    def fallback_fetcher(params, cfg, key):
+        fallback_calls.append(params["q"])
+        if len(fallback_calls) == 1:
+            raise pr.ReviewCollectionError("模拟首次地图查询失败")
+        return {"place_results": {
+            "title": "Apollo Hospitals", "address": "Greams Road, Chennai, India",
+            "data_id": "apollo-chennai", "rating": 4.6, "reviews": 2000,
+        }}
+
+    recovered = pr.resolve_location(
+        "Apollo Hospitals", apollo, {}, BASE_CFG, "offline-test-key", fallback_fetcher,
+    )
+    check(len(fallback_calls) == 2 and recovered["data_id"] == "apollo-chennai", "Apollo Chennai 首次失败后使用备用查询恢复")
     print("\n患者口碑离线测试全部通过。")
 
 
