@@ -1,7 +1,8 @@
-"""二代网页 sink：每日要点、搜索热度、患者口碑与结构化事件表。
+"""二代网页 sink：每日要点、跨境平台、搜索热度、患者口碑与结构化事件表。
 
 沿用一代的 articles.json 与 sources.yaml，不增加新的新闻抓取依赖。
 搜索热度从 data/search-heat.json 读取；患者评分与评论从 data/patient-reviews.json 读取。
+跨境平台公开动态与演示指标从 data/cross-border-platforms.json 读取，两种口径分层展示。
 患者口碑没有真实文件时只显示未配置状态，不生成演示评分或评论。
 """
 
@@ -45,7 +46,6 @@ def _split_summary(item: Dict[str, Any]) -> tuple[str, str]:
 def _source_of(url: str) -> str:
     domain = urlparse(url or "").netloc.lower()
     return domain[4:] if domain.startswith("www.") else domain or "来源未标注"
-
 
 def _normalize(items: List[Dict[str, Any]], sources: Dict[str, Any]) -> List[Dict[str, Any]]:
     emap = {e["name"]: e for e in sources["entities"]}
@@ -187,6 +187,23 @@ def _reviews_payload(sources: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
+def _cross_border_payload() -> Dict[str, Any]:
+    """读取跨境平台公开资料与单独标注的演示指标；缺文件时保留空状态。"""
+    path = ROOT / "data" / "cross-border-platforms.json"
+    if not path.exists():
+        return {
+            "meta": {"publicStatus": "尚未配置", "demoStatus": "无演示指标", "note": "尚未配置跨境平台监测数据。"},
+            "platforms": [],
+            "features": [],
+        }
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    return {
+        "meta": raw.get("meta") or {},
+        "platforms": raw.get("platforms") if isinstance(raw.get("platforms"), list) else [],
+        "features": raw.get("features") if isinstance(raw.get("features"), list) else [],
+    }
+
+
 def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime = None) -> str:
     now = now or datetime.now(UTC)
     articles = _normalize(items, sources)
@@ -215,6 +232,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
         "stats": {"institutions": len(sources["entities"]), "groups": len(groups)},
         "heat": heat,
         "reputation": reputation,
+        "crossBorder": _cross_border_payload(),
     }
     data_js = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     css = (TPL_DIR / "style.css").read_text(encoding="utf-8")
@@ -228,7 +246,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#12141f">
-  <meta name="description" content="海外医疗集团每日要点、机构搜索热度、患者评分评论与新闻事件监测。">
+  <meta name="description" content="海外医疗集团每日要点、跨境就医平台新闻与产品进展、核心功能、海外投放使用演示及新闻事件监测。">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312141f'/%3E%3Cpath d='M28 12h8v16h16v8H36v16h-8V36H12v-8h16z' fill='%2327b3a2'/%3E%3C/svg%3E">
   <title>海外医疗集团动态监测 · 二代</title>
   <style>{css}</style>
@@ -244,7 +262,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
       <div class="live-state"><span class="live-dot" aria-hidden="true"></span>每日监测<span class="version">二代</span></div>
     </div>
     <nav class="main-nav" aria-label="页面导航">
-      <a href="#daily">每日要点</a><a href="#heat">搜索热度</a><a href="#reputation">患者口碑</a><a href="#events">新闻事件</a>
+      <a href="#daily">每日要点</a><a href="#cross-border">跨境平台</a><a href="#heat">搜索热度</a><a href="#reputation">患者口碑</a><a href="#events">新闻事件</a>
     </nav>
   </header>
 
@@ -259,7 +277,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
       <div class="hero-copy">
         <p class="overline">DAILY INTELLIGENCE / ASIA PACIFIC</p>
         <h1 id="page-title">从新闻流，到每日决策要点。</h1>
-        <p>以国家或集团归纳当日变化，结合机构热度、具体院区患者口碑与结构化事件表，快速定位值得跟进的海外医疗动态。</p>
+        <p>以国家或集团归纳当日变化，并单独追踪跨境就医平台的新闻、产品进展与核心功能，结合机构热度、患者口碑和结构化事件表定位值得跟进的海外医疗动态。</p>
       </div>
       <dl class="hero-stats">
         <div><dt>今日事件</dt><dd id="today-total">{counts['today']}</dd></div>
@@ -280,6 +298,32 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
       </div>
       <div class="briefing-meta"><span id="summary-date">{cst_now.strftime('%m月%d日')} · 今日</span><button type="button" id="toggle-empty" aria-pressed="false">显示无动态条目</button></div>
       <div id="summary-grid" class="summary-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section cross-border-section" id="cross-border" aria-labelledby="cross-border-title">
+      <div class="section-heading cross-heading">
+        <div><p class="cross-overline">CROSS-BORDER CARE / PLATFORM WATCH</p><h2 id="cross-border-title">跨境就医平台监测</h2><p>单独观察平台新闻、APP／产品进展、核心功能与海外投放使用；公开资料和演示指标不混用。</p></div>
+        <div class="cross-statuses"><span id="cross-public-status" class="data-status"></span><span id="cross-demo-status" class="data-status demo"></span></div>
+      </div>
+      <div class="cross-source-note"><p id="cross-note"></p><span id="cross-asof"></span></div>
+      <dl class="cross-kpis" aria-label="跨境平台监测概览">
+        <div><dt>当前平台</dt><dd id="cross-platform-count">—</dd><small>按筛选范围统计</small></div>
+        <div><dt>公开动态</dt><dd id="cross-news-count">—</dd><small>新闻、产品与功能资料</small></div>
+        <div><dt>最近公开进展</dt><dd id="cross-latest" class="date-value">—</dd><small>按平台资料更新日</small></div>
+        <div><dt id="cross-kpi-label">演示投放消耗</dt><dd id="cross-kpi-value">—</dd><small id="cross-kpi-note">非真实经营指标</small></div>
+      </dl>
+      <div class="cross-view-tabs" role="group" aria-label="跨境平台监测视图">
+        <button type="button" class="active" data-cross-view="overview" aria-pressed="true"><span>01</span>平台总览</button>
+        <button type="button" data-cross-view="news" aria-pressed="false"><span>02</span>新闻与进展</button>
+        <button type="button" data-cross-view="features" aria-pressed="false"><span>03</span>核心功能</button>
+        <button type="button" data-cross-view="ads" aria-pressed="false"><span>04</span>海外投放与使用</button>
+      </div>
+      <div class="cross-toolbar">
+        <label><span>监测平台</span><select id="cross-platform-filter"><option value="">全部 4 个平台</option></select></label>
+        <div class="cross-toolbar-actions"><button type="button" class="reset-button" id="cross-reset">重置视图</button><button type="button" class="export-button" id="export-cross">导出当前视图 CSV <span aria-hidden="true">↓</span></button></div>
+      </div>
+      <div id="cross-content" class="cross-content" aria-live="polite"></div>
+      <p id="cross-method" class="cross-method"></p>
     </section>
 
     <section class="section heat-section" id="heat" aria-labelledby="heat-title">
@@ -374,7 +418,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
 
   <footer>
     <p>新闻内容沿用原项目每日抓取与中文处理结果；分析判断为自动归纳，请结合原文复核。</p>
-    <p>搜索热度与患者口碑的数据状态已在对应模块明确标注；患者评价不等于医疗质量评级。页面时间均为北京时间。</p>
+    <p>搜索热度与患者口碑的数据状态已在对应模块明确标注；跨境平台的海外投放与使用数值均为演示数据，公开动态请通过原始链接复核。患者评价不等于医疗质量评级。页面时间均为北京时间。</p>
     <a href="#top">返回顶部 ↑</a>
   </footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

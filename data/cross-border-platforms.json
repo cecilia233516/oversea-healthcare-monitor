@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "asOf": "2026-12-08",
+    "publicStatus": "公开资料整理",
+    "demoStatus": "演示数据 · 非真实经营指标",
+    "demoPeriod": "2026-11-09 至 2026-12-06",
+    "demoCurrency": "美元",
+    "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
+    "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。"
+  },
+  "platforms": [
+    {
+      "id": "ant-afu",
+      "index": "01",
+      "name": "蚂蚁阿福",
+      "shortName": "阿福",
+      "company": "蚂蚁集团",
+      "product": "阿福 App／国际版与香港版规划",
+      "category": "AI 健康助手国际化",
+      "market": "香港及多个国家和地区（规划）",
+      "stage": "国际化已宣布 · 香港版规划中",
+      "stageTone": "planned",
+      "channel": "现有 App；国际版与香港版为计划",
+      "updated": "2026-11-23",
+      "summary": "已宣布启动国际化，香港版规划加入跨境就医、预约与跨境商保直付；国际版的实际上线范围仍需后续核验。",
+      "highlights": ["国际版规划", "香港跨境服务", "商保直付规划"],
+      "news": [
+        {
+          "date": "2026-11-23",
+          "displayDate": "2026-11-23",
+          "type": "APP／产品进展",
+          "title": "蚂蚁阿福宣布启动国际化，规划国际版与香港版服务",
+          "summary": "公开报道提到国际版 App 计划在多个国家和地区上线；香港版规划支持简体中文、繁体中文（含粤语）和英文，并纳入找医院、找医生、预约体检和牙科、跨境商保直付等能力。拍报告、拍皮肤与深度问答等能力也计划进入国际版。",
+          "source": "中国日报网",
+          "url": "https://ex.chinadaily.com.cn/exchange/partners/114/rss/channel/cn/columns/07pz5d/stories/WS6b03d859e4b0e14252fccd10.html"
+        },
+        {
+          "date": "2026-01-25",
+          "displayDate": "2026-01-25",
+          "type": "平台新闻",
+          "title": "大湾区跨境商保理赔方案公开，衔接跨境医疗服务场景",
+          "summary": "公开报道介绍大湾区跨境商保理赔方案，可作为观察阿福后续香港跨境服务与保险支付衔接的前置动态；不据此推断国际版已经上线。",
+          "source": "星岛环球网",
+          "url": "https://m.stnn.cc/c/2026-01-25/4033130.shtml"
+        }
+      ],
+      "demo": {
+        "period": "2026-11-09 至 2026-12-06",
+        "region": "中国香港／东南亚（演示区域）",
+        "channels": ["搜索广告（演示）", "应用商店推荐（演示）"],
+        "spend": 52000,
+        "impressions": 1850000,
+        "clicks": 41600,
+        "leads": 840,
+        "activeUsers": 12600
+      }
+    },
+    {
+      "id": "jd-joydoctor",
+      "index": "02",
+      "name": "京东健康",
+      "shortName": "JoyDoctor",
+      "company": "京东健康",
+      "product": "JoyDoctor 来华就医一站式服务",
+      "category": "国际患者来华就医平台",
+      "market": "中东、中亚、东南亚及蒙古国等",
+      "stage": "国内及海外多端已上线",
+      "stageTone": "live",
+      "channel": "国内 iOS、海外 iOS、海外 Google 版本",
+      "updated": "2026-11-11",
+      "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
+      "highlights": ["多端已上线", "全流程来华就医", "归国随访"],
+      "news": [
+        {
+          "date": "2026-11-11",
+          "displayDate": "2026-11-11",
+          "type": "核心功能",
+          "title": "JoyDoctor 公开来华前、在华期间与归国后的全流程服务",
+          "summary": "服务包括病历和检查资料提交、初步病情评估、医院专科与医生匹配、远程预问诊、预约及签证出行指导；在华期间提供接送、住宿交通协助、双语陪诊、检查预约和报告跟进，归国后衔接复诊、康复和随访。",
+          "source": "北京经济技术开发区政府网站",
+          "url": "https://kfqgw.beijing.gov.cn/cxyzkfq/cxcg/202611/t20261111_4941813.html"
+        },
+        {
+          "date": "2026-11-06",
+          "displayDate": "2026-11-06",
+          "type": "APP／产品进展",
+          "title": "进博会推出来华就医一站式服务，JoyDoctor 多端上线",
+          "summary": "公开报道显示，国内 iOS、海外 iOS 与海外 Google 版本均已上线；首批重点服务卡塔尔、阿联酋、哈萨克斯坦、印度尼西亚等市场，并覆盖中东、中亚、东南亚及蒙古国等区域。",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
+        }
+      ],
+      "demo": {
+        "period": "2026-11-09 至 2026-12-06",
+        "region": "中东／中亚／东南亚（演示区域）",
+        "channels": ["搜索广告（演示）", "社交媒体（演示）"],
+        "spend": 68400,
+        "impressions": 2140000,
+        "clicks": 53700,
+        "leads": 1160,
+        "activeUsers": 15800
+      }
+    },
+    {
+      "id": "pingan-globalcare",
+      "index": "03",
+      "name": "平安跨境康",
+      "shortName": "跨境康",
+      "company": "平安好医生",
+      "product": "平安跨境康 GlobalCare",
+      "category": "在华外籍人士医疗服务",
+      "market": "中国深圳试点；面向在华外籍人士",
+      "stage": "深圳地区试点",
+      "stageTone": "pilot",
+      "channel": "H5／小程序扫码接入，无需下载 App",
+      "updated": "2026-11-11",
+      "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
+      "highlights": ["深圳试点", "19 种语言互译", "免下载入口"],
+      "news": [
+        {
+          "date": "2026-11-11",
+          "displayDate": "2026-11-11",
+          "type": "核心功能",
+          "title": "平安跨境康披露 19 语种互译与 198 个国家和地区手机号支持",
+          "summary": "公开报道更新其多语言与接入能力：支持 19 种语言语音、文字双向实时互译，支持 198 个国家和地区手机号登录，并可经 H5／小程序扫码使用，无需下载 App。",
+          "source": "佛山 Plus",
+          "url": "https://content.foshanplus.com/newsDetails.html?newsId=300447012"
+        },
+        {
+          "date": "2026-09-07",
+          "displayDate": "2026-09-07",
+          "type": "平台新闻",
+          "title": "平安跨境康在深圳科创展亮相并启动地区试点",
+          "summary": "公开展会报道将其定位为面向在华外籍人士的医疗服务，提供线上音视频问诊、专车接送和线下全程陪诊，并明确深圳地区试点口径。",
+          "source": "经济观察网",
+          "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
+        }
+      ],
+      "demo": {
+        "period": "2026-11-09 至 2026-12-06",
+        "region": "深圳外籍人士社群（演示区域）",
+        "channels": ["社群合作（演示）", "搜索广告（演示）"],
+        "spend": 29800,
+        "impressions": 920000,
+        "clicks": 19300,
+        "leads": 438,
+        "activeUsers": 6800
+      }
+    },
+    {
+      "id": "lumalink-global",
+      "index": "04",
+      "name": "LumaLink Global",
+      "shortName": "LumaLink",
+      "company": "LumaLink Global",
+      "product": "国际患者来华就医协调服务",
+      "category": "国际对照样本",
+      "market": "国际患者来华就医服务链",
+      "stage": "国际服务链对照",
+      "stageTone": "reference",
+      "channel": "英文官网与服务协调团队",
+      "updated": "2026-12-08",
+      "summary": "作为国际对照样本，重点观察病历交接、医院与专家协调、签证行程、翻译陪诊和归国随访，不与国内平台直接作投放效果的真实对比。",
+      "highlights": ["国际对照样本", "四次关键交接", "远程随访"],
+      "news": [
+        {
+          "date": "2026-12-08",
+          "displayDate": "截至 2026-12-08",
+          "type": "核心功能",
+          "title": "官网公开诊前、诊中与诊后的国际患者协调服务",
+          "summary": "官网服务信息覆盖病历评估、医院和专家协调、医疗签证及材料协助、预约和行程、接送入院、翻译陪诊，以及归国后的康复、远程随访和复诊安排。该条日期为本次官网检索口径，并非报道发布日期。",
+          "source": "LumaLink Global 官网",
+          "url": "https://www.lumalinkglobal.com/en"
+        },
+        {
+          "date": "2026-10-09",
+          "displayDate": "2026-10-09",
+          "type": "平台新闻",
+          "title": "CMTF 资料介绍“四次关键交接”的来华就医服务链",
+          "summary": "资料将服务链拆为合作方向 LumaLink 交接病历、LumaLink 向医院提供双语结构化病历、出院时形成双语跨国随访文件，以及交还合作方进行长期管理四个关键节点。",
+          "source": "CMTF",
+          "url": "https://www.cnmeditours.com/new-blog/9-11-inbound-medical-tourism-forum-recap-amp-preview"
+        }
+      ],
+      "demo": {
+        "period": "2026-11-09 至 2026-12-06",
+        "region": "英语市场（演示区域）",
+        "channels": ["内容合作（演示）", "搜索广告（演示）"],
+        "spend": 36200,
+        "impressions": 1080000,
+        "clicks": 26400,
+        "leads": 392,
+        "activeUsers": 4900
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "access",
+      "label": "入口形态",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "国际版 App 与香港版已宣布规划；不表述为已全量上线。"},
+        "jd-joydoctor": {"status": "已上线", "text": "国内 iOS、海外 iOS 与海外 Google 版本均已上线。"},
+        "pingan-globalcare": {"status": "已试点", "text": "H5／小程序扫码接入，无需下载 App。"},
+        "lumalink-global": {"status": "已公开", "text": "英文官网加服务协调团队，公开资料未以独立 App 为入口。"}
+      }
+    },
+    {
+      "id": "language",
+      "label": "多语言交互",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "香港版规划支持简体中文、繁体中文（含粤语）和英文。"},
+        "jd-joydoctor": {"status": "已公开", "text": "公开服务包括双语陪诊；未据此推断 App 全部界面语言。"},
+        "pingan-globalcare": {"status": "已试点", "text": "支持 19 种语言语音、文字双向实时互译。"},
+        "lumalink-global": {"status": "已公开", "text": "公开双语结构化病历与翻译陪诊服务。"}
+      }
+    },
+    {
+      "id": "records",
+      "label": "病历／报告处理",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "拍报告等能力计划进入国际版。"},
+        "jd-joydoctor": {"status": "已上线", "text": "支持病历和检查资料提交、初步评估与资料整理。"},
+        "pingan-globalcare": {"status": "未披露", "text": "本次公开资料未说明病历或报告处理流程。"},
+        "lumalink-global": {"status": "已公开", "text": "提供病历评估及双语结构化病历交接。"}
+      }
+    },
+    {
+      "id": "matching",
+      "label": "医院医生协调",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "香港版规划提供找医院、找医生。"},
+        "jd-joydoctor": {"status": "已上线", "text": "支持医院、专科和医生匹配及远程预问诊。"},
+        "pingan-globalcare": {"status": "未披露", "text": "公开资料强调音视频问诊，未明确医院医生匹配机制。"},
+        "lumalink-global": {"status": "已公开", "text": "提供医院和专家协调。"}
+      }
+    },
+    {
+      "id": "travel",
+      "label": "预约与行程",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "香港版规划预约体检和牙科等服务。"},
+        "jd-joydoctor": {"status": "已上线", "text": "覆盖预约、签证及出行指导、接送、住宿与交通协助。"},
+        "pingan-globalcare": {"status": "已试点", "text": "公开资料明确专车接送；其他行程协助未披露。"},
+        "lumalink-global": {"status": "已公开", "text": "覆盖医疗签证材料、预约、行程与接送入院。"}
+      }
+    },
+    {
+      "id": "companion",
+      "label": "陪诊与翻译",
+      "cells": {
+        "ant-afu": {"status": "未披露", "text": "本次公开资料未明确线下陪诊服务。"},
+        "jd-joydoctor": {"status": "已上线", "text": "提供双语陪诊、检查预约和报告跟进。"},
+        "pingan-globalcare": {"status": "已试点", "text": "提供线下全程陪诊及多语言实时互译。"},
+        "lumalink-global": {"status": "已公开", "text": "提供翻译陪诊及入院协调。"}
+      }
+    },
+    {
+      "id": "insurance",
+      "label": "保险直付",
+      "cells": {
+        "ant-afu": {"status": "已规划", "text": "香港版规划跨境商保直付，尚不等同于已全面上线。"},
+        "jd-joydoctor": {"status": "未披露", "text": "本次公开资料未说明保险直付。"},
+        "pingan-globalcare": {"status": "未披露", "text": "本次公开资料未说明保险直付。"},
+        "lumalink-global": {"status": "未披露", "text": "本次公开资料未说明保险直付。"}
+      }
+    },
+    {
+      "id": "followup",
+      "label": "归国随访",
+      "cells": {
+        "ant-afu": {"status": "未披露", "text": "本次公开资料未说明归国后的随访流程。"},
+        "jd-joydoctor": {"status": "已上线", "text": "覆盖归国复诊、康复和随访。"},
+        "pingan-globalcare": {"status": "未披露", "text": "本次公开资料未说明归国后的随访流程。"},
+        "lumalink-global": {"status": "已公开", "text": "覆盖康复、远程随访、复诊安排及长期管理交接。"}
+      }
+    }
+  ]
+}
