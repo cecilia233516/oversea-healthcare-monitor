@@ -17,6 +17,7 @@ settings:
 
 # mode=group_only：集团／品牌本身没有单一地图评分，不伪造评分。
 # locations：每个地点必须有明确查询词及标题、地址校验词，避免同名错配。
+# select_first=true：仅对人工确认过的完整候选名称选择首个结果，其他地点仍需唯一匹配。
 # 首次运行会缓存地点 data_id；更换 query 或校验词后会重新核验地点。
 targets:
   - {entity: "IHH Healthcare", mode: group_only, note: "集团总部无单一患者评分；请查看其下属具体医院。"}
@@ -38,7 +39,7 @@ targets:
       - {name: "Subang Jaya Medical Centre", query: "Subang Jaya Medical Centre Malaysia", title: "subang jaya medical", address: "subang jaya", gl: "my"}
   - entity: "Island Hospital"
     locations:
-      - {name: "Island Hospital Penang", query: "Island Hospital Penang Malaysia", title: "island hospital", address: "penang", gl: "my"}
+      - {name: "Island Hospital Penang", query: "Island Hospital Penang Malaysia", title: "Island Hospital Penang", address: "penang|pulau pinang|macalister", gl: "my", select_first: true}
   - entity: "Prince Court Medical Centre"
     locations:
       - {name: "Prince Court Medical Centre", query: "Prince Court Medical Centre Kuala Lumpur Malaysia", title: "prince court", address: "kuala lumpur", gl: "my"}
@@ -57,8 +58,12 @@ targets:
     locations:
       - {name: "Samitivej Sukhumvit Hospital（Bangkok）", query: "Samitivej Sukhumvit Hospital Bangkok Thailand", title: "samitivej sukhumvit", address: "bangkok", gl: "th"}
   - entity: "Bangkok Hospital Group"
+    note: "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。"
     locations:
-      - {name: "Bangkok Hospital Headquarters", query: "Bangkok Hospital Headquarters Thailand", title: "bangkok hospital", address: "bangkok", gl: "th"}
+      - {name: "Bangkok Hospital Headquarters（Bangkok）", query: "Bangkok Hospital Headquarters Thailand", title: "Bangkok Hospital HQ", address: "bangkok", gl: "th", select_first: true}
+      - {name: "Bangkok Heart Hospital（Bangkok）", query: "Bangkok Heart Hospital Bangkok Thailand", title: "bangkok heart hospital", address: "bangkok", gl: "th"}
+      - {name: "Bangkok Cancer Hospital（Bangkok）", query: "Bangkok Cancer Hospital Bangkok Thailand", title: "bangkok cancer hospital", address: "bangkok", gl: "th"}
+      - {name: "Bangkok International Hospital（Brain x Bone, Bangkok）", query: "Bangkok International Hospital Brain Bone Bangkok Thailand", title: "bangkok international hospital", address: "bangkok", gl: "th"}
   - entity: "MedPark Hospital"
     locations:
       - {name: "MedPark Hospital（Bangkok）", query: "MedPark Hospital Bangkok Thailand", title: "medpark", address: "bangkok", gl: "th"}
@@ -75,23 +80,23 @@ targets:
       - {name: "Phyathai 2 Hospital（Bangkok）", query: "Phyathai 2 Hospital Bangkok Thailand", title: "phyathai 2", address: "bangkok", gl: "th"}
   - entity: "Sunway Medical Centre"
     locations:
-      - {name: "Sunway Medical Centre（Bandar Sunway）", query: "Sunway Medical Centre Bandar Sunway Malaysia", title: "sunway medical centre", address: "selangor", gl: "my"}
+      - {name: "Sunway Medical Centre（Bandar Sunway）", query: "Sunway Medical Centre Bandar Sunway Malaysia", title: "Sunway Medical Centre", address: "selangor", gl: "my", select_first: true}
   - entity: "KPJ Healthcare"
     locations:
-      - {name: "KPJ Damansara Specialist Hospital", query: "KPJ Damansara Specialist Hospital Malaysia", title: "kpj damansara", address: "petaling jaya", gl: "my"}
-      - {name: "KPJ Ampang Puteri Specialist Hospital", query: "KPJ Ampang Puteri Specialist Hospital Malaysia", title: "kpj ampang", address: "ampang", gl: "my"}
+      - {name: "KPJ Damansara Specialist Hospital", query: "KPJ Damansara Specialist Hospital Malaysia", title: "Damansara Specialist Hospital", address: "petaling jaya", gl: "my", select_first: true}
+      - {name: "KPJ Ampang Puteri Specialist Hospital", query: "KPJ Ampang Puteri Specialist Hospital Malaysia", title: "Ampang Puteri Specialist Hospital", address: "ampang", gl: "my", select_first: true}
   - entity: "Mahkota Medical Centre"
     locations:
-      - {name: "Mahkota Medical Centre（Melaka）", query: "Mahkota Medical Centre Melaka Malaysia", title: "mahkota medical", address: "melaka", gl: "my"}
+      - {name: "Mahkota Medical Centre（Melaka）", query: "Mahkota Medical Centre Melaka Malaysia", title: "Mahkota Specialist Hospital Melaka", address: "melaka", gl: "my", select_first: true}
   - entity: "Raffles Medical Group"
     locations:
       - {name: "Raffles Hospital（Singapore）", query: "Raffles Hospital Singapore", title: "raffles hospital", address: "singapore", gl: "sg"}
   - entity: "Singapore General Hospital"
     locations:
-      - {name: "Singapore General Hospital", query: "Singapore General Hospital Singapore", title: "singapore general hospital", address: "singapore", gl: "sg"}
+      - {name: "Singapore General Hospital", query: "Singapore General Hospital Singapore", title: "Singapore General Hospital", address: "singapore", gl: "sg", select_first: true}
   - entity: "Apollo Hospitals"
     locations:
-      - {name: "Apollo Hospitals（Greams Road, Chennai）", query: "Apollo Hospitals Greams Road Chennai India", title: "apollo", address: "chennai", gl: "in"}
+      - {name: "Apollo Hospitals（Greams Road, Chennai）", query: "Apollo Hospitals Greams Road Chennai India", fallback_queries: ["Apollo Hospitals Greams Road Chennai", "Apollo Hospital Greams Road Chennai"], title: "apollo", address: "chennai", gl: "in"}
       - {name: "Apollo Hospitals（Bannerghatta Road, Bengaluru）", query: "Apollo Hospitals Bannerghatta Road Bengaluru India", title: "apollo", address: "bengaluru", gl: "in"}
   - entity: "Aster DM Healthcare"
     locations:

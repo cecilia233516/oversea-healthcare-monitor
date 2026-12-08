@@ -63,13 +63,19 @@ target_names = [t.get("entity") for t in targets]
 locations = [loc for t in targets for loc in t.get("locations", [])]
 check("口碑: 目标与 26 实体一一对应",
       len(target_names) == len(set(target_names)) and set(target_names) == entities)
-check("口碑: 29 个具体院区", len(locations) == 29, f"实际 {len(locations)}")
+check("口碑: 32 个具体院区", len(locations) == 32, f"实际 {len(locations)}")
 check("口碑: 3 个集团／品牌不生成评分",
       sum(t.get("mode") == "group_only" for t in targets) == 3)
 check("口碑: 每个具体院区均有查询词和双重校验词",
       all(loc.get("query") and loc.get("title") and loc.get("address") for loc in locations))
 check("口碑: 集团模式不包含院区",
       all(not t.get("locations") for t in targets if t.get("mode") == "group_only"))
+bangkok = next(t for t in targets if t.get("entity") == "Bangkok Hospital Group")
+check("口碑: Bangkok Hospital Group 覆盖曼谷 4 个医院实体",
+      len(bangkok.get("locations", [])) == 4
+      and all(loc.get("address") == "bangkok" for loc in bangkok["locations"]))
+check("口碑: 首候选模式必须指定完整候选名称",
+      all(loc.get("title") and loc["title"].strip() == loc["title"] for loc in locations if loc.get("select_first")))
 workflow = (ROOT/".github"/"workflows"/"daily.yml").read_text(encoding="utf-8")
 check("每日任务: 主任务与两次重试均启用口碑采集",
       workflow.count('REVIEWS_REQUIRED: "1"') == 3)
