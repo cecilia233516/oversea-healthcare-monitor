@@ -9,7 +9,7 @@
   "anchor_entity": "Bumrungrad International Hospital",
   "anchor_query": "Bumrungrad Hospital",
   "calibration": "各批次共同锚点在完整窗口内的均值=100；校准值可超过100",
-  "fetched_at": "2026-12-08T02:32:09.604854+00:00",
+  "fetched_at": "2026-12-08T11:41:10.348713+00:00",
   "date": "2026-12-07",
   "is_demo": false,
   "status": "partial",
@@ -18,114 +18,114 @@
     {
       "entity": "IHH Healthcare",
       "query": "IHH Healthcare",
-      "value": 112.7,
-      "delta": 60.9,
-      "raw_value": 50.0,
+      "value": 127.5,
+      "delta": 71.2,
+      "raw_value": 34.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 112.7
+          "value": 127.5
         },
         {
           "date": "2026-12-02",
-          "value": 90.2
+          "value": 97.5
         },
         {
           "date": "2026-12-03",
-          "value": 105.9
+          "value": 116.2
         },
         {
           "date": "2026-12-04",
-          "value": 85.6
+          "value": 97.5
         },
         {
           "date": "2026-12-05",
-          "value": 56.3
+          "value": 60.0
         },
         {
           "date": "2026-12-06",
-          "value": 51.8
+          "value": 56.2
         },
         {
           "date": "2026-12-07",
-          "value": 112.7
+          "value": 127.5
         }
       ]
     },
     {
       "entity": "Mount Elizabeth Hospital",
       "query": "Mount Elizabeth Hospital",
-      "value": 60.9,
-      "delta": 2.3,
-      "raw_value": 27.0,
+      "value": 71.2,
+      "delta": 7.5,
+      "raw_value": 19.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 87.9
+          "value": 97.5
         },
         {
           "date": "2026-12-02",
-          "value": 74.4
+          "value": 82.5
         },
         {
           "date": "2026-12-03",
-          "value": 81.1
+          "value": 93.8
         },
         {
           "date": "2026-12-04",
-          "value": 67.6
+          "value": 75.0
         },
         {
           "date": "2026-12-05",
-          "value": 54.1
+          "value": 60.0
         },
         {
           "date": "2026-12-06",
-          "value": 58.6
+          "value": 63.8
         },
         {
           "date": "2026-12-07",
-          "value": 60.9
+          "value": 71.2
         }
       ]
     },
     {
       "entity": "Parkway East Hospital",
       "query": "Parkway East Hospital",
-      "value": 18.0,
-      "delta": 2.3,
-      "raw_value": 8.0,
+      "value": 15.0,
+      "delta": -7.5,
+      "raw_value": 4.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 22.5
+          "value": 30.0
         },
         {
           "date": "2026-12-02",
-          "value": 18.0
+          "value": 18.8
         },
         {
           "date": "2026-12-03",
-          "value": 29.3
+          "value": 33.8
         },
         {
           "date": "2026-12-04",
-          "value": 29.3
+          "value": 30.0
         },
         {
           "date": "2026-12-05",
-          "value": 20.3
+          "value": 22.5
         },
         {
           "date": "2026-12-06",
-          "value": 15.8
+          "value": 22.5
         },
         {
           "date": "2026-12-07",
-          "value": 18.0
+          "value": 15.0
         }
       ]
     },
@@ -170,228 +170,228 @@
     {
       "entity": "Pantai Hospitals",
       "query": "Pantai Hospital",
-      "value": 610.7,
-      "delta": 139.3,
-      "raw_value": 57.0,
+      "value": 717.8,
+      "delta": 184.0,
+      "raw_value": 39.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 621.4
+          "value": 699.4
         },
         {
           "date": "2026-12-02",
-          "value": 578.6
+          "value": 662.6
         },
         {
           "date": "2026-12-03",
-          "value": 535.7
+          "value": 607.4
         },
         {
           "date": "2026-12-04",
-          "value": 535.7
+          "value": 607.4
         },
         {
           "date": "2026-12-05",
-          "value": 503.6
+          "value": 570.6
         },
         {
           "date": "2026-12-06",
-          "value": 471.4
+          "value": 533.7
         },
         {
           "date": "2026-12-07",
-          "value": 610.7
+          "value": 717.8
         }
       ]
     },
     {
       "entity": "Gleneagles Kuala Lumpur",
       "query": "Gleneagles Kuala Lumpur",
-      "value": 96.4,
-      "delta": 32.1,
-      "raw_value": 9.0,
+      "value": 110.4,
+      "delta": 36.8,
+      "raw_value": 6.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 117.9
+          "value": 147.2
         },
         {
           "date": "2026-12-02",
-          "value": 128.6
+          "value": 128.8
         },
         {
           "date": "2026-12-03",
-          "value": 107.1
+          "value": 128.8
         },
         {
           "date": "2026-12-04",
-          "value": 107.1
+          "value": 110.4
         },
         {
           "date": "2026-12-05",
-          "value": 75.0
+          "value": 73.6
         },
         {
           "date": "2026-12-06",
-          "value": 64.3
+          "value": 73.6
         },
         {
           "date": "2026-12-07",
-          "value": 96.4
+          "value": 110.4
         }
       ]
     },
     {
       "entity": "Subang Jaya Medical Centre",
       "query": "Subang Jaya Medical Centre",
-      "value": 64.3,
-      "delta": 21.4,
-      "raw_value": 6.0,
+      "value": 73.6,
+      "delta": 18.4,
+      "raw_value": 4.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 75.0
+          "value": 73.6
         },
         {
           "date": "2026-12-02",
-          "value": 64.3
+          "value": 73.6
         },
         {
           "date": "2026-12-03",
-          "value": 64.3
+          "value": 73.6
         },
         {
           "date": "2026-12-04",
-          "value": 64.3
+          "value": 73.6
         },
         {
           "date": "2026-12-05",
-          "value": 64.3
+          "value": 73.6
         },
         {
           "date": "2026-12-06",
-          "value": 42.9
+          "value": 55.2
         },
         {
           "date": "2026-12-07",
-          "value": 64.3
+          "value": 73.6
         }
       ]
     },
     {
       "entity": "Island Hospital",
       "query": "Island Hospital Penang",
-      "value": 75.0,
-      "delta": 21.4,
-      "raw_value": 7.0,
+      "value": 92.0,
+      "delta": 36.8,
+      "raw_value": 5.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 96.4
+          "value": 110.4
         },
         {
           "date": "2026-12-02",
-          "value": 85.7
+          "value": 92.0
         },
         {
           "date": "2026-12-03",
-          "value": 96.4
+          "value": 110.4
         },
         {
           "date": "2026-12-04",
-          "value": 96.4
+          "value": 110.4
         },
         {
           "date": "2026-12-05",
-          "value": 75.0
+          "value": 92.0
         },
         {
           "date": "2026-12-06",
-          "value": 53.6
+          "value": 55.2
         },
         {
           "date": "2026-12-07",
-          "value": 75.0
+          "value": 92.0
         }
       ]
     },
     {
       "entity": "Prince Court Medical Centre",
       "query": "Prince Court Medical Centre",
-      "value": 66.2,
-      "delta": 46.1,
-      "raw_value": 23.0,
+      "value": 77.6,
+      "delta": 51.7,
+      "raw_value": 9.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 54.7
+          "value": 51.7
         },
         {
           "date": "2026-12-02",
-          "value": 57.6
+          "value": 60.3
         },
         {
           "date": "2026-12-03",
-          "value": 60.5
+          "value": 60.3
         },
         {
           "date": "2026-12-04",
-          "value": 40.3
+          "value": 43.1
         },
         {
           "date": "2026-12-05",
-          "value": 37.4
+          "value": 34.5
         },
         {
           "date": "2026-12-06",
-          "value": 20.2
+          "value": 25.9
         },
         {
           "date": "2026-12-07",
-          "value": 66.2
+          "value": 77.6
         }
       ]
     },
     {
       "entity": "Fortis Healthcare",
       "query": "Fortis Healthcare",
-      "value": 204.4,
-      "delta": 152.6,
-      "raw_value": 71.0,
+      "value": 241.4,
+      "delta": 189.7,
+      "raw_value": 28.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 141.1
+          "value": 146.6
         },
         {
           "date": "2026-12-02",
-          "value": 126.7
+          "value": 137.9
         },
         {
           "date": "2026-12-03",
-          "value": 287.9
+          "value": 301.7
         },
         {
           "date": "2026-12-04",
-          "value": 218.8
+          "value": 232.8
         },
         {
           "date": "2026-12-05",
-          "value": 57.6
+          "value": 51.7
         },
         {
           "date": "2026-12-06",
-          "value": 51.8
+          "value": 51.7
         },
         {
           "date": "2026-12-07",
-          "value": 204.4
+          "value": 241.4
         }
       ]
     },
@@ -401,7 +401,7 @@
       "value": 0.0,
       "delta": 0.0,
       "raw_value": 0.0,
-      "status": "insufficient",
+      "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
@@ -417,7 +417,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 0.0
+          "value": 17.2
         },
         {
           "date": "2026-12-05",
@@ -436,152 +436,152 @@
     {
       "entity": "Bumrungrad International Hospital",
       "query": "Bumrungrad Hospital",
-      "value": 96.9,
-      "delta": -13.5,
-      "raw_value": 43.0,
+      "value": 116.2,
+      "delta": -11.2,
+      "raw_value": 31.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 121.7
+          "value": 146.2
         },
         {
           "date": "2026-12-02",
-          "value": 135.2
+          "value": 153.8
         },
         {
           "date": "2026-12-03",
-          "value": 130.7
+          "value": 146.2
         },
         {
           "date": "2026-12-04",
-          "value": 124.0
+          "value": 135.0
         },
         {
           "date": "2026-12-05",
-          "value": 101.4
+          "value": 120.0
         },
         {
           "date": "2026-12-06",
-          "value": 110.4
+          "value": 127.5
         },
         {
           "date": "2026-12-07",
-          "value": 96.9
+          "value": 116.2
         }
       ]
     },
     {
       "entity": "Samitivej Hospitals",
       "query": "Samitivej Hospital",
-      "value": 37.4,
-      "delta": -25.9,
-      "raw_value": 13.0,
+      "value": 51.7,
+      "delta": -8.6,
+      "raw_value": 6.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 77.7
+          "value": 86.2
         },
         {
           "date": "2026-12-02",
-          "value": 60.5
+          "value": 60.3
         },
         {
           "date": "2026-12-03",
-          "value": 77.7
+          "value": 77.6
         },
         {
           "date": "2026-12-04",
-          "value": 83.5
+          "value": 86.2
         },
         {
           "date": "2026-12-05",
-          "value": 74.9
+          "value": 77.6
         },
         {
           "date": "2026-12-06",
-          "value": 63.3
+          "value": 60.3
         },
         {
           "date": "2026-12-07",
-          "value": 37.4
+          "value": 51.7
         }
       ]
     },
     {
       "entity": "Bangkok Hospital Group",
       "query": "Bangkok Hospital",
-      "value": 448.8,
-      "delta": -18.4,
-      "raw_value": 73.0,
+      "value": 495.8,
+      "delta": 0.0,
+      "raw_value": 59.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 577.9
+          "value": 630.3
         },
         {
           "date": "2026-12-02",
-          "value": 559.4
+          "value": 588.2
         },
         {
           "date": "2026-12-03",
-          "value": 541.0
+          "value": 571.4
         },
         {
           "date": "2026-12-04",
-          "value": 528.7
+          "value": 571.4
         },
         {
           "date": "2026-12-05",
-          "value": 504.1
+          "value": 537.8
         },
         {
           "date": "2026-12-06",
-          "value": 467.2
+          "value": 495.8
         },
         {
           "date": "2026-12-07",
-          "value": 448.8
+          "value": 495.8
         }
       ]
     },
     {
       "entity": "MedPark Hospital",
       "query": "MedPark Hospital",
-      "value": 18.4,
-      "delta": -6.1,
-      "raw_value": 3.0,
+      "value": 33.6,
+      "delta": 8.4,
+      "raw_value": 4.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 61.5
+          "value": 58.8
         },
         {
           "date": "2026-12-02",
-          "value": 43.0
+          "value": 50.4
         },
         {
           "date": "2026-12-03",
-          "value": 55.3
+          "value": 58.8
         },
         {
           "date": "2026-12-04",
-          "value": 49.2
+          "value": 50.4
         },
         {
           "date": "2026-12-05",
-          "value": 43.0
+          "value": 50.4
         },
         {
           "date": "2026-12-06",
-          "value": 24.6
+          "value": 25.2
         },
         {
           "date": "2026-12-07",
-          "value": 18.4
+          "value": 33.6
         }
       ]
     },
@@ -595,7 +595,7 @@
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 12.3
+          "value": 8.4
         },
         {
           "date": "2026-12-02",
@@ -626,38 +626,38 @@
     {
       "entity": "Thonburi Hospital",
       "query": "Thonburi Hospital",
-      "value": 6.1,
-      "delta": -6.1,
+      "value": 8.4,
+      "delta": 8.4,
       "raw_value": 1.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 0.0
+          "value": 8.4
         },
         {
           "date": "2026-12-02",
-          "value": 18.4
+          "value": 16.8
         },
         {
           "date": "2026-12-03",
-          "value": 18.4
+          "value": 16.8
         },
         {
           "date": "2026-12-04",
-          "value": 0.0
+          "value": 8.4
         },
         {
           "date": "2026-12-05",
-          "value": 12.3
+          "value": 0.0
         },
         {
           "date": "2026-12-06",
-          "value": 12.3
+          "value": 0.0
         },
         {
           "date": "2026-12-07",
-          "value": 6.1
+          "value": 8.4
         }
       ]
     },
@@ -671,15 +671,15 @@
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 10.0
+          "value": 9.6
         },
         {
           "date": "2026-12-02",
-          "value": 10.0
+          "value": 9.6
         },
         {
           "date": "2026-12-03",
-          "value": 20.0
+          "value": 9.6
         },
         {
           "date": "2026-12-04",
@@ -687,7 +687,7 @@
         },
         {
           "date": "2026-12-05",
-          "value": 10.0
+          "value": 9.6
         },
         {
           "date": "2026-12-06",
@@ -702,311 +702,311 @@
     {
       "entity": "Phyathai Hospital Group",
       "query": "Phyathai Hospital",
-      "value": 10.0,
-      "delta": 10.0,
+      "value": 9.6,
+      "delta": 0.0,
       "raw_value": 1.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 30.0
+          "value": 28.8
         },
         {
           "date": "2026-12-02",
-          "value": 20.0
+          "value": 19.2
         },
         {
           "date": "2026-12-03",
-          "value": 20.0
+          "value": 19.2
         },
         {
           "date": "2026-12-04",
-          "value": 20.0
+          "value": 28.8
         },
         {
           "date": "2026-12-05",
-          "value": 20.0
+          "value": 28.8
         },
         {
           "date": "2026-12-06",
-          "value": 0.0
+          "value": 9.6
         },
         {
           "date": "2026-12-07",
-          "value": 10.0
+          "value": 9.6
         }
       ]
     },
     {
       "entity": "Sunway Medical Centre",
       "query": "Sunway Medical Centre",
-      "value": 520.0,
-      "delta": 140.0,
-      "raw_value": 52.0,
+      "value": 557.7,
+      "delta": 182.7,
+      "raw_value": 58.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 600.0
+          "value": 615.4
         },
         {
           "date": "2026-12-02",
-          "value": 580.0
+          "value": 586.5
         },
         {
           "date": "2026-12-03",
-          "value": 560.0
+          "value": 576.9
         },
         {
           "date": "2026-12-04",
-          "value": 580.0
+          "value": 586.5
         },
         {
           "date": "2026-12-05",
-          "value": 420.0
+          "value": 413.5
         },
         {
           "date": "2026-12-06",
-          "value": 380.0
+          "value": 375.0
         },
         {
           "date": "2026-12-07",
-          "value": 520.0
+          "value": 557.7
         }
       ]
     },
     {
       "entity": "KPJ Healthcare",
       "query": "KPJ Healthcare",
-      "value": 50.0,
-      "delta": 10.0,
+      "value": 48.1,
+      "delta": 0.0,
       "raw_value": 5.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 60.0
+          "value": 67.3
         },
         {
           "date": "2026-12-02",
-          "value": 40.0
+          "value": 48.1
         },
         {
           "date": "2026-12-03",
-          "value": 60.0
+          "value": 57.7
         },
         {
           "date": "2026-12-04",
-          "value": 60.0
+          "value": 48.1
         },
         {
           "date": "2026-12-05",
-          "value": 30.0
+          "value": 28.8
         },
         {
           "date": "2026-12-06",
-          "value": 40.0
+          "value": 48.1
         },
         {
           "date": "2026-12-07",
-          "value": 50.0
+          "value": 48.1
         }
       ]
     },
     {
       "entity": "Mahkota Medical Centre",
       "query": "Mahkota Medical Centre",
-      "value": 49.5,
-      "delta": 22.0,
+      "value": 59.9,
+      "delta": 26.6,
       "raw_value": 9.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 49.5
+          "value": 59.9
         },
         {
           "date": "2026-12-02",
-          "value": 49.5
+          "value": 59.9
         },
         {
           "date": "2026-12-03",
-          "value": 55.0
+          "value": 66.5
         },
         {
           "date": "2026-12-04",
-          "value": 38.5
+          "value": 46.6
         },
         {
           "date": "2026-12-05",
-          "value": 27.5
+          "value": 33.3
         },
         {
           "date": "2026-12-06",
-          "value": 27.5
+          "value": 33.3
         },
         {
           "date": "2026-12-07",
-          "value": 49.5
+          "value": 59.9
         }
       ]
     },
     {
       "entity": "Raffles Medical Group",
       "query": "Raffles Medical Group",
-      "value": 22.0,
-      "delta": 0.0,
-      "raw_value": 4.0,
+      "value": 33.3,
+      "delta": 13.3,
+      "raw_value": 5.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 22.0
+          "value": 26.6
         },
         {
           "date": "2026-12-02",
-          "value": 27.5
+          "value": 26.6
         },
         {
           "date": "2026-12-03",
-          "value": 33.0
+          "value": 33.3
         },
         {
           "date": "2026-12-04",
-          "value": 33.0
+          "value": 33.3
         },
         {
           "date": "2026-12-05",
-          "value": 11.0
+          "value": 20.0
         },
         {
           "date": "2026-12-06",
-          "value": 22.0
+          "value": 20.0
         },
         {
           "date": "2026-12-07",
-          "value": 22.0
+          "value": 33.3
         }
       ]
     },
     {
       "entity": "Singapore General Hospital",
       "query": "Singapore General Hospital",
-      "value": 93.6,
-      "delta": 33.0,
-      "raw_value": 17.0,
+      "value": 119.7,
+      "delta": 46.6,
+      "raw_value": 18.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 148.6
+          "value": 172.9
         },
         {
           "date": "2026-12-02",
-          "value": 121.1
+          "value": 139.7
         },
         {
           "date": "2026-12-03",
-          "value": 115.6
+          "value": 133.0
         },
         {
           "date": "2026-12-04",
-          "value": 126.6
+          "value": 139.7
         },
         {
           "date": "2026-12-05",
-          "value": 71.6
+          "value": 73.2
         },
         {
           "date": "2026-12-06",
-          "value": 60.6
+          "value": 73.2
         },
         {
           "date": "2026-12-07",
-          "value": 93.6
+          "value": 119.7
         }
       ]
     },
     {
       "entity": "Apollo Hospitals",
       "query": "Apollo Hospitals",
-      "value": 385.3,
-      "delta": 137.6,
-      "raw_value": 70.0,
+      "value": 452.3,
+      "delta": 166.3,
+      "raw_value": 68.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 467.9
+          "value": 512.2
         },
         {
           "date": "2026-12-02",
-          "value": 423.9
+          "value": 478.9
         },
         {
           "date": "2026-12-03",
-          "value": 423.9
+          "value": 465.6
         },
         {
           "date": "2026-12-04",
-          "value": 412.8
+          "value": 452.3
         },
         {
           "date": "2026-12-05",
-          "value": 319.3
+          "value": 372.5
         },
         {
           "date": "2026-12-06",
-          "value": 247.7
+          "value": 286.0
         },
         {
           "date": "2026-12-07",
-          "value": 385.3
+          "value": 452.3
         }
       ]
     },
     {
       "entity": "Aster DM Healthcare",
       "query": "Aster DM Healthcare",
-      "value": 59.5,
-      "delta": 33.3,
-      "raw_value": 25.0,
+      "value": 70.1,
+      "delta": 40.4,
+      "raw_value": 33.0,
       "status": "ok",
       "trend": [
         {
           "date": "2026-12-01",
-          "value": 66.6
+          "value": 78.6
         },
         {
           "date": "2026-12-02",
-          "value": 47.6
+          "value": 57.4
         },
         {
           "date": "2026-12-03",
-          "value": 54.7
+          "value": 61.6
         },
         {
           "date": "2026-12-04",
-          "value": 76.1
+          "value": 85.0
         },
         {
           "date": "2026-12-05",
-          "value": 23.8
+          "value": 21.2
         },
         {
           "date": "2026-12-06",
-          "value": 26.2
+          "value": 29.7
         },
         {
           "date": "2026-12-07",
-          "value": 59.5
+          "value": 70.1
         }
       ]
     }
   ],
   "requests": [
     {
-      "search_id": "6b176c0a122bd1273174c0f2",
+      "search_id": "6b17ecbd47526658362420da",
       "queries": [
         "Bumrungrad Hospital",
         "IHH Healthcare",
@@ -1014,11 +1014,11 @@
         "Parkway East Hospital",
         "Parkway Pantai"
       ],
-      "anchor_mean": 44.3667,
-      "scale": 2.2539444
+      "anchor_mean": 26.6667,
+      "scale": 3.75
     },
     {
-      "search_id": "6b176c13539381323960535b",
+      "search_id": "6b17ecc0c1c556f57d729e33",
       "queries": [
         "Bumrungrad Hospital",
         "Pantai Hospital",
@@ -1026,11 +1026,11 @@
         "Subang Jaya Medical Centre",
         "Island Hospital Penang"
       ],
-      "anchor_mean": 9.3333,
-      "scale": 10.71428571
+      "anchor_mean": 5.4333,
+      "scale": 18.40490798
     },
     {
-      "search_id": "6b176c164188d584c0254228",
+      "search_id": "6b17ecc3dafa5f84f7858b0b",
       "queries": [
         "Bumrungrad Hospital",
         "Prince Court Medical Centre",
@@ -1038,11 +1038,11 @@
         "Acibadem Healthcare",
         "Samitivej Hospital"
       ],
-      "anchor_mean": 34.7333,
-      "scale": 2.87907869
+      "anchor_mean": 11.6,
+      "scale": 8.62068966
     },
     {
-      "search_id": "6b176c1c0f830df22184a547",
+      "search_id": "6b17ecc72338efeba56e6d3a",
       "queries": [
         "Bumrungrad Hospital",
         "Bangkok Hospital",
@@ -1050,11 +1050,11 @@
         "Bangkok Dusit Medical Services",
         "Thonburi Hospital"
       ],
-      "anchor_mean": 16.2667,
-      "scale": 6.14754098
+      "anchor_mean": 11.9,
+      "scale": 8.40336134
     },
     {
-      "search_id": "6b176c2088f29122e6e2e358",
+      "search_id": "6b17eccf76f9c3342e1f2213",
       "queries": [
         "Bumrungrad Hospital",
         "Praram 9 Hospital",
@@ -1062,11 +1062,11 @@
         "Sunway Medical Centre",
         "KPJ Healthcare"
       ],
-      "anchor_mean": 10.0,
-      "scale": 10.0
+      "anchor_mean": 10.4,
+      "scale": 9.61538462
     },
     {
-      "search_id": "6b176c25e5ed39c57c1bd7e4",
+      "search_id": "6b17ecd269ae7a6814c8a6cc",
       "queries": [
         "Bumrungrad Hospital",
         "Mahkota Medical Centre",
@@ -1074,17 +1074,17 @@
         "Singapore General Hospital",
         "Apollo Hospitals"
       ],
-      "anchor_mean": 18.1667,
-      "scale": 5.50458716
+      "anchor_mean": 15.0333,
+      "scale": 6.6518847
     },
     {
-      "search_id": "6b176c2794c42b1b139474c3",
+      "search_id": "6b17ecd516c0e217111880dd",
       "queries": [
         "Bumrungrad Hospital",
         "Aster DM Healthcare"
       ],
-      "anchor_mean": 42.0333,
-      "scale": 2.37906423
+      "anchor_mean": 47.0667,
+      "scale": 2.12464589
     }
   ]
 }
