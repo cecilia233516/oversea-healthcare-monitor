@@ -3,7 +3,7 @@
   const data = JSON.parse(document.getElementById("monitor-data").textContent);
   const $ = (selector) => document.querySelector(selector);
   const $$ = (selector) => [...document.querySelectorAll(selector)];
-  const state = { summaryMode: "country", showEmpty: false, heatExpanded: false, range: "today", country: "", group: "", type: "", query: "", entity: "", visible: 20, reputationView: "ratings", reviewCountry: "", reviewEntity: "", reviewSentiment: "", reviewQuery: "", reviewNewOnly: false, reputationVisible: 12, commentVisible: 12 };
+  const state = { summaryMode: "country", showEmpty: false, heatExpanded: false, range: "today", country: "", group: "", type: "", query: "", entity: "", visible: 20, reputationView: "ratings", reviewCountry: "", reviewEntity: "", reviewSentiment: "", reviewQuery: "", reviewNewOnly: false, reputationVisible: 12, commentVisible: 12, crossView: "overview", crossPlatform: "", crossMetric: "spend" };
   let toastTimer;
 
   const esc = (value) => String(value ?? "").replace(/[&<>'"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" }[char]));
@@ -292,6 +292,189 @@
     showToast(`已导出 ${rows.length} 条记录`);
   }
 
+  const crossBorder = data.crossBorder || { meta: {}, platforms: [], features: [] };
+  const crossMetricMeta = {
+    spend: { tab: "投放消耗", kpi: "演示投放消耗", unit: "美元" },
+    clicks: { tab: "点击量", kpi: "演示点击量", unit: "次" },
+    leads: { tab: "有效线索", kpi: "演示有效线索", unit: "条" },
+    activeUsers: { tab: "活跃用户", kpi: "演示活跃用户", unit: "人" }
+  };
+  const filteredCrossPlatforms = () => crossBorder.platforms.filter((platform) => !state.crossPlatform || platform.id === state.crossPlatform);
+  const crossNewsRows = (platforms) => platforms.flatMap((platform) => (platform.news || []).map((news) => ({ ...news, platform }))).sort((a, b) => b.date.localeCompare(a.date));
+  const crossNumber = (value) => Number(value || 0).toLocaleString("zh-CN", { maximumFractionDigits: 1 });
+  const crossMetricValue = (key, value) => `${crossNumber(value)} ${crossMetricMeta[key].unit}`;
+
+  function renderCrossOverview(platforms) {
+    return `<div class="cross-platform-grid">${platforms.map((platform) => `<article class="cross-platform-card">
+      <div class="cross-card-head"><span class="cross-card-index">PLATFORM ${esc(platform.index)}</span><span class="cross-stage ${esc(platform.stageTone)}">${esc(platform.stage)}</span></div>
+      <h3>${esc(platform.name)}</h3><p class="cross-company">${esc(platform.company)} / ${esc(platform.product)}</p>
+      <p class="cross-card-summary">${esc(platform.summary)}</p>
+      <div class="cross-tags">${(platform.highlights || []).map((tag) => `<span>${esc(tag)}</span>`).join("")}</div>
+      <dl class="cross-platform-facts">
+        <div><dt>平台类型</dt><dd>${esc(platform.category)}</dd></div>
+        <div><dt>市场口径</dt><dd>${esc(platform.market)}</dd></div>
+        <div><dt>入口形态</dt><dd>${esc(platform.channel)}</dd></div>
+        <div><dt>资料更新</dt><dd>${esc(platform.updated)}</dd></div>
+      </dl>
+      <div class="cross-card-actions"><button type="button" data-cross-jump="news" data-cross-id="${esc(platform.id)}">查看 ${platform.news?.length || 0} 条公开动态 →</button><button type="button" data-cross-jump="ads" data-cross-id="${esc(platform.id)}">查看演示投放与使用 →</button></div>
+    </article>`).join("")}</div>`;
+  }
+
+  function renderCrossNews(platforms) {
+    const rows = crossNewsRows(platforms);
+    return `<div class="cross-news-list">${rows.map((news) => `<article class="cross-news-item">
+      <time class="cross-news-date" datetime="${esc(news.date)}">${esc(news.displayDate || news.date)}</time>
+      <div><div class="cross-news-meta"><span class="cross-news-platform">${esc(news.platform.name)}</span><span class="cross-news-type">${esc(news.type)}</span><span>${esc(news.source)}</span></div>
+      <h3>${esc(news.title)}</h3><p>${esc(news.summary)}</p>
+      <a class="cross-source-link" href="${esc(news.url)}" target="_blank" rel="noopener noreferrer" aria-label="打开来源：${esc(news.title)}">复核原始来源 ↗</a></div>
+    </article>`).join("")}</div>`;
+  }
+
+  function featureStatusClass(status) {
+    if (status === "未披露") return "undisclosed";
+    if (status === "已规划") return "planned";
+    return "";
+  }
+
+  function renderCrossFeatures(platforms) {
+    const style = `--platform-count:${platforms.length}`;
+    return `<p class="cross-feature-intro">按同一功能维度对照公开口径。“未披露”不等于“不支持”；“已规划”与“已上线”分别标注。</p>
+      <div class="cross-feature-matrix" style="${style}">
+        <div class="cross-feature-head"><span>功能维度</span>${platforms.map((platform) => `<span>${esc(platform.shortName || platform.name)}</span>`).join("")}</div>
+        ${crossBorder.features.map((feature) => `<article class="cross-feature-row">
+          <h3 class="cross-feature-label">${esc(feature.label)}</h3>
+          <div class="cross-feature-cells">${platforms.map((platform) => {
+            const cell = feature.cells?.[platform.id] || { status: "未披露", text: "公开资料未披露。" };
+            return `<div class="cross-feature-cell" data-label="${esc(platform.name)}"><span class="feature-status ${featureStatusClass(cell.status)}">${esc(cell.status)}</span><p>${esc(cell.text)}</p></div>`;
+          }).join("")}</div>
+        </article>`).join("")}
+      </div>`;
+  }
+
+  function renderCrossAds(platforms) {
+    const metric = crossMetricMeta[state.crossMetric];
+    const ranked = [...platforms].sort((a, b) => (b.demo?.[state.crossMetric] || 0) - (a.demo?.[state.crossMetric] || 0));
+    const maxValue = Math.max(1, ...ranked.map((platform) => platform.demo?.[state.crossMetric] || 0));
+    const total = platforms.reduce((sum, platform) => sum + (platform.demo?.[state.crossMetric] || 0), 0);
+    return `<div class="cross-demo-warning"><strong>演示数据 · 不代表真实投放、真实用户或真实经营表现</strong><span>演示周期：${esc(crossBorder.meta.demoPeriod || "未标注")}；币种：${esc(crossBorder.meta.demoCurrency || "美元")}。未来接入广告平台、应用商店或内部分析后再替换为真实口径。</span></div>
+      <div class="cross-metric-tabs" role="group" aria-label="切换演示指标">${Object.entries(crossMetricMeta).map(([key, item]) => `<button type="button" data-cross-metric="${key}" class="${key === state.crossMetric ? "active" : ""}" aria-pressed="${key === state.crossMetric}">${esc(item.tab)}</button>`).join("")}</div>
+      <div class="cross-bar-chart"><div class="cross-chart-title"><strong>${esc(metric.tab)}对比</strong><span>当前合计：${esc(crossMetricValue(state.crossMetric, total))} · 演示</span></div>
+        ${ranked.map((platform) => {
+          const value = platform.demo?.[state.crossMetric] || 0;
+          return `<div class="cross-bar-row"><div class="cross-bar-name"><strong>${esc(platform.name)}</strong><small>${esc(platform.stage)}</small></div><div class="cross-bar-track" aria-hidden="true"><i style="width:${Math.max(0, value / maxValue * 100)}%"></i></div><div class="cross-bar-value">${esc(crossMetricValue(state.crossMetric, value))}</div></div>`;
+        }).join("")}
+      </div>
+      <div class="cross-ads-table" role="table" aria-label="跨境平台海外投放与使用演示指标">
+        <div class="cross-ads-table-header" role="row"><span>平台</span><span>消耗（美元）</span><span>点击 / CTR</span><span>线索 / CPL</span><span>活跃用户</span><span>演示渠道与区域</span></div>
+        ${ranked.map((platform) => {
+          const demo = platform.demo || {};
+          const ctr = demo.impressions ? demo.clicks / demo.impressions * 100 : 0;
+          const cpl = demo.leads ? demo.spend / demo.leads : 0;
+          return `<article class="cross-ad-row" role="row">
+            <div class="cross-ad-cell cross-ad-name" role="cell"><strong>${esc(platform.name)}</strong><small>${esc(platform.product)}</small></div>
+            <div class="cross-ad-cell" role="cell" data-label="演示消耗（美元）"><b>${crossNumber(demo.spend)}</b><small>${crossNumber(demo.impressions)} 次展示</small></div>
+            <div class="cross-ad-cell" role="cell" data-label="演示点击 / CTR"><b>${crossNumber(demo.clicks)}</b><small>CTR ${ctr.toFixed(2)}%</small></div>
+            <div class="cross-ad-cell" role="cell" data-label="演示线索 / CPL"><b>${crossNumber(demo.leads)}</b><small>CPL ${cpl.toFixed(2)} 美元</small></div>
+            <div class="cross-ad-cell" role="cell" data-label="演示活跃用户"><b>${crossNumber(demo.activeUsers)}</b><small>非真实用户统计</small></div>
+            <div class="cross-ad-cell cross-ad-region" role="cell" data-label="演示渠道与区域">${esc(demo.region)}<br>${(demo.channels || []).map(esc).join(" · ")}</div>
+          </article>`;
+        }).join("")}
+      </div>`;
+  }
+
+  function renderCrossBorder() {
+    const meta = crossBorder.meta || {};
+    const platforms = filteredCrossPlatforms();
+    const newsCount = platforms.reduce((sum, platform) => sum + (platform.news || []).length, 0);
+    const latest = platforms.map((platform) => platform.updated).filter(Boolean).sort().pop() || "—";
+    const metric = crossMetricMeta[state.crossMetric];
+    const metricTotal = platforms.reduce((sum, platform) => sum + (platform.demo?.[state.crossMetric] || 0), 0);
+    $("#cross-public-status").textContent = meta.publicStatus || "公开资料整理";
+    $("#cross-demo-status").textContent = meta.demoStatus || "演示数据";
+    $("#cross-note").textContent = meta.note || "公开资料与演示指标分开呈现。";
+    $("#cross-asof").textContent = `资料截至 ${meta.asOf || "未标注"}`;
+    $("#cross-platform-count").textContent = `${platforms.length} 个`;
+    $("#cross-news-count").textContent = `${newsCount} 条`;
+    $("#cross-latest").textContent = latest;
+    $("#cross-kpi-label").textContent = metric.kpi;
+    $("#cross-kpi-value").textContent = crossNumber(metricTotal);
+    $("#cross-kpi-note").textContent = `${metric.unit} · 非真实经营指标`;
+    $("#cross-platform-filter").value = state.crossPlatform;
+    $("#export-cross").disabled = platforms.length === 0;
+    $$('[data-cross-view]').forEach((button) => {
+      const active = button.dataset.crossView === state.crossView;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    const content = $("#cross-content");
+    if (!platforms.length) {
+      content.innerHTML = '<div class="cross-empty"><strong>尚未配置跨境平台数据</strong><p>添加平台资料后显示总览、公开动态、功能矩阵与演示指标。</p></div>';
+    } else if (state.crossView === "news") {
+      content.innerHTML = renderCrossNews(platforms);
+    } else if (state.crossView === "features") {
+      content.innerHTML = renderCrossFeatures(platforms);
+    } else if (state.crossView === "ads") {
+      content.innerHTML = renderCrossAds(platforms);
+    } else {
+      content.innerHTML = renderCrossOverview(platforms);
+    }
+    $("#cross-method").textContent = meta.method || "公开资料未披露不等于平台不支持。";
+  }
+
+  function exportCrossBorder() {
+    const platforms = filteredCrossPlatforms();
+    const quote = (value) => `"${String(value ?? "").replace(/"/g, '""')}"`;
+    let header, rows, viewName;
+    if (state.crossView === "news") {
+      header = ["日期", "平台", "公司", "动态类型", "标题", "公开资料摘要", "来源", "原始链接"];
+      rows = crossNewsRows(platforms).map((news) => [news.displayDate || news.date, news.platform.name, news.platform.company, news.type, news.title, news.summary, news.source, news.url]);
+      viewName = "新闻与进展";
+    } else if (state.crossView === "features") {
+      header = ["功能维度", "平台", "公开状态", "公开资料说明"];
+      rows = crossBorder.features.flatMap((feature) => platforms.map((platform) => {
+        const cell = feature.cells?.[platform.id] || {};
+        return [feature.label, platform.name, cell.status || "未披露", cell.text || "公开资料未披露。"];
+      }));
+      viewName = "核心功能";
+    } else if (state.crossView === "ads") {
+      header = ["数据口径", "演示周期", "平台", "演示区域", "演示消耗（美元）", "演示展示", "演示点击", "CTR", "演示有效线索", "CPL（美元）", "演示活跃用户", "演示渠道"];
+      rows = platforms.map((platform) => {
+        const demo = platform.demo || {};
+        return ["演示数据，非真实经营指标", demo.period, platform.name, demo.region, demo.spend, demo.impressions, demo.clicks, demo.impressions ? `${(demo.clicks / demo.impressions * 100).toFixed(2)}%` : "", demo.leads, demo.leads ? (demo.spend / demo.leads).toFixed(2) : "", demo.activeUsers, (demo.channels || []).join(" / ")];
+      });
+      viewName = "海外投放与使用_演示";
+    } else {
+      header = ["平台", "公司", "产品", "平台类型", "阶段", "市场口径", "入口形态", "资料更新", "公开资料摘要"];
+      rows = platforms.map((platform) => [platform.name, platform.company, platform.product, platform.category, platform.stage, platform.market, platform.channel, platform.updated, platform.summary]);
+      viewName = "平台总览";
+    }
+    if (!rows.length) { showToast("当前没有可导出的跨境平台数据"); return; }
+    const csv = [header, ...rows].map((row) => row.map(quote).join(",")).join("\r\n");
+    const url = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `跨境就医平台_${viewName}_${crossBorder.meta.asOf || data.today}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+    showToast(`已导出 ${rows.length} 条当前视图记录`);
+  }
+
+  $$('[data-cross-view]').forEach((button) => button.addEventListener("click", () => { state.crossView = button.dataset.crossView; renderCrossBorder(); }));
+  $("#cross-platform-filter").addEventListener("change", (event) => { state.crossPlatform = event.target.value; renderCrossBorder(); });
+  $("#cross-reset").addEventListener("click", () => { Object.assign(state, { crossView: "overview", crossPlatform: "", crossMetric: "spend" }); renderCrossBorder(); showToast("已重置跨境平台视图"); });
+  $("#export-cross").addEventListener("click", exportCrossBorder);
+  $("#cross-content").addEventListener("click", (event) => {
+    const metricButton = event.target.closest("[data-cross-metric]");
+    if (metricButton) { state.crossMetric = metricButton.dataset.crossMetric; renderCrossBorder(); return; }
+    const jumpButton = event.target.closest("[data-cross-jump]");
+    if (!jumpButton) return;
+    state.crossPlatform = jumpButton.dataset.crossId;
+    state.crossView = jumpButton.dataset.crossJump;
+    renderCrossBorder();
+  });
+
   $$('[data-summary-mode]').forEach((button) => button.addEventListener("click", () => { state.summaryMode = button.dataset.summaryMode; renderSummary(); }));
   $("#toggle-empty").addEventListener("click", () => { state.showEmpty = !state.showEmpty; renderSummary(); });
   $("#summary-grid").addEventListener("click", (event) => {
@@ -339,9 +522,11 @@
   const addReviewOptions = (selector, values) => $(selector).insertAdjacentHTML("beforeend", values.map((value) => `<option value="${esc(value)}">${esc(value)}</option>`).join(""));
   addReviewOptions("#review-country", [...new Set(data.entities.map((entity) => entity.country))].sort((a, b) => a.localeCompare(b, "zh-CN")));
   addReviewOptions("#review-entity", data.entities.map((entity) => entity.name));
+  $("#cross-platform-filter").insertAdjacentHTML("beforeend", crossBorder.platforms.map((platform) => `<option value="${esc(platform.id)}">${esc(platform.name)}</option>`).join(""));
 
   populateFilters();
   renderSummary();
+  renderCrossBorder();
   renderHeat();
   renderReputation();
   renderEvents();
