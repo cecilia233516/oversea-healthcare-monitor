@@ -66,10 +66,12 @@ python src/test_search_heat.py
 ### 数据来源与监测范围
 
 - 来源：Google Maps，通过 SerpApi 的 Google Maps 与 Google Maps Reviews 接口获取具体院区的公开评分、评论总数和公开评论；项目不直接抓取 Google 页面，也不绕过验证码、登录或访问限制。
-- `config/review_targets.yaml` 与 `config/sources.yaml` 的 26 个监测实体一一对应。目前配置 29 个具体院区；IHH Healthcare、Parkway Pantai、BDMS 三个集团／品牌没有单一地图点位，标记为 `group_only`，不生成虚构评分。
+- `config/review_targets.yaml` 与 `config/sources.yaml` 的 26 个监测实体一一对应。目前配置 32 个具体院区；IHH Healthcare、Parkway Pantai、BDMS 三个集团／品牌没有单一地图点位，标记为 `group_only`，不生成虚构评分。
+- Bangkok Hospital Group 覆盖官网列出的曼谷 4 个医院实体：Bangkok Hospital Headquarter、Bangkok Heart Hospital、Bangkok Cancer Hospital、Bangkok International Hospital（Brain x Bone）；不混入芭提雅等异地院区。
 - 多院区实体的汇总评分按有评分院区的评论数加权，页面明确标注“非集团官方评分”。患者评分不等于医疗质量、临床疗效或官方评级。
-- 首次采集会要求地点名称与地址校验词唯一匹配，并缓存已核验的 `data_id`。后续复用缓存；修改查询词或校验词后会重新核验。无法唯一匹配时标记异常，不猜测医院。
-- 正式使用前应根据首次运行结果核对 29 个院区的名称和地址；若发生错配或漏配，修改对应 `query`、`title`、`address`，必要时用 `|` 添加地址别名。
+- 首次采集会要求地点名称与地址校验词唯一匹配，并缓存已核验的 `data_id`。后续复用缓存；修改查询词或校验词后会重新核验。经人工确认的少数同名或改名院区可设置 `select_first: true`，但仍要求完整候选名称一致；其他地点无法唯一匹配时标记异常，不猜测医院。
+- Apollo Chennai 等偶发接口失败可通过 `fallback_queries` 使用备用查询词。评论页缺少评分时，使用同一已核验搜索候选返回的真实评分与评论数兜底；两者都缺失时仍显示“—”，不编造数值。
+- 正式使用前应根据首次运行结果核对 32 个院区的名称和地址；若发生错配或漏配，修改对应 `query`、`title`、`address`，必要时用 `|` 添加地址别名。
 
 ### 启用每日采集
 
@@ -99,7 +101,7 @@ SERPAPI_API_KEY="你的密钥" DASHSCOPE_API_KEY="你的密钥" python src/patie
 - 评论按“院区 + review_id”去重，保存首次发现、最近发现和编辑状态。正文或星级变化会标记“内容有更新”，并重新翻译正文。
 - 4–5 星归为正面，1–2 星归为负面，3 星或无评分归为中性；等候时间、服务态度、费用与账单等主题由明确关键词规则生成。
 - 默认保留 120 天评分快照、180 天评论，最多保存 2500 条评论；可在配置中调整。
-- 默认首次每个院区最多请求 2 页评论，日常遇到已知评论即停，达到每日翻页上限时会明确标记可能未完整收录。首次 29 个院区最多产生 29 次地点查询和 58 次评论页请求，应据此评估 SerpApi 额度。
+- 默认首次每个院区最多请求 2 页评论，日常遇到已知评论即停，达到每日翻页上限时会明确标记可能未完整收录。首次 32 个院区最多产生 32 次地点查询和 64 次评论页请求；备用查询只在主查询失败时追加，应据此评估 SerpApi 额度。
 
 ### 隐私、条款与失败策略
 
