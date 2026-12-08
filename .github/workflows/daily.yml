@@ -32,6 +32,7 @@ jobs:
         id: pipeline
         env:
           HEAT_REQUIRED: "1"
+          REVIEWS_REQUIRED: "1"
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
@@ -114,6 +115,7 @@ jobs:
       - name: 运行流水线（重试 1）
         env:
           HEAT_REQUIRED: "1"
+          REVIEWS_REQUIRED: "1"
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
@@ -186,6 +188,7 @@ jobs:
       - name: 运行流水线（重试 2）
         env:
           HEAT_REQUIRED: "1"
+          REVIEWS_REQUIRED: "1"
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
