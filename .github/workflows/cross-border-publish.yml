@@ -1,0 +1,75 @@
+name: 跨境平台静态发布
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/cross-border-platforms.json
+      - templates/app.js
+      - templates/style.css
+      - src/sinks/site.py
+      - .github/workflows/cross-border-publish.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: 生成静态页面并发布
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install pyyaml
+
+      - name: 生成静态页面
+        run: |
+          python3 - <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+          import yaml
+
+          root = Path.cwd()
+          sys.path.insert(0, str(root / "src"))
+          from sinks import site
+
+          items = json.loads((root / "data/articles.json").read_text(encoding="utf-8"))
+          sources = yaml.safe_load((root / "config/sources.yaml").read_text(encoding="utf-8"))
+          site.write(items, sources, root / "site/index.html")
+          (root / "index.html").write_bytes((root / "site/index.html").read_bytes())
+          PY
+
+      - name: 提交页面产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html site/index.html
+          if git diff --staged --quiet; then
+            echo "静态页面无变化"
+          else
+            git commit -m "site: 更新跨境平台静态页面"
+            git push origin main
+          fi
+
+      - name: 部署到 GitHub Pages
+        run: |
+          cp site/index.html /tmp/cross-border-index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages-static
+          git rm -rf . 2>/dev/null || true
+          cp /tmp/cross-border-index.html index.html
+          git add index.html
+          git commit -m "GitHub Pages 发布跨境平台监测"
+          git push origin gh-pages-static:gh-pages --force
