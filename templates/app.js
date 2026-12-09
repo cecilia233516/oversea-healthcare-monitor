@@ -180,10 +180,15 @@
   }
 
   function formatReviewDate(value) {
-    if (!value) return "日期未提供";
+    if (!value) return "公开页未提供精确日期";
     const parsed = new Date(value);
     if (Number.isNaN(parsed.getTime())) return String(value).slice(0, 10);
     return new Intl.DateTimeFormat("zh-CN", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(parsed);
+  }
+
+  function reviewDateLabel(review) {
+    if (review.publishedAt) return formatReviewDate(review.publishedAt);
+    return review.relativeDate ? `公开页时间：${review.relativeDate}` : "公开页未提供日期";
   }
 
   function ratingDelta(value) {
@@ -195,7 +200,7 @@
   function renderReputation() {
     const reputation = data.reputation;
     const stale = reputation.configured && ((reputation.date && reputation.date < data.today) || reputation.status === "stale" || reputation.collectionStatus === "failed");
-    const status = !reputation.configured ? "等待配置 Places API" : reputation.collectionStatus === "failed" ? "真实数据 · 更新失败保留旧值" : stale ? "真实数据 · 非当日" : reputation.status === "partial" ? "真实数据 · 部分失败" : "真实数据";
+    const status = !reputation.configured ? "等待公开网页采集" : reputation.collectionStatus === "failed" ? "真实数据 · 更新失败保留旧值" : stale ? "真实数据 · 非当日" : reputation.status === "partial" ? "真实数据 · 部分失败" : "真实数据";
     $("#reputation-status").textContent = status;
     $("#reputation-status").classList.toggle("stale", Boolean(stale || reputation.status === "partial"));
     const stats = reputation.stats || {};
@@ -205,8 +210,8 @@
     $("#reputation-low").textContent = stats.lowRatings ?? "—";
     const translation = { translated: "中文翻译已生成", current: "中文翻译已是最新", unconfigured: "未配置评论翻译", disabled: "评论翻译已关闭", failed: "部分评论翻译失败" }[reputation.translationStatus] || "翻译状态未标注";
     $("#reputation-source").textContent = reputation.configured
-      ? `数据日期：${reputation.date || "未标注"}；采集时间：${reputation.fetchedAt || "未标注"}；来源：${reputation.source}。${translation}。院区按约 48 小时间隔轮换刷新，缓存有效不等于失败；官方每次仅返回有限公开评论。${reputation.baseline ? "本次为首次基线，新收录包含抓取的近期历史评论。" : ""}${reputation.errors?.length ? ` 有 ${reputation.errors.length} 项采集或处理异常，失败地点保留旧值并标记。` : ""}${reputation.collectionError ? ` 本次未更新：${reputation.collectionError}` : stale ? " 最近任务可能未成功，请检查每日任务。" : ""}`
-      : "尚未运行患者口碑真实采集。配置 GOOGLE_PLACES_API_KEY 并运行每日任务后，才会显示具体院区的真实评分与评论；当前页面没有任何演示评分。";
+      ? `数据日期：${reputation.date || "未标注"}；采集时间：${reputation.fetchedAt || "未标注"}；来源：${reputation.source}。${translation}。院区按约 48 小时间隔轮换刷新，缓存有效不等于失败；公开网页每次最多读取 ${reputation.reviewLimit || "少量"} 条评论，相对时间不会推算成精确日期。${reputation.baseline ? "本次为首次基线，新收录包含读取到的公开评论。" : ""}${reputation.errors?.length ? ` 有 ${reputation.errors.length} 项采集或处理异常，失败地点保留旧值并标记。` : ""}${reputation.collectionError ? ` 本次未更新：${reputation.collectionError}` : stale ? " 最近任务可能未成功，请检查每日任务。" : ""}`
+      : "尚未运行患者口碑真实采集。新方案通过开源引擎读取公开网页，无需 Google 账号、API Key 或结算；运行每日任务后才会显示真实评分与评论，当前页面没有任何演示评分。";
 
     const ratingRows = filteredReputationItems();
     const visibleRatings = ratingRows.slice(0, state.reputationVisible);
@@ -242,7 +247,7 @@
       const original = review.textZh && review.text && review.textZh !== review.text ? `<details class="comment-original"><summary>查看原文</summary><p>${esc(review.text)}</p></details>` : "";
       return `<article class="comment-item">
         <div class="comment-top"><div class="comment-place"><strong>${esc(review.entity)}</strong><small>${esc(review.location)} · Google 用户（已脱敏）</small></div><span class="comment-rating">${typeof review.rating === "number" ? `${review.rating.toFixed(1)} / 5` : "未评分"}</span></div>
-        <div class="comment-meta"><span>${esc(formatReviewDate(review.publishedAt))}</span>${review.isNew ? '<span class="comment-badge">本次新收录</span>' : ""}${review.isUpdated ? '<span class="comment-badge updated">内容有更新</span>' : ""}<span>Google Maps</span></div>
+        <div class="comment-meta"><span>${esc(reviewDateLabel(review))}</span>${review.isNew ? '<span class="comment-badge">本次新收录</span>' : ""}${review.isUpdated ? '<span class="comment-badge updated">内容有更新</span>' : ""}<span>Google Maps</span></div>
         <p class="comment-text">${esc(mainText)}</p>${original}
         ${review.themes?.length ? `<div class="comment-tags">${review.themes.map((tag) => `<span>${esc(tag)}</span>`).join("")}</div>` : ""}
         <div class="comment-actions">${review.url ? `<a href="${esc(review.url)}" target="_blank" rel="noopener noreferrer">查看原始评论 ↗</a>` : ""}</div>
@@ -276,7 +281,7 @@
     let header, rows;
     if (commentsView) {
       header = ["评论日期", "机构", "院区", "评分", "倾向", "中文翻译", "原文", "主题", "本次新收录", "内容更新", "来源", "链接"];
-      rows = filteredReputationReviews().map((review) => [formatReviewDate(review.publishedAt), review.entity, review.location, review.rating, review.sentiment, review.textZh, review.text, (review.themes || []).join(" / "), review.isNew ? "是" : "否", review.isUpdated ? "是" : "否", review.source, review.url]);
+      rows = filteredReputationReviews().map((review) => [reviewDateLabel(review), review.entity, review.location, review.rating, review.sentiment, review.textZh, review.text, (review.themes || []).join(" / "), review.isNew ? "是" : "否", review.isUpdated ? "是" : "否", review.source, review.url]);
     } else {
       header = ["机构", "国家", "集团", "监测院区", "当前评分", "评论总数", "评分较前次", "评论数较前次", "今日新收录", "新增低星", "汇总口径"];
       rows = filteredReputationItems().map((item) => [item.entity, item.country, item.group, item.locations.map((location) => location.name).join(" / "), item.rating, item.reviewCount, item.ratingDelta, item.reviewCountDelta, item.newReviewCount, item.lowRatingNewCount, item.aggregation]);
