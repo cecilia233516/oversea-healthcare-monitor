@@ -58,13 +58,13 @@
 
   function renderHeat() {
     const heat = data.heat;
-    const stale = !heat.isDemo && heat.date && heat.date < data.today;
-    $("#heat-status").textContent = heat.isDemo ? "演示数据" : stale ? "真实指数 · 非当日" : heat.status === "partial" ? "真实指数 · 部分低量" : "真实指数";
+    const stale = !heat.isDemo && ((heat.date && heat.date < data.today) || heat.status === "stale" || heat.collectionStatus === "failed");
+    $("#heat-status").textContent = heat.isDemo ? "演示数据" : heat.collectionStatus === "failed" ? "真实指数 · 更新失败保留旧值" : stale ? "真实指数 · 非当日" : heat.status === "partial" ? "真实指数 · 部分低量" : "真实指数";
     $("#heat-status").classList.toggle("stale", Boolean(stale));
     $("#heat-method").textContent = heat.isDemo ? "0–100 演示相对热度，不代表真实搜索指数或实际搜索次数。" : "最近完整数据日的相对搜索兴趣；共同锚点均值=100，其他机构可超过100，不代表实际搜索次数。";
     $("#heat-note").textContent = heat.isDemo
-      ? `当前数值仅用于展示信息结构与交互，并非真实搜索指数。样例日期：${heat.date || "未标注"}。在仓库配置 SERPAPI_API_KEY 后，每日任务才会采集真实数据。`
-      : `数据日期：${heat.date || "未标注"}；采集时间：${heat.fetchedAt || "未标注"}；地区：${heat.geoLabel}；窗口：${heat.dateRange}；锚点：${heat.anchorEntity}。来源：${heat.source}。${stale ? "最近任务可能未成功更新，请检查 GitHub Actions。" : ""}`;
+      ? `当前数值仅用于展示信息结构与交互，并非真实搜索指数。样例日期：${heat.date || "未标注"}。每日任务会尝试通过无需密钥的 Google Trends 公开网页端点更新；该接口并非官方 API，失败时保留旧值。`
+      : `数据日期：${heat.date || "未标注"}；采集时间：${heat.fetchedAt || "未标注"}；地区：${heat.geoLabel}；窗口：${heat.dateRange}；锚点：${heat.anchorEntity}。来源：${heat.source}。该公开端点无稳定性承诺，已设置低频请求、429 退避和旧值回退。${heat.collectionError ? ` 本次未更新：${heat.collectionError}` : stale ? " 最近任务可能未成功更新，请检查 GitHub Actions。" : ""}`;
     const rows = state.heatExpanded ? heat.items : heat.items.slice(0, 10);
     const maxValue = Math.max(100, ...heat.items.map((item) => typeof item.value === "number" ? item.value : 0));
     $("#heat-list").innerHTML = rows.length ? rows.map((item, index) => {
@@ -194,8 +194,8 @@
 
   function renderReputation() {
     const reputation = data.reputation;
-    const stale = reputation.configured && reputation.date && reputation.date < data.today;
-    const status = !reputation.configured ? "等待首次采集" : stale ? "真实数据 · 非当日" : reputation.status === "partial" ? "真实数据 · 部分失败" : "真实数据";
+    const stale = reputation.configured && ((reputation.date && reputation.date < data.today) || reputation.status === "stale" || reputation.collectionStatus === "failed");
+    const status = !reputation.configured ? "等待配置 Places API" : reputation.collectionStatus === "failed" ? "真实数据 · 更新失败保留旧值" : stale ? "真实数据 · 非当日" : reputation.status === "partial" ? "真实数据 · 部分失败" : "真实数据";
     $("#reputation-status").textContent = status;
     $("#reputation-status").classList.toggle("stale", Boolean(stale || reputation.status === "partial"));
     const stats = reputation.stats || {};
@@ -205,16 +205,18 @@
     $("#reputation-low").textContent = stats.lowRatings ?? "—";
     const translation = { translated: "中文翻译已生成", current: "中文翻译已是最新", unconfigured: "未配置评论翻译", disabled: "评论翻译已关闭", failed: "部分评论翻译失败" }[reputation.translationStatus] || "翻译状态未标注";
     $("#reputation-source").textContent = reputation.configured
-      ? `数据日期：${reputation.date || "未标注"}；采集时间：${reputation.fetchedAt || "未标注"}；来源：${reputation.source}。${translation}。${reputation.baseline ? "本次为首次基线，新收录包含抓取的近期历史评论。" : ""}${reputation.errors?.length ? ` 有 ${reputation.errors.length} 项采集或处理异常，失败地点保留旧值并标记。` : ""}${stale ? " 最近任务可能未成功，请检查每日任务。" : ""}`
-      : "尚未运行患者口碑真实采集。配置 SERPAPI_API_KEY 并运行每日任务后，才会显示具体院区的真实评分与评论；当前页面没有任何演示评分。";
+      ? `数据日期：${reputation.date || "未标注"}；采集时间：${reputation.fetchedAt || "未标注"}；来源：${reputation.source}。${translation}。院区按约 48 小时间隔轮换刷新，缓存有效不等于失败；官方每次仅返回有限公开评论。${reputation.baseline ? "本次为首次基线，新收录包含抓取的近期历史评论。" : ""}${reputation.errors?.length ? ` 有 ${reputation.errors.length} 项采集或处理异常，失败地点保留旧值并标记。` : ""}${reputation.collectionError ? ` 本次未更新：${reputation.collectionError}` : stale ? " 最近任务可能未成功，请检查每日任务。" : ""}`
+      : "尚未运行患者口碑真实采集。配置 GOOGLE_PLACES_API_KEY 并运行每日任务后，才会显示具体院区的真实评分与评论；当前页面没有任何演示评分。";
 
     const ratingRows = filteredReputationItems();
     const visibleRatings = ratingRows.slice(0, state.reputationVisible);
     $("#reputation-list").innerHTML = visibleRatings.map((item) => {
       const locations = item.locations.length ? item.locations.map((location) => {
         const name = location.mapsUrl ? `<a href="${esc(location.mapsUrl)}" target="_blank" rel="noopener noreferrer">${esc(location.name)} ↗</a>` : esc(location.name);
-        const detail = location.status === "error" || location.status === "stale" ? `未更新：${esc(location.error || "采集失败")}` : `${location.rating ?? "—"} 分 · ${location.reviewCount ?? "—"} 条`;
-        return `<div class="location-line">${name}<span class="${location.status === "error" || location.status === "stale" ? "location-error" : ""}">${detail}</span></div>`;
+        const failed = location.status === "error" || location.status === "stale";
+        const cachedNote = location.status === "cached" ? ` · 缓存有效${location.fetchedAt ? `（${String(location.fetchedAt).slice(0, 10)} 采集）` : ""}` : "";
+        const detail = failed ? `未更新：${esc(location.error || "采集失败")}` : `${location.rating ?? "—"} 分 · ${location.reviewCount ?? "—"} 条${cachedNote}`;
+        return `<div class="location-line">${name}<span class="${failed ? "location-error" : ""}">${detail}</span></div>`;
       }).join("") : `<small>${esc(item.note || "集团或品牌没有单一地图评分")}</small>`;
       const countDelta = typeof item.reviewCountDelta === "number" ? `${item.reviewCountDelta > 0 ? "+" : ""}${item.reviewCountDelta}` : "—";
       return `<article class="reputation-row" role="row">
@@ -389,10 +391,11 @@
     const latest = platforms.map((platform) => platform.updated).filter(Boolean).sort().pop() || "—";
     const metric = crossMetricMeta[state.crossMetric];
     const metricTotal = platforms.reduce((sum, platform) => sum + (platform.demo?.[state.crossMetric] || 0), 0);
-    $("#cross-public-status").textContent = meta.publicStatus || "公开资料整理";
+    $("#cross-public-status").textContent = meta.collectionStatus === "stale" ? "公开资料 · 更新失败保留旧值" : meta.collectionStatus === "partial" ? "公开资料 · 部分来源失败" : meta.publicStatus || "公开资料整理";
     $("#cross-demo-status").textContent = meta.demoStatus || "演示数据";
-    $("#cross-note").textContent = meta.note || "公开资料与演示指标分开呈现。";
-    $("#cross-asof").textContent = `资料截至 ${meta.asOf || "未标注"}`;
+    const crossErrors = meta.collectionErrors?.length ? ` 本次有 ${meta.collectionErrors.length} 项 RSS 异常，对应平台保留旧公开资料。` : "";
+    $("#cross-note").textContent = `${meta.note || "公开资料与演示指标分开呈现。"} ${meta.publicNote || ""}${crossErrors}`;
+    $("#cross-asof").textContent = `资料截至 ${meta.asOf || "未标注"}${meta.publicProvider ? ` · ${meta.publicProvider}` : ""}`;
     $("#cross-platform-count").textContent = `${platforms.length} 个`;
     $("#cross-news-count").textContent = `${newsCount} 条`;
     $("#cross-latest").textContent = latest;
