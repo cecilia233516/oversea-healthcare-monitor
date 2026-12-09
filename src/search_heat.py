@@ -1,8 +1,9 @@
-"""采集并校准 Google Trends 机构热度。
+"""无需密钥采集并校准 Google Trends 机构热度。
 
-通过 SerpApi 的 google_trends 接口获取真实日序列。每个批次都包含共同锚点，
-以锚点在完整窗口内的均值校准为 100；校准值不是搜索次数，也可能高于 100。
-任何批次失败都终止采集，不覆盖上一份数据，更不会回退到演示值。
+直接调用 Google Trends 网页使用的非官方公开端点，不使用 SerpApi。每个批次
+包含共同锚点，以锚点在完整窗口内的均值校准为 100；校准值不是搜索次数。
+该端点没有稳定性或额度承诺，云端 429 时退避，最终失败由 run.py 保留并标记
+上一期真实数据，绝不生成演示值。
 """
 
 import argparse
@@ -36,35 +37,103 @@ def load_config() -> Dict[str, Any]:
     return cfg
 
 
-def fetch_batch(queries: List[str], cfg: Dict[str, Any], api_key: str) -> Dict[str, Any]:
-    if not api_key:
-        raise HeatCollectionError("缺少 SERPAPI_API_KEY；真实热度模式不会使用演示数据兜底")
+def _trends_json(response: requests.Response) -> Dict[str, Any]:
+    """移除 Trends 响应的 anti-XSSI 前缀；不输出 token 或完整请求 URL。"""
+    response.raise_for_status()
+    text = response.text.lstrip()
+    if text.startswith(")]}'"):
+        text = text.split("\n", 1)[1] if "\n" in text else ""
     try:
-        response = requests.get(
-            "https://serpapi.com/search.json",
-            params={
-                "engine": "google_trends",
-                "q": ",".join(queries),
-                "date": cfg["date_range"],
-                "geo": cfg.get("geo") or "",
-                "tz": cfg.get("timezone", -480),
-                "cat": cfg.get("category", 0),
-                "property": cfg.get("search_property") or "",
-                "data_type": "TIMESERIES",
-                "api_key": api_key,
-            },
-            timeout=cfg.get("timeout_seconds", 60),
-        )
-        response.raise_for_status()
-        payload = response.json()
-    except (requests.RequestException, ValueError) as exc:
-        raise HeatCollectionError(f"SerpApi 请求失败：{exc}") from exc
-    if payload.get("error"):
-        raise HeatCollectionError(f"SerpApi 返回错误：{payload['error']}")
-    if not payload.get("interest_over_time", {}).get("timeline_data"):
-        raise HeatCollectionError("SerpApi 未返回 interest_over_time.timeline_data")
+        payload = json.loads(text)
+    except ValueError as exc:
+        raise HeatCollectionError(f"Google Trends 返回非 JSON（HTTP {response.status_code}）") from exc
+    if not isinstance(payload, dict):
+        raise HeatCollectionError("Google Trends 返回结构不是对象")
     return payload
 
+
+def fetch_batch(queries: List[str], cfg: Dict[str, Any], api_key: str = "") -> Dict[str, Any]:
+    """一次 explore + 一次 timeline；api_key 仅为兼容旧调用签名，不会使用。"""
+    del api_key
+    timeout = int(cfg.get("timeout_seconds", 45))
+    attempts = int(cfg.get("max_attempts", 3))
+    backoff = float(cfg.get("backoff_seconds", 12))
+    session = requests.Session()
+    session.headers.update({
+        "User-Agent": "Mozilla/5.0 (compatible; OverseaHealthcareMonitor/2.0; +https://github.com)",
+        "Accept-Language": "en-US,en;q=0.8",
+    })
+    comparison = [{
+        "keyword": query,
+        "geo": cfg.get("geo") or "",
+        "time": cfg["date_range"],
+    } for query in queries]
+    explore_req = {
+        "comparisonItem": comparison,
+        "category": int(cfg.get("category", 0)),
+        "property": cfg.get("search_property") or "",
+    }
+    params = {
+        "hl": "en-US",
+        "tz": str(cfg.get("timezone", -480)),
+        "req": json.dumps(explore_req, separators=(",", ":")),
+    }
+    last_error = None
+    for attempt in range(attempts):
+        try:
+            explore = session.get("https://trends.google.com/trends/api/explore", params=params, timeout=timeout)
+            if explore.status_code == 429:
+                raise HeatCollectionError("Google Trends HTTP 429（公开端点限流）")
+            widgets = _trends_json(explore).get("widgets") or []
+            widget = next((w for w in widgets if w.get("id") == "TIMESERIES"), None)
+            if not widget or not widget.get("token") or not widget.get("request"):
+                raise HeatCollectionError("Google Trends 未返回 TIMESERIES widget")
+            timeline = session.get(
+                "https://trends.google.com/trends/api/widgetdata/multiline",
+                params={
+                    "hl": "en-US",
+                    "tz": str(cfg.get("timezone", -480)),
+                    "req": json.dumps(widget["request"], separators=(",", ":")),
+                    "token": widget["token"],
+                },
+                timeout=timeout,
+            )
+            if timeline.status_code == 429:
+                raise HeatCollectionError("Google Trends 时间序列 HTTP 429（公开端点限流）")
+            default = (_trends_json(timeline).get("default") or {})
+            points = default.get("timelineData") or []
+            if not points:
+                raise HeatCollectionError("Google Trends 未返回 timelineData")
+            converted = []
+            for point in points:
+                values = point.get("value") or []
+                has_data = point.get("hasData") or []
+                if len(values) != len(queries):
+                    raise HeatCollectionError("Google Trends 时间序列查询列数量不一致")
+                converted.append({
+                    "timestamp": int(point["time"]),
+                    "partial_data": bool(point.get("isPartial")),
+                    "values": [
+                        {
+                            "query": query,
+                            "query_index": index,
+                            "extracted_value": values[index] if index >= len(has_data) or has_data[index] else 0,
+                        }
+                        for index, query in enumerate(queries)
+                    ],
+                })
+            return {"interest_over_time": {"timeline_data": converted}}
+        except HeatCollectionError as exc:
+            last_error = exc
+            retryable = "429" in str(exc) or "HTTP 5" in str(exc)
+        except requests.RequestException as exc:
+            last_error = HeatCollectionError(f"Google Trends 网络请求失败：{type(exc).__name__}")
+            retryable = True
+        if attempt + 1 < attempts and retryable:
+            time.sleep(backoff * (attempt + 1))
+        elif attempt + 1 < attempts:
+            break
+    raise HeatCollectionError(str(last_error or "Google Trends 采集失败"))
 
 def parse_timeline(payload: Dict[str, Any], queries: List[str]) -> Dict[str, List[Dict[str, Any]]]:
     """按 query_index 对齐返回列，避免依赖供应商对查询词的回显。"""
@@ -197,7 +266,7 @@ def build_payload(
     geo_label = cfg.get("geo") or "全球"
     common = {
         "schema_version": 1,
-        "provider": "serpapi",
+        "provider": "google_trends_public_web",
         "metric": "google_trends_search_term_relative_interest",
         "geo": cfg.get("geo") or "",
         "geo_label": geo_label,
@@ -213,7 +282,7 @@ def build_payload(
         "date": latest,
         "is_demo": False,
         "status": "ok" if all(item["status"] == "ok" for item in items) else "partial",
-        "source": f"Google Trends · SerpApi（{geo_label}，网页搜索，共同锚点校准）",
+        "source": f"Google Trends 网页公开端点 · 非官方接口（{geo_label}，共同锚点校准）",
         "items": items,
         "requests": request_meta,
     }
@@ -243,11 +312,10 @@ def collect(fetcher: Callable = fetch_batch, write: bool = True) -> Dict[str, An
         raise HeatCollectionError("batch_size 必须为 1–4，以便每批额外包含共同锚点")
 
     responses = []
-    api_key = os.environ.get("SERPAPI_API_KEY", "")
     for start in range(0, len(others), batch_size):
         batch = others[start:start + batch_size]
         queries = [anchor_query] + [cfg["queries"][name] for name in batch]
-        response = fetcher(queries, cfg, api_key)
+        response = fetcher(queries, cfg)
         responses.append((queries, response))
         if start + batch_size < len(others):
             time.sleep(float(cfg.get("request_delay_seconds", 1.5)))
@@ -259,14 +327,34 @@ def collect(fetcher: Callable = fetch_batch, write: bool = True) -> Dict[str, An
     return current
 
 
+def mark_collection_failure(error: Exception, now: datetime = None, write: bool = True) -> Dict[str, Any]:
+    """保留旧真实值，只记录本次失败；没有旧文件时返回未配置状态。"""
+    now = now or datetime.now(UTC)
+    old = {}
+    if CURRENT_PATH.exists():
+        old = json.loads(CURRENT_PATH.read_text(encoding="utf-8"))
+    payload = dict(old)
+    payload.update({
+        "collection_status": "failed" if old else "unconfigured",
+        "last_attempt_at": now.isoformat(),
+        "collection_error": str(error)[:400],
+    })
+    if old and not old.get("is_demo", True):
+        payload["status"] = "stale"
+    if write and old:
+        atomic_write_json(CURRENT_PATH, payload)
+    return payload
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="采集真实 Google Trends 机构热度")
+    parser = argparse.ArgumentParser(description="无需 SerpApi 的 Google Trends 热度采集")
     parser.parse_args()
     try:
         result = collect()
     except HeatCollectionError as exc:
-        raise SystemExit(f"真实热度采集失败：{exc}") from exc
-    print(f"真实热度：{result['date']}，{len(result['items'])} 家机构，来源 {result['source']}")
+        mark_collection_failure(exc)
+        raise SystemExit(f"热度采集失败，已保留旧数据：{exc}") from exc
+    print(f"真实热度：{result['date']}，{len(result['items'])} 家机构，状态 {result['status']}")
 
 
 if __name__ == "__main__":

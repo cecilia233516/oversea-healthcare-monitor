@@ -1,5 +1,5 @@
 # Google Trends 真实热度口径。修改查询词不会改动新闻抓取配置。
-provider: serpapi
+provider: google_trends_public_web
 geo: ""                    # 空字符串 = 全球；也可改为 SG、MY、TH 等单一地区
 date_range: "today 1-m"   # 获取日粒度序列，用于回填历史和计算较前日变化
 timezone: -480             # Google Trends 时区偏移（分钟），-480 = 北京时间
@@ -7,7 +7,9 @@ category: 0
 search_property: ""       # 空字符串 = 网页搜索
 anchor_entity: "Bumrungrad International Hospital"
 batch_size: 4              # 每批 4 家机构 + 1 个共同锚点 = 5 个搜索词
-request_delay_seconds: 1.5
+request_delay_seconds: 8
+max_attempts: 3
+backoff_seconds: 12
 timeout_seconds: 60
 
 # Trends 使用搜索词，不直接复用新闻 queries（后者可能含国家限定或搜索运算符）。
