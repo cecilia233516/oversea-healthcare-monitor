@@ -25,7 +25,51 @@ def response_for(queries, offset=0):
     }
 
 
+
+def test_public_protocol_and_failure_marker(tmp_path):
+    class Response:
+        def __init__(self, payload, status=200):
+            self.status_code = status
+            self.text = ")]}'\n" + __import__("json").dumps(payload)
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise __import__("requests").HTTPError(str(self.status_code))
+    class Session:
+        def __init__(self):
+            self.headers = {}
+            self.calls = []
+        def get(self, url, params, timeout):
+            self.calls.append((url, params))
+            if url.endswith("/explore"):
+                return Response({"widgets": [{"id": "TIMESERIES", "token": "secret-token-not-stored", "request": {"time": "today 1-m"}}]})
+            return Response({"default": {"timelineData": [{"time": "1770000000", "value": [20, 40], "hasData": [True, True], "isPartial": False}]}})
+    session = Session()
+    original = search_heat.requests.Session
+    search_heat.requests.Session = lambda: session
+    try:
+        payload = search_heat.fetch_batch(["Anchor", "Alpha"], {"date_range": "today 1-m", "timezone": -480, "max_attempts": 1})
+    finally:
+        search_heat.requests.Session = original
+    point = payload["interest_over_time"]["timeline_data"][0]
+    assert point["values"][1]["extracted_value"] == 40
+    assert len(session.calls) == 2 and "secret-token-not-stored" not in str(payload)
+
+    old_path = search_heat.CURRENT_PATH
+    search_heat.CURRENT_PATH = tmp_path / "heat.json"
+    search_heat.CURRENT_PATH.write_text('{"date":"2026-01-01","is_demo":false,"status":"ok","items":[{"entity":"A","value":1}]}', encoding="utf-8")
+    try:
+        marked = search_heat.mark_collection_failure(search_heat.HeatCollectionError("HTTP 429"), now=datetime(2026, 1, 2, tzinfo=timezone.utc))
+    finally:
+        search_heat.CURRENT_PATH = old_path
+    assert marked["date"] == "2026-01-01" and marked["items"][0]["value"] == 1
+    assert marked["status"] == "stale" and marked["collection_status"] == "failed"
+
+
 def main():
+    import tempfile
+    from pathlib import Path
+    with tempfile.TemporaryDirectory() as directory:
+        test_public_protocol_and_failure_marker(Path(directory))
     sources = {"entities": [
         {"name": "Anchor"},
         {"name": "Alpha"},
