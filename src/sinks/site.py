@@ -116,6 +116,9 @@ def _heat_payload(sources: Dict[str, Any]) -> Dict[str, Any]:
         "dateRange": raw.get("date_range") or "未标注",
         "anchorEntity": raw.get("anchor_entity") or "",
         "calibration": raw.get("calibration") or "",
+        "collectionStatus": raw.get("collection_status") or "ok",
+        "lastAttemptAt": raw.get("last_attempt_at"),
+        "collectionError": raw.get("collection_error") or "",
         "items": rows,
     }
 
@@ -175,6 +178,10 @@ def _reviews_payload(sources: Dict[str, Any]) -> Dict[str, Any]:
         "method": raw.get("method") or "完成真实采集后显示具体院区评分与评论",
         "baseline": bool(raw.get("baseline", False)),
         "translationStatus": raw.get("translation_status") or "unconfigured",
+        "collectionStatus": raw.get("collection_status") or "ok",
+        "lastAttemptAt": raw.get("last_attempt_at"),
+        "collectionError": raw.get("collection_error") or "",
+        "refresh": raw.get("refresh") or {},
         "errors": raw.get("errors") or [],
         "items": rows,
         "reviews": public_reviews,
