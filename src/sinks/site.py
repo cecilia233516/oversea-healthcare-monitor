@@ -303,7 +303,7 @@ def render(items: List[Dict[str, Any]], sources: Dict[str, Any], now: datetime =
         <div><h2 id="daily-title">每日要点总结</h2><p>仅提炼当日新增事件；点击条目可联动查看下方新闻。</p></div>
         <div class="segmented" role="group" aria-label="每日要点切分方式">
           <button type="button" class="active" data-summary-mode="country" aria-pressed="true">按国家</button>
-          <button type="button" class="active" data-summary-mode="group" aria-pressed="false">按集团</button>
+          <button type="button" data-summary-mode="group" aria-pressed="false">按集团</button>
         </div>
       </div>
       <div class="briefing-meta"><span id="summary-date">{cst_now.strftime('%m月%d日')} · 今日</span><button type="button" id="toggle-empty" aria-pressed="false">显示无动态条目</button></div>
