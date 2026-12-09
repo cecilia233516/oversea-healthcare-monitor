@@ -1,8 +1,8 @@
-"""Google Maps 患者评分与评论监测（通过 SerpApi）。
+"""Google Maps 患者评分与评论监测（Google Places API New）。
 
-只绑定配置中经过名称、地址校验的具体医院／院区；集团没有单一地点时不生成评分。
-评分历史用于日变化，评论按地点 + review_id 去重。不会保存作者头像或个人主页。
-真实模式缺少密钥或全部地点失败时终止，不用演示数据覆盖旧数据。
+只使用官方 API，不抓取 Google 页面、不绕过验证码。地点首次经名称/地址核验后
+缓存 place_id；日常按 refresh_interval_hours 轮换刷新，控制免费额度消耗。
+不请求或保存作者姓名、头像和个人主页。失败保留旧真实值，不生成演示评分。
 """
 
 import argparse
@@ -23,6 +23,15 @@ UTC = timezone.utc
 CST = timezone(timedelta(hours=8))
 DATA_PATH = ROOT / "data" / "patient-reviews.json"
 CONFIG_PATH = ROOT / "config" / "review_targets.yaml"
+SEARCH_FIELDS = ",".join([
+    "places.id", "places.displayName", "places.formattedAddress",
+    "places.googleMapsUri", "places.rating", "places.userRatingCount",
+])
+DETAIL_FIELDS = ",".join([
+    "id", "displayName", "formattedAddress", "googleMapsUri", "rating",
+    "userRatingCount", "reviews.name", "reviews.rating", "reviews.publishTime",
+    "reviews.text", "reviews.originalText",
+])
 
 
 class ReviewCollectionError(RuntimeError):
@@ -56,16 +65,13 @@ def _norm(value: Any) -> str:
 def _matches(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
     title = _norm(candidate.get("title") or candidate.get("name"))
     address = _norm(candidate.get("address") or candidate.get("formatted_address"))
-    title_terms = str(location.get("title") or "").split("|")
-    address_terms = str(location.get("address") or "").split("|")
     return (
-        any(term and _norm(term) in title for term in title_terms)
-        and any(term and _norm(term) in address for term in address_terms)
+        any(term and _norm(term) in title for term in str(location.get("title") or "").split("|"))
+        and any(term and _norm(term) in address for term in str(location.get("address") or "").split("|"))
     )
 
 
 def _selected_first(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
-    """用户指定首候选时，仍要求完整候选名称一致，避免误选其他机构。"""
     expected = _norm(location.get("candidate_title") or location.get("title"))
     actual = _norm(candidate.get("title") or candidate.get("name"))
     return bool(expected) and actual == expected
@@ -76,8 +82,7 @@ def _place_matches(candidate: Dict[str, Any], location: Dict[str, Any]) -> bool:
 
 
 def _location_key(entity: str, location: Dict[str, Any]) -> str:
-    raw = f"{entity}|{location['name']}"
-    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
+    return hashlib.sha256(f"{entity}|{location['name']}".encode("utf-8")).hexdigest()[:16]
 
 
 def _safe_error(exc: Exception, api_key: str = "") -> str:
@@ -87,151 +92,100 @@ def _safe_error(exc: Exception, api_key: str = "") -> str:
     return message[:500]
 
 
-def request_json(params: Dict[str, Any], cfg: Dict[str, Any], api_key: str) -> Dict[str, Any]:
-    """只把密钥放在服务端请求参数中；异常信息不得带回完整 URL。"""
+def request_places(operation: str, params: Dict[str, Any], cfg: Dict[str, Any], api_key: str) -> Dict[str, Any]:
+    """官方 Places API (New)；密钥仅在服务端请求头，绝不写入异常或数据文件。"""
     if not api_key:
-        raise ReviewCollectionError("缺少 SERPAPI_API_KEY；患者口碑真实模式不会使用演示数据兜底")
+        raise ReviewCollectionError("缺少 GOOGLE_PLACES_API_KEY；保留旧真实口碑，不使用演示数据")
+    settings = cfg.get("settings", {})
+    headers = {
+        "X-Goog-Api-Key": api_key,
+        "X-Goog-FieldMask": SEARCH_FIELDS if operation == "searchText" else DETAIL_FIELDS,
+        "Content-Type": "application/json",
+    }
     try:
-        response = requests.get(
-            "https://serpapi.com/search.json",
-            params={**params, "api_key": api_key},
-            timeout=int(cfg.get("settings", {}).get("timeout_seconds", 60)),
-        )
+        if operation == "searchText":
+            response = requests.post(
+                "https://places.googleapis.com/v1/places:searchText",
+                headers=headers, json=params, timeout=int(settings.get("timeout_seconds", 60)),
+            )
+        elif operation == "details":
+            place_id = str(params["place_id"])
+            if not place_id or "/" in place_id or place_id in {".", ".."}:
+                raise ReviewCollectionError("缓存的 place_id 格式无效")
+            response = requests.get(
+                f"https://places.googleapis.com/v1/places/{place_id}",
+                headers=headers,
+                params={"languageCode": settings.get("language", "en")},
+                timeout=int(settings.get("timeout_seconds", 60)),
+            )
+        else:
+            raise ReviewCollectionError(f"未知 Places 操作：{operation}")
     except requests.RequestException as exc:
-        raise ReviewCollectionError(f"SerpApi 网络请求失败：{type(exc).__name__}") from exc
+        raise ReviewCollectionError(f"Places API 网络请求失败：{type(exc).__name__}") from exc
     if response.status_code != 200:
-        raise ReviewCollectionError(f"SerpApi HTTP {response.status_code}")
+        # 不复制响应正文，避免服务端回显请求信息；状态码足以定位配置/限流问题。
+        raise ReviewCollectionError(f"Places API {operation} HTTP {response.status_code}")
     try:
         payload = response.json()
     except ValueError as exc:
-        raise ReviewCollectionError("SerpApi 未返回合法 JSON") from exc
-    if payload.get("error"):
-        raise ReviewCollectionError(f"SerpApi 返回错误：{_safe_error(ReviewCollectionError(str(payload['error'])), api_key)}")
+        raise ReviewCollectionError("Places API 未返回合法 JSON") from exc
+    if not isinstance(payload, dict):
+        raise ReviewCollectionError("Places API 返回结构不是对象")
     return payload
 
 
+def _public_place(place: Dict[str, Any]) -> Dict[str, Any]:
+    return {
+        "place_id": place.get("id"),
+        "title": (place.get("displayName") or {}).get("text") or "",
+        "address": place.get("formattedAddress") or "",
+        "maps_url": place.get("googleMapsUri") or "",
+        "rating": place.get("rating"),
+        "reviews": place.get("userRatingCount"),
+    }
+
+
 def resolve_location(
-    entity: str,
-    location: Dict[str, Any],
-    cached: Dict[str, Any],
-    cfg: Dict[str, Any],
-    api_key: str,
-    fetcher: Callable,
+    entity: str, location: Dict[str, Any], cached: Dict[str, Any], cfg: Dict[str, Any],
+    api_key: str, fetcher: Callable,
 ) -> Dict[str, Any]:
     signature = hashlib.sha256(json.dumps(location, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
-    if cached.get("data_id") and cached.get("query_signature") == signature:
+    if cached.get("place_id") and cached.get("query_signature") == signature:
         return {**cached, "query_signature": signature}
-
     settings = cfg.get("settings", {})
-    queries = [location["query"], *(location.get("fallback_queries") or [])]
     last_error = None
-    for query in queries:
+    for query in [location["query"], *(location.get("fallback_queries") or [])]:
+        body = {"textQuery": query, "languageCode": settings.get("language", "en"), "pageSize": 10}
+        if location.get("gl"):
+            body["regionCode"] = str(location["gl"]).upper()
         try:
-            payload = fetcher({
-                "engine": "google_maps",
-                "type": "search",
-                "q": query,
-                "hl": settings.get("language", "en"),
-                **({"gl": location["gl"]} if location.get("gl") else {}),
-            }, cfg, api_key)
+            payload = fetcher("searchText", body, cfg, api_key)
         except Exception as exc:
             last_error = exc
             continue
-        candidates = []
-        if payload.get("place_results"):
-            candidates.append(payload["place_results"])
-        candidates.extend(payload.get("local_results") or [])
-        titles = [str(c.get("title") or c.get("name") or "未命名") for c in candidates[:5]]
+        candidates = [_public_place(place) for place in payload.get("places") or []]
+        matched = [candidate for candidate in candidates if _place_matches(candidate, location)]
         if location.get("select_first"):
-            # 仅在配置明确授权时，选择该完整名称的第一个候选；仍不绕过名称核验。
-            matched = [candidate for candidate in candidates if _selected_first(candidate, location)]
-            if matched:
-                place = matched[0]
-                break
-        else:
-            matched = [candidate for candidate in candidates if _matches(candidate, location)]
-            if len(matched) == 1:
-                place = matched[0]
-                break
+            matched = matched[:1]
+        if len(matched) == 1:
+            return {**matched[0], "query_signature": signature}
+        titles = [str(c.get("title") or "未命名") for c in candidates[:5]]
         last_error = ReviewCollectionError(
             f"{entity} / {location['name']} 地点核验失败：唯一匹配数={len(matched)}；候选={titles}"
         )
-    else:
-        raise ReviewCollectionError(_safe_error(last_error or ReviewCollectionError("没有可用地图候选"), api_key))
-
-    data_id = place.get("data_id")
-    place_id = place.get("place_id")
-    if not data_id and not place_id:
-        raise ReviewCollectionError(f"{entity} / {location['name']} 缺少 data_id 和 place_id")
-    return {
-        "data_id": data_id,
-        "place_id": place_id,
-        "title": place.get("title") or place.get("name") or location["name"],
-        "address": place.get("address") or place.get("formatted_address") or "",
-        "maps_url": place.get("link") or place.get("gps_coordinates", {}).get("link") or "",
-        # 评论接口偶尔缺少评分字段；保留搜索候选中的真实评分和评论数作为同源兜底。
-        "rating": place.get("rating"),
-        "reviews": place.get("reviews"),
-        "query_signature": signature,
-    }
-
-
-def _reviews_params(resolved: Dict[str, Any], settings: Dict[str, Any]) -> Dict[str, Any]:
-    identity = {"data_id": resolved["data_id"]} if resolved.get("data_id") else {"place_id": resolved["place_id"]}
-    return {
-        "engine": "google_maps_reviews",
-        **identity,
-        "hl": settings.get("language", "en"),
-        "sort_by": "newestFirst",
-    }
+    raise ReviewCollectionError(_safe_error(last_error or ReviewCollectionError("没有可用地图候选"), api_key))
 
 
 def fetch_location_reviews(
-    resolved: Dict[str, Any],
-    known_ids: set,
-    cfg: Dict[str, Any],
-    api_key: str,
-    fetcher: Callable,
+    resolved: Dict[str, Any], known_ids: set, cfg: Dict[str, Any], api_key: str, fetcher: Callable,
 ) -> Tuple[Dict[str, Any], List[Dict[str, Any]], Dict[str, Any]]:
-    """按最新排序翻页；遇到已知评论后可停止，首次仅建立有限基线。"""
-    settings = cfg.get("settings", {})
-    initial = not known_ids
-    max_pages = int(settings.get("initial_pages", 2) if initial else settings.get("max_daily_pages", 10))
-    params = _reviews_params(resolved, settings)
-    reviews: List[Dict[str, Any]] = []
-    place_info: Dict[str, Any] = {}
-    meta: Dict[str, Any] = {}
-    reached_known = False
-    has_more = False
-    pages = 0
-
-    for page in range(max_pages):
-        payload = fetcher(params, cfg, api_key)
-        pages += 1
-        if page == 0:
-            place_info = payload.get("place_info") or {}
-            meta = payload.get("search_metadata") or {}
-            if not place_info:
-                raise ReviewCollectionError("评论响应缺少 place_info")
-        batch = payload.get("reviews") or []
-        if not isinstance(batch, list):
-            raise ReviewCollectionError("评论响应 reviews 不是列表")
-        for review in batch:
-            if not review.get("review_id"):
-                continue
-            reviews.append(review)
-        if not initial and any(review.get("review_id") in known_ids for review in batch):
-            reached_known = True
-            break
-        token = (payload.get("serpapi_pagination") or {}).get("next_page_token")
-        has_more = bool(token)
-        if not token:
-            break
-        params = {**params, "next_page_token": token, "num": 20}
-        if page + 1 < max_pages:
-            time.sleep(float(settings.get("request_delay_seconds", 0.4)))
-    truncated = not initial and not reached_known and has_more
-    return place_info, reviews, {"pages": pages, "truncated": truncated, "maps_url": meta.get("google_maps_reviews_url") or ""}
+    """Place Details 单次最多返回少量最新评论；没有分页或绕过限制的逻辑。"""
+    del known_ids
+    payload = fetcher("details", {"place_id": resolved["place_id"]}, cfg, api_key)
+    place = _public_place(payload)
+    if not place["title"]:
+        raise ReviewCollectionError("Place Details 缺少地点名称")
+    return place, payload.get("reviews") or [], {"pages": 1, "truncated": False, "maps_url": place["maps_url"]}
 
 
 def _parse_date(value: Any) -> Optional[datetime]:
@@ -254,118 +208,82 @@ def _theme_tags(text: str) -> List[str]:
         ("医患沟通", ["explain", "communication", "information", "doctor", "沟通", "解释"]),
         ("治疗体验", ["treatment", "surgery", "operation", "recovery", "治疗", "手术"]),
     ]
-    tags = [label for label, words in themes if any(_norm(word) in normalized for word in words)]
-    return tags[:4]
+    return [label for label, words in themes if any(_norm(word) in normalized for word in words)][:4]
 
 
 def normalize_review(review: Dict[str, Any], entity: str, location: Dict[str, Any], key: str) -> Dict[str, Any]:
-    text = str(review.get("snippet") or (review.get("extracted_snippet") or {}).get("original") or "").strip()
-    rating = review.get("rating")
-    try:
-        rating = float(rating) if rating is not None else None
-    except (TypeError, ValueError):
-        rating = None
+    text_obj = review.get("originalText") or review.get("text") or {}
+    text = str(text_obj.get("text") or review.get("snippet") or "").strip()
+    rating = _numeric(review.get("rating"))
+    review_id = str(review.get("name") or review.get("review_id") or "").strip()
+    if not review_id:
+        review_id = "sha256:" + hashlib.sha256(f"{key}|{review.get('publishTime')}|{text}".encode("utf-8")).hexdigest()[:24]
     return {
-        "id": f"{key}:{review['review_id']}",
-        "reviewId": review["review_id"],
-        "entity": entity,
-        "location": location["name"],
-        "locationKey": key,
-        "rating": rating,
-        "publishedAt": review.get("iso_date"),
-        "lastEditedAt": review.get("iso_date_of_last_edit"),
-        "text": text,
-        "textZh": "",
+        "id": f"{key}:{review_id}", "reviewId": review_id, "entity": entity,
+        "location": location["name"], "locationKey": key, "rating": rating,
+        "publishedAt": review.get("publishTime") or review.get("iso_date"),
+        "lastEditedAt": None, "text": text, "textZh": "",
         "sentiment": "positive" if rating is not None and rating >= 4 else "negative" if rating is not None and rating <= 2 else "neutral",
-        "themes": _theme_tags(text),
-        "url": review.get("link") or "",
-        "source": "Google Maps",
+        "themes": _theme_tags(text), "url": "", "source": "Google Maps · Places API",
     }
 
 
-def merge_reviews(
-    incoming: List[Dict[str, Any]],
-    old_reviews: List[Dict[str, Any]],
-    now: datetime,
-    settings: Dict[str, Any],
-) -> List[Dict[str, Any]]:
+def merge_reviews(incoming: List[Dict[str, Any]], old_reviews: List[Dict[str, Any]], now: datetime, settings: Dict[str, Any]) -> List[Dict[str, Any]]:
     old_by_id = {review["id"]: review for review in old_reviews if review.get("id")}
-    merged: Dict[str, Dict[str, Any]] = {}
-    for review in old_reviews:
-        if review.get("id"):
-            merged[review["id"]] = {**review, "isNew": False, "isUpdated": False}
+    def fingerprint(value):
+        return (value.get("locationKey"), value.get("publishedAt"), _norm(value.get("text")))
+    old_by_fingerprint = {fingerprint(review): review for review in old_reviews if review.get("id") and review.get("text")}
+    merged = {review["id"]: {**review, "isNew": False, "isUpdated": False} for review in old_reviews if review.get("id")}
     for review in incoming:
+        # SerpApi 与 Places 的评论 ID 命名不同；同一日期、地点和正文用于迁移去重。
+        legacy = old_by_fingerprint.get(fingerprint(review), {}) if review["id"] not in old_by_id else {}
+        if legacy:
+            review = {**review, "id": legacy["id"], "reviewId": legacy.get("reviewId") or review["reviewId"]}
         previous = old_by_id.get(review["id"], {})
-        first_seen = previous.get("firstSeenAt") or now.isoformat()
-        changed = bool(previous) and (
-            previous.get("rating") != review.get("rating") or previous.get("text") != review.get("text")
-        )
+        changed = bool(previous) and (previous.get("rating") != review.get("rating") or previous.get("text") != review.get("text"))
         merged[review["id"]] = {
-            **review,
-            "textZh": "" if changed else previous.get("textZh") or "",
-            "firstSeenAt": first_seen,
-            "lastSeenAt": now.isoformat(),
-            "isNew": not bool(previous),
-            "isUpdated": changed,
+            **review, "textZh": "" if changed else previous.get("textZh") or "",
+            "url": previous.get("url") or review.get("url") or "",
+            "firstSeenAt": previous.get("firstSeenAt") or now.isoformat(), "lastSeenAt": now.isoformat(),
+            "isNew": not bool(previous), "isUpdated": changed,
         }
     cutoff = now - timedelta(days=int(settings.get("review_retention_days", 180)))
     kept = []
     for review in merged.values():
-        published = _parse_date(review.get("publishedAt"))
-        first_seen = _parse_date(review.get("firstSeenAt"))
-        # 无日期的评论只按首次发现时间保留，避免永久累积。
-        relevant = published or first_seen
+        relevant = _parse_date(review.get("publishedAt")) or _parse_date(review.get("firstSeenAt"))
         if relevant and relevant >= cutoff:
             kept.append(review)
     kept.sort(key=lambda r: r.get("publishedAt") or r.get("firstSeenAt") or "", reverse=True)
     return kept[:int(settings.get("max_stored_reviews", 2500))]
 
 
-def update_snapshots(
-    old_snapshots: List[Dict[str, Any]],
-    rating: Optional[float],
-    review_count: Optional[int],
-    day: str,
-    settings: Dict[str, Any],
-) -> Tuple[List[Dict[str, Any]], Optional[float], Optional[int], Optional[str]]:
+def update_snapshots(old_snapshots: List[Dict[str, Any]], rating: Optional[float], review_count: Optional[int], day: str, settings: Dict[str, Any]):
     previous_days = sorted((s for s in old_snapshots if s.get("date") and s["date"] < day), key=lambda s: s["date"])
     previous = previous_days[-1] if previous_days else None
     rating_delta = round(rating - previous["rating"], 2) if rating is not None and previous and previous.get("rating") is not None else None
     count_delta = review_count - previous["reviewCount"] if review_count is not None and previous and previous.get("reviewCount") is not None else None
-    current = {"date": day, "rating": rating, "reviewCount": review_count}
-    snapshots = [s for s in old_snapshots if s.get("date") != day] + [current]
+    snapshots = [s for s in old_snapshots if s.get("date") != day] + [{"date": day, "rating": rating, "reviewCount": review_count}]
     snapshots.sort(key=lambda s: s["date"])
-    retention = int(settings.get("snapshot_retention_days", 120))
-    return snapshots[-retention:], rating_delta, count_delta, previous.get("date") if previous else None
+    return snapshots[-int(settings.get("snapshot_retention_days", 120)):], rating_delta, count_delta, previous.get("date") if previous else None
 
 
 def translate_new_reviews(reviews: List[Dict[str, Any]], settings: Dict[str, Any], translator: Optional[Callable] = None) -> Optional[str]:
-    """只翻译尚无中文且有正文的评论；不发送作者信息。失败由调用方标记为部分成功。"""
     if not settings.get("translate_reviews", True):
         return "disabled"
-    pending = [
-        r for r in reviews
-        if r.get("text") and not r.get("textZh") and (r.get("isNew") or r.get("isUpdated"))
-    ]
+    pending = [r for r in reviews if r.get("text") and not r.get("textZh") and (r.get("isNew") or r.get("isUpdated"))]
     if not pending:
         return "current"
     if translator is None:
         if not os.environ.get("DASHSCOPE_API_KEY"):
             return "unconfigured"
         import llm
-
         def translator(texts: List[str]) -> List[str]:
-            prompt = (
-                "把以下公开医院评论逐条翻译成自然、忠实的中文，不添加评论中没有的事实。"
-                "只返回 JSON：{\"translations\":[\"……\"]}，数组顺序和数量必须与输入一致。\n"
-                + json.dumps(texts, ensure_ascii=False)
-            )
+            prompt = "把以下公开医院评论逐条翻译成自然、忠实的中文，不添加事实。只返回 JSON：{\"translations\":[\"……\"]}，数量与顺序一致。\n" + json.dumps(texts, ensure_ascii=False)
             result = llm.chat_json(prompt, system="你是严谨的多语言医疗评论翻译器。", max_retries=2)
             translations = result.get("translations")
             if not isinstance(translations, list) or len(translations) != len(texts):
                 raise ReviewCollectionError("评论翻译数量与输入不一致")
             return [str(text).strip() for text in translations]
-
     batch_size = int(settings.get("translation_batch_size", 8))
     for start in range(0, len(pending), batch_size):
         batch = pending[start:start + batch_size]
@@ -391,22 +309,25 @@ def _integer(value: Any) -> Optional[int]:
         return None
 
 
+def _cache_fresh(cached: Dict[str, Any], now: datetime, settings: Dict[str, Any]) -> bool:
+    if os.environ.get("PLACES_FORCE_REFRESH") == "1" or not cached.get("place_id"):
+        return False
+    fetched = _parse_date(cached.get("fetchedAt"))
+    return bool(fetched and now - fetched < timedelta(hours=float(settings.get("refresh_interval_hours", 48))))
+
+
 def collect(
-    sources: Optional[Dict[str, Any]] = None,
-    cfg: Optional[Dict[str, Any]] = None,
-    old: Optional[Dict[str, Any]] = None,
-    api_key: Optional[str] = None,
-    fetcher: Callable = request_json,
-    translator: Optional[Callable] = None,
-    write: bool = True,
-    now: Optional[datetime] = None,
+    sources: Optional[Dict[str, Any]] = None, cfg: Optional[Dict[str, Any]] = None,
+    old: Optional[Dict[str, Any]] = None, api_key: Optional[str] = None,
+    fetcher: Callable = request_places, translator: Optional[Callable] = None,
+    write: bool = True, now: Optional[datetime] = None,
 ) -> Dict[str, Any]:
     sources = sources or yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
     cfg = cfg or yaml.safe_load(CONFIG_PATH.read_text(encoding="utf-8"))
     old = load_json(DATA_PATH) if old is None else old
-    api_key = os.environ.get("SERPAPI_API_KEY", "") if api_key is None else api_key
+    api_key = os.environ.get("GOOGLE_PLACES_API_KEY", "") if api_key is None else api_key
     if not api_key:
-        raise ReviewCollectionError("缺少 SERPAPI_API_KEY；患者口碑真实模式不会使用演示数据兜底")
+        raise ReviewCollectionError("缺少 GOOGLE_PLACES_API_KEY；患者口碑真实模式不会使用演示数据兜底")
     now = now or datetime.now(UTC)
     day = now.astimezone(CST).strftime("%Y-%m-%d")
     settings = cfg.get("settings", {})
@@ -414,100 +335,65 @@ def collect(
     targets = cfg.get("targets") or []
     names = [target.get("entity") for target in targets]
     if len(names) != len(set(names)) or set(names) != set(emap):
-        raise ReviewCollectionError("review_targets.yaml 必须与 sources.yaml 的 26 个实体一一对应且不重复")
-
+        raise ReviewCollectionError("review_targets.yaml 必须与 sources.yaml 的实体一一对应且不重复")
     old_locations = {location.get("key"): location for location in old.get("locations", []) if location.get("key")}
     old_reviews = old.get("reviews", []) if isinstance(old.get("reviews", []), list) else []
-    incoming: List[Dict[str, Any]] = []
-    output_locations: List[Dict[str, Any]] = []
-    errors: List[Dict[str, str]] = []
-    successful = 0
-    expected = 0
-
+    incoming, output_locations, errors = [], [], []
+    successful = expected = refreshed = cached_count = 0
     for target in targets:
         entity_name = target["entity"]
         for location in target.get("locations", []) or []:
             expected += 1
             key = _location_key(entity_name, location)
             cached = old_locations.get(key, {})
-            known_ids = {
-                review.get("reviewId") for review in old_reviews
-                if review.get("locationKey") == key and review.get("reviewId")
-            }
+            if _cache_fresh(cached, now, settings):
+                output_locations.append({**cached, "status": "cached", "error": ""})
+                successful += 1
+                cached_count += 1
+                continue
             try:
                 resolved = resolve_location(entity_name, location, cached, cfg, api_key, fetcher)
-                place, raw_reviews, request_meta = fetch_location_reviews(resolved, known_ids, cfg, api_key, fetcher)
+                place, raw_reviews, request_meta = fetch_location_reviews(resolved, set(), cfg, api_key, fetcher)
                 if not _place_matches(place, location):
                     raise ReviewCollectionError(f"返回地点未通过名称／地址复核：{place.get('title') or '未命名'}")
                 rating = _numeric(place.get("rating") if place.get("rating") is not None else resolved.get("rating"))
                 review_count = _integer(place.get("reviews") if place.get("reviews") is not None else resolved.get("reviews"))
-                snapshots, rating_delta, count_delta, previous_date = update_snapshots(
-                    cached.get("snapshots", []), rating, review_count, day, settings
-                )
+                snapshots, rating_delta, count_delta, previous_date = update_snapshots(cached.get("snapshots", []), rating, review_count, day, settings)
                 normalized = [normalize_review(review, entity_name, location, key) for review in raw_reviews]
+                for review in normalized:
+                    review["url"] = request_meta.get("maps_url") or resolved.get("maps_url") or ""
                 incoming.extend(normalized)
                 output_locations.append({
-                    "key": key,
-                    "entity": entity_name,
-                    "name": location["name"],
-                    "query": location["query"],
-                    "data_id": resolved.get("data_id"),
-                    "place_id": resolved.get("place_id"),
-                    "query_signature": resolved.get("query_signature"),
-                    "title": place.get("title") or resolved.get("title"),
-                    "address": place.get("address") or resolved.get("address") or "",
+                    "key": key, "entity": entity_name, "name": location["name"], "query": location["query"],
+                    "place_id": resolved.get("place_id"), "query_signature": resolved.get("query_signature"),
+                    "title": place.get("title") or resolved.get("title"), "address": place.get("address") or resolved.get("address") or "",
                     "mapsUrl": request_meta.get("maps_url") or resolved.get("maps_url") or "",
-                    "rating": rating,
-                    "reviewCount": review_count,
-                    "ratingDelta": rating_delta,
-                    "reviewCountDelta": count_delta,
-                    "previousDate": previous_date,
-                    "snapshots": snapshots,
-                    "pages": request_meta.get("pages"),
-                    "status": "partial" if request_meta.get("truncated") else "ok",
-                    "error": "达到每日翻页上限，可能仍有较早的新评论未收录" if request_meta.get("truncated") else "",
+                    "rating": rating, "reviewCount": review_count, "ratingDelta": rating_delta,
+                    "reviewCountDelta": count_delta, "previousDate": previous_date, "snapshots": snapshots,
+                    "fetchedAt": now.isoformat(), "status": "ok", "error": "",
                 })
                 successful += 1
-                if request_meta.get("truncated"):
-                    errors.append({"entity": entity_name, "location": location["name"], "error": "达到每日翻页上限"})
+                refreshed += 1
             except Exception as exc:
                 message = _safe_error(exc, api_key)
                 errors.append({"entity": entity_name, "location": location["name"], "error": message})
                 if cached:
-                    output_locations.append({
-                        **cached,
-                        "entity": entity_name,
-                        "name": location["name"],
-                        "status": "stale",
-                        "error": message,
-                    })
+                    output_locations.append({**cached, "entity": entity_name, "name": location["name"], "status": "stale", "error": message})
                 else:
                     output_locations.append({
-                        "key": key,
-                        "entity": entity_name,
-                        "name": location["name"],
-                        "query": location["query"],
-                        "rating": None,
-                        "reviewCount": None,
-                        "ratingDelta": None,
-                        "reviewCountDelta": None,
-                        "snapshots": [],
-                        "status": "error",
-                        "error": message,
+                        "key": key, "entity": entity_name, "name": location["name"], "query": location["query"],
+                        "rating": None, "reviewCount": None, "ratingDelta": None, "reviewCountDelta": None,
+                        "snapshots": [], "status": "error", "error": message,
                     })
             time.sleep(float(settings.get("request_delay_seconds", 0.4)))
-
-    if expected and successful == 0:
+    if refreshed == 0 and cached_count == 0:
         raise ReviewCollectionError("所有院区的患者口碑采集均失败；保留旧文件，不写入伪新数据：" + (errors[0]["error"] if errors else "未知错误"))
-
     reviews = merge_reviews(incoming, old_reviews, now, settings)
-    translation_status = "disabled"
     try:
         translation_status = translate_new_reviews(reviews, settings, translator)
     except Exception as exc:
         translation_status = "failed"
         errors.append({"entity": "翻译", "location": "", "error": _safe_error(exc, api_key)})
-
     items = []
     for target in targets:
         entity_name = target["entity"]
@@ -515,25 +401,16 @@ def collect(
         locations = [location for location in output_locations if location.get("entity") == entity_name]
         mode = target.get("mode") or ("locations" if locations else "group_only")
         rated = [location for location in locations if location.get("rating") is not None]
-        total_count = sum(location.get("reviewCount") or 0 for location in locations)
         rated_count = sum(location.get("reviewCount") or 0 for location in rated)
-        rating = None
-        if len(rated) == 1:
-            rating = rated[0]["rating"]
-        elif len(rated) > 1 and rated_count > 0:
-            rating = round(sum(location["rating"] * (location.get("reviewCount") or 0) for location in rated) / rated_count, 2)
+        rating = rated[0]["rating"] if len(rated) == 1 else round(sum(location["rating"] * (location.get("reviewCount") or 0) for location in rated) / rated_count, 2) if len(rated) > 1 and rated_count else None
         count_deltas = [location.get("reviewCountDelta") for location in locations if location.get("reviewCountDelta") is not None]
         rating_deltas = [location.get("ratingDelta") for location in locations if location.get("ratingDelta") is not None]
         entity_reviews = [review for review in reviews if review.get("entity") == entity_name]
         items.append({
-            "entity": entity_name,
-            "group": source.get("group") or entity_name,
-            "country": source["country"],
-            "mode": mode,
-            "note": target.get("note") or "",
-            "status": "not_applicable" if mode == "group_only" else "partial" if any(location.get("status") != "ok" for location in locations) else "ok",
-            "rating": rating,
-            "reviewCount": total_count if locations else None,
+            "entity": entity_name, "group": source.get("group") or entity_name, "country": source["country"],
+            "mode": mode, "note": target.get("note") or "",
+            "status": "not_applicable" if mode == "group_only" else "partial" if any(location.get("status") in {"stale", "error"} for location in locations) else "ok",
+            "rating": rating, "reviewCount": sum(location.get("reviewCount") or 0 for location in locations) if locations else None,
             "ratingDelta": rating_deltas[0] if len(locations) == 1 and rating_deltas else None,
             "reviewCountDelta": sum(count_deltas) if count_deltas else None,
             "newReviewCount": sum(1 for review in entity_reviews if str(review.get("firstSeenAt", "")).startswith(day)),
@@ -541,40 +418,44 @@ def collect(
             "aggregation": "已监测院区按评论数加权，非集团官方评分" if len(locations) > 1 else "具体院区评分" if locations else "无单一地点评分",
             "locations": locations,
         })
-
-    status = "partial" if errors else "ok"
     payload = {
-        "schema_version": 1,
-        "provider": "serpapi",
-        "source": "Google Maps · SerpApi",
-        "is_demo": False,
-        "status": status,
-        "date": day,
-        "fetched_at": now.isoformat(),
-        "baseline": not bool(old.get("locations") or old.get("reviews")),
+        "schema_version": 2, "provider": "google_places_api_new", "source": "Google Maps · Google Places API (New)",
+        "is_demo": False, "status": "partial" if errors else "ok", "collection_status": "ok",
+        "date": day, "fetched_at": now.isoformat(), "baseline": not bool(old.get("locations") or old.get("reviews")),
         "translation_status": translation_status,
-        "method": "具体院区评分；多条评论按 review_id 去重；日变化对比当前日期之前的最近快照",
-        "items": items,
-        "locations": output_locations,
-        "reviews": reviews,
-        "errors": errors,
+        "method": "具体院区评分；Place Details 官方接口；评论按地点与评论 ID 去重；院区按配置轮换刷新",
+        "refresh": {"refreshed": refreshed, "cached": cached_count, "intervalHours": float(settings.get("refresh_interval_hours", 48))},
+        "items": items, "locations": output_locations, "reviews": reviews, "errors": errors,
     }
     if write:
         atomic_write_json(DATA_PATH, payload)
     return payload
 
 
+def mark_collection_failure(error: Exception, now: datetime = None, write: bool = True) -> Dict[str, Any]:
+    now = now or datetime.now(UTC)
+    old = load_json(DATA_PATH)
+    payload = dict(old)
+    payload.update({
+        "collection_status": "unconfigured" if "GOOGLE_PLACES_API_KEY" in str(error) else "failed",
+        "last_attempt_at": now.isoformat(), "collection_error": _safe_error(error),
+    })
+    if old:
+        payload["status"] = "stale"
+        payload.setdefault("errors", []).append({"entity": "本次采集", "location": "", "error": _safe_error(error)})
+    if write and old:
+        atomic_write_json(DATA_PATH, payload)
+    return payload
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="采集 Google Maps 医院评分与最新评论")
-    parser.parse_args()
+    argparse.ArgumentParser(description="采集 Google Places 医院评分与公开评论").parse_args()
     try:
         result = collect()
     except ReviewCollectionError as exc:
+        mark_collection_failure(exc)
         raise SystemExit(f"患者口碑采集失败：{exc}") from exc
-    print(
-        f"患者口碑：{result['date']}，{len(result['locations'])} 个院区，"
-        f"{len(result['reviews'])} 条留存评论，状态 {result['status']}"
-    )
+    print(f"患者口碑：{result['date']}，刷新 {result['refresh']['refreshed']}，缓存 {result['refresh']['cached']}，状态 {result['status']}")
 
 
 if __name__ == "__main__":
