@@ -1,0 +1,27 @@
+version: 1
+settings:
+  timeout_seconds: 35
+  request_delay_seconds: 2
+  max_new_per_platform: 4
+  max_news_age_days: 240
+  user_agent: "OverseaHealthcareMonitor/2.0 (public RSS reader)"
+platforms:
+  ant-afu:
+    queries:
+      - '"蚂蚁阿福" (国际版 OR 香港版 OR 跨境 OR 海外)'
+      - '"蚂蚁阿福" (App OR 国际化)'
+  jd-joydoctor:
+    queries:
+      - '"JoyDoctor" (京东健康 OR 跨境 OR 来华就医)'
+      - '"京东健康" (JoyDoctor OR 国际版 OR 来华就医)'
+  pingan-globalcare:
+    queries:
+      - '"平安跨境康"'
+      - '"平安好医生" (跨境康 OR 跨境医疗 OR 外籍人士)'
+  lumalink-global:
+    queries:
+      - '"LumaLink Global"'
+      - '"LumaLink" (medical OR healthcare OR patient)'
+    hl: en-US
+    gl: US
+    ceid: US:en
