@@ -104,26 +104,49 @@ def main():
     F = yaml.safe_load((ROOT / "config" / "filters.yaml").read_text(encoding="utf-8"))
     max_days = F.get("retention", {}).get("max_days", 7)
 
-    # ---- 0. 真实搜索热度（Actions 中必需；本地无密钥时保留现有演示数据） ----
-    if os.environ.get("HEAT_REQUIRED") == "1" or os.environ.get("SERPAPI_API_KEY"):
-        import search_heat
-        log("真实热度：开始采集 Google Trends（SerpApi）")
-        heat_result = search_heat.collect()
-        log(f"真实热度：{heat_result['date']}，{len(heat_result['items'])} 家机构")
-    else:
-        log("真实热度：未配置 SERPAPI_API_KEY，本次保留现有热度文件")
+    # ---- 0a. 跨境平台公开 RSS（无需密钥；失败不覆盖公开资料或演示指标） ----
+    if os.environ.get("CROSS_BORDER_ENABLED", "1") != "0":
+        import cross_border
+        try:
+            log("跨境平台：开始更新公开 RSS 动态（无需 SerpApi）")
+            cross_result = cross_border.collect()
+            log(f"跨境平台：{cross_result['meta']['collectionStatus']}，{len(cross_result['meta']['collectionErrors'])} 项异常")
+        except Exception as exc:
+            log(f"⚠️ 跨境平台 RSS 更新失败，保留上一期公开资料：{exc}")
+            try:
+                cross_border.mark_collection_failure(exc)
+            except Exception as mark_exc:
+                log(f"⚠️ 跨境失败状态写入失败：{mark_exc}")
 
-    # ---- 0b. 患者评分与评论（仅在明确启用时消耗 SerpApi 额度） ----
+    # ---- 0b. Google Trends 公开网页端点（非官方接口；429 退避，旧值兜底） ----
+    if os.environ.get("HEAT_REQUIRED") == "1" or os.environ.get("HEAT_ENABLED") == "1":
+        import search_heat
+        try:
+            log("真实热度：开始低频采集 Google Trends 公开端点（无需密钥）")
+            heat_result = search_heat.collect()
+            log(f"真实热度：{heat_result['date']}，{len(heat_result['items'])} 家机构")
+        except Exception as exc:
+            log(f"⚠️ 热度采集失败，保留并标记上一期真实指数：{exc}")
+            search_heat.mark_collection_failure(exc)
+    else:
+        log("真实热度：未启用，本次保留现有热度文件")
+
+    # ---- 0c. 患者口碑（官方 Places API；按院区轮换，失败保留旧真实值） ----
     if os.environ.get("REVIEWS_REQUIRED") == "1" or os.environ.get("REVIEWS_ENABLED") == "1":
         import patient_reviews
-        log("患者口碑：开始采集 Google Maps 评分与最新评论（SerpApi）")
-        review_result = patient_reviews.collect()
-        log(
-            f"患者口碑：{review_result['date']}，{len(review_result['locations'])} 个院区，"
-            f"{len(review_result['reviews'])} 条留存评论，状态 {review_result['status']}"
-        )
-        if review_result.get("errors"):
-            log(f"患者口碑：{len(review_result['errors'])} 项异常已在页面标注")
+        try:
+            log("患者口碑：开始采集 Google Places API (New)")
+            review_result = patient_reviews.collect()
+            refresh = review_result.get("refresh", {})
+            log(
+                f"患者口碑：{review_result['date']}，刷新 {refresh.get('refreshed', 0)} 个院区，"
+                f"缓存 {refresh.get('cached', 0)} 个，状态 {review_result['status']}"
+            )
+            if review_result.get("errors"):
+                log(f"患者口碑：{len(review_result['errors'])} 项异常已在页面标注")
+        except Exception as exc:
+            log(f"⚠️ 患者口碑未更新，保留上一期真实数据：{exc}")
+            patient_reviews.mark_collection_failure(exc)
     else:
         log("患者口碑：未启用，本次保留现有 patient-reviews.json")
 
