@@ -1,14 +1,27 @@
 {
-  "schema_version": 1,
-  "provider": "serpapi",
-  "source": "Google Maps · SerpApi",
+  "schema_version": 3,
+  "provider": "google_maps_public_web_opensource",
+  "source": "Google Maps 公开网页 · google-maps-scraper-kit",
+  "engine": {
+    "name": "google-maps-scraper-kit",
+    "commit": "afd698eb24e510a1a07accaf6fd42fb9a9d78b6c",
+    "repository": "https://github.com/Mahanaicoach/google-maps-scraper-kit.git",
+    "license": "AGPL-3.0"
+  },
   "is_demo": false,
   "status": "partial",
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-08T11:41:10.402932+00:00",
+  "collection_status": "ok",
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T12:26:36.029478+00:00",
   "baseline": false,
   "translation_status": "unconfigured",
-  "method": "具体院区评分；多条评论按 review_id 去重；日变化对比当前日期之前的最近快照",
+  "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
+  "reviewLimit": 3,
+  "refresh": {
+    "refreshed": 4,
+    "cached": 0,
+    "intervalHours": 48.0
+  },
   "items": [
     {
       "entity": "IHH Healthcare",
@@ -32,13 +45,13 @@
       "country": "新加坡",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 3.6,
       "reviewCount": 570,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 19,
-      "lowRatingNewCount": 10,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -65,8 +78,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Mount Elizabeth Hospital / Mount Elizabeth Hospital（Orchard） 地点核验失败：唯一匹配数=0；候选=['Mount Elizabeth Hospital']"
         }
       ]
     },
@@ -76,13 +89,13 @@
       "country": "新加坡",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 3.3,
       "reviewCount": 508,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 23,
-      "lowRatingNewCount": 5,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -109,8 +122,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Parkway East Hospital / Parkway East Hospital 地点核验失败：唯一匹配数=0；候选=['Parkway East Hospital']"
         }
       ]
     },
@@ -136,13 +149,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.5,
       "reviewCount": 7462,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 32,
-      "lowRatingNewCount": 8,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -169,8 +182,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Pantai Hospitals / Pantai Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Pantai Hospital Kuala Lumpur']"
         }
       ]
     },
@@ -180,13 +193,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.5,
       "reviewCount": 5771,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 31,
-      "lowRatingNewCount": 1,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -213,8 +226,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Gleneagles Kuala Lumpur / Gleneagles Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Gleneagles Hospital Kuala Lumpur']"
         }
       ]
     },
@@ -224,13 +237,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.5,
       "reviewCount": 6383,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 34,
-      "lowRatingNewCount": 7,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -257,8 +270,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Subang Jaya Medical Centre / Subang Jaya Medical Centre 地点核验失败：唯一匹配数=0；候选=['Subang Jaya Medical Centre (SJMC)']"
         }
       ]
     },
@@ -268,13 +281,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.4,
       "reviewCount": 3721,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 3,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -301,8 +314,8 @@
             }
           ],
           "pages": 2,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Island Hospital / Island Hospital Penang 公开页未返回评分或评论数"
         }
       ]
     },
@@ -312,13 +325,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.5,
       "reviewCount": 5557,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 33,
-      "lowRatingNewCount": 19,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -345,8 +358,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Prince Court Medical Centre / Prince Court Medical Centre 地点核验失败：唯一匹配数=0；候选=['Prince Court Medical Centre']"
         }
       ]
     },
@@ -356,13 +369,13 @@
       "country": "印度",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 3.4,
       "reviewCount": 44,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 8,
-      "lowRatingNewCount": 4,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
         {
@@ -389,8 +402,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
         },
         {
           "key": "dda3a43e17857a5a",
@@ -416,8 +429,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Fortis Healthcare / Fortis Escorts Heart Institute（New Delhi） 地点核验失败：唯一匹配数=0；候选=['FORTIS ESCORTS HEART INSTITUTE, Masihgarh, Okhla, New Delhi, Delhi 110025']"
         }
       ]
     },
@@ -427,13 +440,13 @@
       "country": "土耳其",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.4,
       "reviewCount": 7068,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 67,
-      "lowRatingNewCount": 2,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
         {
@@ -460,8 +473,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Acibadem Healthcare Group / Acibadem Maslak Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acibadem Maslak Hospital']"
         },
         {
           "key": "6dd5562e41b8f382",
@@ -487,8 +500,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Acibadem Healthcare Group / Acibadem Altunizade Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acıbadem Altunizade Hastanesi']"
         }
       ]
     },
@@ -498,13 +511,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 3.9,
       "reviewCount": 3370,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 8,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -531,8 +544,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Bumrungrad International Hospital / Bumrungrad International Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bumrungrad International Hospital']"
         }
       ]
     },
@@ -542,13 +555,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.8,
       "reviewCount": 8633,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 32,
-      "lowRatingNewCount": 3,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -575,8 +588,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Samitivej Hospitals / Samitivej Sukhumvit Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Samitivej Sukhumvit Hospital']"
         }
       ]
     },
@@ -586,13 +599,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4968,
+      "reviewCount": 4969,
       "ratingDelta": null,
-      "reviewCountDelta": null,
-      "newReviewCount": 90,
-      "lowRatingNewCount": 1,
+      "reviewCountDelta": 1,
+      "newReviewCount": 3,
+      "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
         {
@@ -619,33 +632,37 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
         },
         {
           "key": "fd6d320938a5efcf",
           "entity": "Bangkok Hospital Group",
           "name": "Bangkok Heart Hospital（Bangkok）",
           "query": "Bangkok Heart Hospital Bangkok Thailand",
-          "data_id": "0x30e29f03af6bd52f:0xaf995a3d8adaf875",
           "place_id": "ChIJL9VrrwOf4jARdfjaij1ama8",
           "query_signature": "2a40db49c83fde3e4d3c1d6d0a5498e2f90ba874e7b2cc05f54f29060bb87f9a",
           "title": "Bangkok Heart Hospital",
-          "address": "555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29f03af6bd52f:0xaf995a3d8adaf875!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
           "rating": 5.0,
-          "reviewCount": 783,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "reviewCount": 784,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 5.0,
               "reviewCount": 783
+            },
+            {
+              "date": "2026-12-09",
+              "rating": 5.0,
+              "reviewCount": 784
             }
           ],
-          "pages": 2,
+          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
           "status": "ok",
           "error": ""
         },
@@ -673,8 +690,8 @@
             }
           ],
           "pages": 2,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
         },
         {
           "key": "1152681fb042188c",
@@ -700,8 +717,8 @@
             }
           ],
           "pages": 2,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
         }
       ]
     },
@@ -711,13 +728,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.0,
       "reviewCount": 1229,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 14,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -744,8 +761,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "MedPark Hospital / MedPark Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['MedPark Hospital']"
         }
       ]
     },
@@ -774,10 +791,10 @@
       "status": "ok",
       "rating": 3.9,
       "reviewCount": 800,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "newReviewCount": 31,
-      "lowRatingNewCount": 6,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 0,
+      "newReviewCount": 2,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -785,25 +802,29 @@
           "entity": "Thonburi Hospital",
           "name": "Thonburi Hospital（Bangkok）",
           "query": "Thonburi Hospital Bangkok Thailand",
-          "data_id": "0x30e299a410db3aeb:0x68733fd8e885ed0c",
           "place_id": "ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
           "query_signature": "3672d9011e2a72e9c8fd12487794b377e6898017ddcaae58287c5c478bffee29",
           "title": "Thonburi Hospital",
-          "address": "34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700, Thailand",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e299a410db3aeb:0x68733fd8e885ed0c!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
           "rating": 3.9,
           "reviewCount": 800,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 3.9,
               "reviewCount": 800
+            },
+            {
+              "date": "2026-12-09",
+              "rating": 3.9,
+              "reviewCount": 800
             }
           ],
-          "pages": 1,
+          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
           "status": "ok",
           "error": ""
         }
@@ -815,13 +836,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.4,
       "reviewCount": 2003,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 2,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -848,8 +869,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Praram 9 Hospital / Praram 9 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Praram 9 Hospital']"
         }
       ]
     },
@@ -859,13 +880,13 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.37,
       "reviewCount": 3826,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 62,
-      "lowRatingNewCount": 32,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
         {
@@ -892,8 +913,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Phyathai Hospital Group / Phyathai 1 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 1 Hospital']"
         },
         {
           "key": "7415babff9e082f5",
@@ -919,8 +940,8 @@
             }
           ],
           "pages": 1,
-          "status": "ok",
-          "error": ""
+          "status": "stale",
+          "error": "Phyathai Hospital Group / Phyathai 2 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 2 Hospital']"
         }
       ]
     },
@@ -930,13 +951,13 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "partial",
-      "rating": null,
-      "reviewCount": 0,
+      "status": "ok",
+      "rating": 4.7,
+      "reviewCount": 17311,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 0,
-      "lowRatingNewCount": 0,
+      "newReviewCount": 3,
+      "lowRatingNewCount": 1,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -944,13 +965,26 @@
           "entity": "Sunway Medical Centre",
           "name": "Sunway Medical Centre（Bandar Sunway）",
           "query": "Sunway Medical Centre Bandar Sunway Malaysia",
-          "rating": null,
-          "reviewCount": null,
+          "place_id": "ChIJMS_DjYRMzDERM2FzC9R9GXc",
+          "query_signature": "8e79c919d463fe0c00f2b2b4d808d4dc8412f9702f45153db0445777b1be48ca",
+          "title": "Sunway Medical Centre",
+          "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+          "rating": 4.7,
+          "reviewCount": 17311,
           "ratingDelta": null,
           "reviewCountDelta": null,
-          "snapshots": [],
-          "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "previousDate": null,
+          "snapshots": [
+            {
+              "date": "2026-12-09",
+              "rating": 4.7,
+              "reviewCount": 17311
+            }
+          ],
+          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
+          "status": "ok",
+          "error": ""
         }
       ]
     },
@@ -980,7 +1014,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "KPJ Healthcare / KPJ Damansara Specialist Hospital 公开页未返回评分或评论数"
         },
         {
           "key": "36532bc422974ce5",
@@ -993,7 +1027,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "KPJ Healthcare / KPJ Ampang Puteri Specialist Hospital 公开页未返回评分或评论数"
         }
       ]
     },
@@ -1023,7 +1057,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "Mahkota Medical Centre / Mahkota Medical Centre（Melaka） 公开页未返回评分或评论数"
         }
       ]
     },
@@ -1033,13 +1067,13 @@
       "country": "新加坡",
       "mode": "locations",
       "note": "",
-      "status": "partial",
+      "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1592,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 6,
+      "reviewCount": 1593,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 1,
+      "newReviewCount": 1,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -1047,27 +1081,31 @@
           "entity": "Raffles Medical Group",
           "name": "Raffles Hospital（Singapore）",
           "query": "Raffles Hospital Singapore",
-          "data_id": "0x31da19b085f197c5:0xb27dc4acbd7f1d7",
           "place_id": "ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "query_signature": "5b9d2f919e8ec3e711f84513dbfcfb6e69312cfc0d9c6635fcc7250b4a8b240d",
           "title": "Raffles Hospital",
-          "address": "585 N Bridge Rd, Singapore 188770",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x31da19b085f197c5:0xb27dc4acbd7f1d7!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1592,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "reviewCount": 1593,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 3.6,
               "reviewCount": 1592
+            },
+            {
+              "date": "2026-12-09",
+              "rating": 3.6,
+              "reviewCount": 1593
             }
           ],
-          "pages": 2,
-          "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
+          "status": "ok",
+          "error": ""
         }
       ]
     },
@@ -1097,7 +1135,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
         }
       ]
     },
@@ -1112,8 +1150,8 @@
       "reviewCount": 26558,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
-      "lowRatingNewCount": 1,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
         {
@@ -1127,7 +1165,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=9；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai', 'Apollo Hospital, Greams Road Canteen', 'Apollo Main Hospital OP Sindoori', \"Apollo Children's Hospital Chennai - Children's Hospital in Chennai\"]"
+          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1154,7 +1192,7 @@
           ],
           "pages": 2,
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
         }
       ]
     },
@@ -1169,7 +1207,7 @@
       "reviewCount": 42158,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 30,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
@@ -1198,7 +1236,7 @@
           ],
           "pages": 1,
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "Aster DM Healthcare / Aster CMI Hospital（Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Aster Cmi Hospital, NH 7, New Airport Road, Sahakar Nagar, Sanjeevini Nagar, Bengaluru, Karnataka 560092']"
         },
         {
           "key": "882a7ed95569721f",
@@ -1225,7 +1263,7 @@
           ],
           "pages": 2,
           "status": "stale",
-          "error": "SerpApi HTTP 429"
+          "error": "Aster DM Healthcare / Aster Medcity（Kochi） 地点核验失败：唯一匹配数=0；候选=['Aster Medcity Hospital - Multispeciality Hospital in Kochi']"
         }
       ]
     }
@@ -1255,8 +1293,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Mount Elizabeth Hospital / Mount Elizabeth Hospital（Orchard） 地点核验失败：唯一匹配数=0；候选=['Mount Elizabeth Hospital']"
     },
     {
       "key": "690726287d1c83bc",
@@ -1282,8 +1320,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Parkway East Hospital / Parkway East Hospital 地点核验失败：唯一匹配数=0；候选=['Parkway East Hospital']"
     },
     {
       "key": "274ce3e45db22ae7",
@@ -1309,8 +1347,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Pantai Hospitals / Pantai Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Pantai Hospital Kuala Lumpur']"
     },
     {
       "key": "6f54d7e128627b88",
@@ -1336,8 +1374,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Gleneagles Kuala Lumpur / Gleneagles Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Gleneagles Hospital Kuala Lumpur']"
     },
     {
       "key": "388ea56c4f687123",
@@ -1363,8 +1401,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Subang Jaya Medical Centre / Subang Jaya Medical Centre 地点核验失败：唯一匹配数=0；候选=['Subang Jaya Medical Centre (SJMC)']"
     },
     {
       "key": "f7c194b74ad322e7",
@@ -1390,8 +1428,8 @@
         }
       ],
       "pages": 2,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Island Hospital / Island Hospital Penang 公开页未返回评分或评论数"
     },
     {
       "key": "53cc3a2a5f7d3a18",
@@ -1417,8 +1455,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Prince Court Medical Centre / Prince Court Medical Centre 地点核验失败：唯一匹配数=0；候选=['Prince Court Medical Centre']"
     },
     {
       "key": "5836269e19e58778",
@@ -1444,8 +1482,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
     },
     {
       "key": "dda3a43e17857a5a",
@@ -1471,8 +1509,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Fortis Healthcare / Fortis Escorts Heart Institute（New Delhi） 地点核验失败：唯一匹配数=0；候选=['FORTIS ESCORTS HEART INSTITUTE, Masihgarh, Okhla, New Delhi, Delhi 110025']"
     },
     {
       "key": "095925029db7b06a",
@@ -1498,8 +1536,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Acibadem Healthcare Group / Acibadem Maslak Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acibadem Maslak Hospital']"
     },
     {
       "key": "6dd5562e41b8f382",
@@ -1525,8 +1563,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Acibadem Healthcare Group / Acibadem Altunizade Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acıbadem Altunizade Hastanesi']"
     },
     {
       "key": "1869734bba91bcf1",
@@ -1552,8 +1590,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Bumrungrad International Hospital / Bumrungrad International Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bumrungrad International Hospital']"
     },
     {
       "key": "d1801d4929fe969c",
@@ -1579,8 +1617,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Samitivej Hospitals / Samitivej Sukhumvit Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Samitivej Sukhumvit Hospital']"
     },
     {
       "key": "058cd59898bda87a",
@@ -1606,33 +1644,37 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
     },
     {
       "key": "fd6d320938a5efcf",
       "entity": "Bangkok Hospital Group",
       "name": "Bangkok Heart Hospital（Bangkok）",
       "query": "Bangkok Heart Hospital Bangkok Thailand",
-      "data_id": "0x30e29f03af6bd52f:0xaf995a3d8adaf875",
       "place_id": "ChIJL9VrrwOf4jARdfjaij1ama8",
       "query_signature": "2a40db49c83fde3e4d3c1d6d0a5498e2f90ba874e7b2cc05f54f29060bb87f9a",
       "title": "Bangkok Heart Hospital",
-      "address": "555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29f03af6bd52f:0xaf995a3d8adaf875!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "rating": 5.0,
-      "reviewCount": 783,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "reviewCount": 784,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 5.0,
           "reviewCount": 783
+        },
+        {
+          "date": "2026-12-09",
+          "rating": 5.0,
+          "reviewCount": 784
         }
       ],
-      "pages": 2,
+      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
       "status": "ok",
       "error": ""
     },
@@ -1660,8 +1702,8 @@
         }
       ],
       "pages": 2,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
     },
     {
       "key": "1152681fb042188c",
@@ -1687,8 +1729,8 @@
         }
       ],
       "pages": 2,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
     },
     {
       "key": "6ec354260c896104",
@@ -1714,33 +1756,37 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "MedPark Hospital / MedPark Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['MedPark Hospital']"
     },
     {
       "key": "8d5cb502d6d119a7",
       "entity": "Thonburi Hospital",
       "name": "Thonburi Hospital（Bangkok）",
       "query": "Thonburi Hospital Bangkok Thailand",
-      "data_id": "0x30e299a410db3aeb:0x68733fd8e885ed0c",
       "place_id": "ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "query_signature": "3672d9011e2a72e9c8fd12487794b377e6898017ddcaae58287c5c478bffee29",
       "title": "Thonburi Hospital",
-      "address": "34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700, Thailand",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e299a410db3aeb:0x68733fd8e885ed0c!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "rating": 3.9,
       "reviewCount": 800,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 3.9,
           "reviewCount": 800
+        },
+        {
+          "date": "2026-12-09",
+          "rating": 3.9,
+          "reviewCount": 800
         }
       ],
-      "pages": 1,
+      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
       "status": "ok",
       "error": ""
     },
@@ -1768,8 +1814,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Praram 9 Hospital / Praram 9 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Praram 9 Hospital']"
     },
     {
       "key": "e357a5e0ced68ef9",
@@ -1795,8 +1841,8 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Phyathai Hospital Group / Phyathai 1 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 1 Hospital']"
     },
     {
       "key": "7415babff9e082f5",
@@ -1822,21 +1868,34 @@
         }
       ],
       "pages": 1,
-      "status": "ok",
-      "error": ""
+      "status": "stale",
+      "error": "Phyathai Hospital Group / Phyathai 2 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 2 Hospital']"
     },
     {
       "key": "7bb20a7ae602f67d",
       "entity": "Sunway Medical Centre",
       "name": "Sunway Medical Centre（Bandar Sunway）",
       "query": "Sunway Medical Centre Bandar Sunway Malaysia",
-      "rating": null,
-      "reviewCount": null,
+      "place_id": "ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "query_signature": "8e79c919d463fe0c00f2b2b4d808d4dc8412f9702f45153db0445777b1be48ca",
+      "title": "Sunway Medical Centre",
+      "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "rating": 4.7,
+      "reviewCount": 17311,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "snapshots": [],
-      "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "previousDate": null,
+      "snapshots": [
+        {
+          "date": "2026-12-09",
+          "rating": 4.7,
+          "reviewCount": 17311
+        }
+      ],
+      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "627cd724e4a10ea9",
@@ -1849,7 +1908,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "KPJ Healthcare / KPJ Damansara Specialist Hospital 公开页未返回评分或评论数"
     },
     {
       "key": "36532bc422974ce5",
@@ -1862,7 +1921,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "KPJ Healthcare / KPJ Ampang Puteri Specialist Hospital 公开页未返回评分或评论数"
     },
     {
       "key": "a03f181aea05d309",
@@ -1875,34 +1934,38 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "Mahkota Medical Centre / Mahkota Medical Centre（Melaka） 公开页未返回评分或评论数"
     },
     {
       "key": "160e975233fdfe76",
       "entity": "Raffles Medical Group",
       "name": "Raffles Hospital（Singapore）",
       "query": "Raffles Hospital Singapore",
-      "data_id": "0x31da19b085f197c5:0xb27dc4acbd7f1d7",
       "place_id": "ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "query_signature": "5b9d2f919e8ec3e711f84513dbfcfb6e69312cfc0d9c6635fcc7250b4a8b240d",
       "title": "Raffles Hospital",
-      "address": "585 N Bridge Rd, Singapore 188770",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x31da19b085f197c5:0xb27dc4acbd7f1d7!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1592,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "reviewCount": 1593,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 3.6,
           "reviewCount": 1592
+        },
+        {
+          "date": "2026-12-09",
+          "rating": 3.6,
+          "reviewCount": 1593
         }
       ],
-      "pages": 2,
-      "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "32c0a1707fdaa7ee",
@@ -1915,7 +1978,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
     },
     {
       "key": "fe251160aedfa1c9",
@@ -1928,7 +1991,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=9；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai', 'Apollo Hospital, Greams Road Canteen', 'Apollo Main Hospital OP Sindoori', \"Apollo Children's Hospital Chennai - Children's Hospital in Chennai\"]"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -1955,7 +2018,7 @@
       ],
       "pages": 2,
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
     },
     {
       "key": "7a74a2c50e31c91d",
@@ -1982,7 +2045,7 @@
       ],
       "pages": 1,
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "Aster DM Healthcare / Aster CMI Hospital（Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Aster Cmi Hospital, NH 7, New Airport Road, Sahakar Nagar, Sanjeevini Nagar, Bengaluru, Karnataka 560092']"
     },
     {
       "key": "882a7ed95569721f",
@@ -2009,10 +2072,229 @@
       ],
       "pages": 2,
       "status": "stale",
-      "error": "SerpApi HTTP 429"
+      "error": "Aster DM Healthcare / Aster Medcity（Kochi） 地点核验失败：唯一匹配数=0；候选=['Aster Medcity Hospital - Multispeciality Hospital in Kochi']"
     }
   ],
   "reviews": [
+    {
+      "id": "fd6d320938a5efcf:sha256:79a6ea78e888a8ebf0f30bbf",
+      "reviewId": "sha256:79a6ea78e888a8ebf0f30bbf",
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Heart Hospital（Bangkok）",
+      "locationKey": "fd6d320938a5efcf",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "3 months ago",
+      "lastEditedAt": null,
+      "text": "Dr Yira Luvira and nurse Suchada Thimaporn were awesome!! I have never had a Doctor explain in so much detail and show compassion. I was nervous as hell to go through all my heart testing and they made the experience very comfortable. The hospital is hands down the best from the employees to the restaurants!! I highly recommend the Bangkok Hospital for any medical needs! Ill be back for more preventative check ups!",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "fd6d320938a5efcf:sha256:3560f1d1500700e6fd8f1467",
+      "reviewId": "sha256:3560f1d1500700e6fd8f1467",
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Heart Hospital（Bangkok）",
+      "locationKey": "fd6d320938a5efcf",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "3 months ago",
+      "lastEditedAt": null,
+      "text": "Dr. Vitoon and the nurses at the H5 cardiac unit took incredible care of my father after an intensive heart surgery. They remained very thorough, communicated effectively through our language barrier, and made sure we were comfortable throughout the process. A special thank you to nurses Mona, May, Fang, and Koy, who kept it lighthearted with their positive energy and care (I apologize for any spelling errors). We highly recommend this hospital and team! Khap khun kha!! 🙏💖🫶",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "fd6d320938a5efcf:sha256:d2783880c96bac8d8efe858f",
+      "reviewId": "sha256:d2783880c96bac8d8efe858f",
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Heart Hospital（Bangkok）",
+      "locationKey": "fd6d320938a5efcf",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "3 weeks ago",
+      "lastEditedAt": null,
+      "text": "Have been using Bangkok Hospital for over 20 years. Very friendly and professional services. Dr S Champol / Cardiac Center has been our consulting doctor. He is very knowledgeable, caring and an expert in cardiovascular health.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "8d5cb502d6d119a7:sha256:c4f5597a3e927e167d68d713",
+      "reviewId": "sha256:c4f5597a3e927e167d68d713",
+      "entity": "Thonburi Hospital",
+      "location": "Thonburi Hospital（Bangkok）",
+      "locationKey": "8d5cb502d6d119a7",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "2 months ago",
+      "lastEditedAt": null,
+      "text": "Exceptional public hospital in Thonburi. Treated at the Dep. of Clinical Medicine and skin for Rosacea originally and then for skin cancer. Dr Waritch Kobwanthanakun is my Consultant. I shall return to Thailand every six months for follow up inspections. No waiting times for consultation, no delay in procedures.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "等候时间"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "8d5cb502d6d119a7:sha256:96f70e237fc7bb090c19d38f",
+      "reviewId": "sha256:96f70e237fc7bb090c19d38f",
+      "entity": "Thonburi Hospital",
+      "location": "Thonburi Hospital（Bangkok）",
+      "locationKey": "8d5cb502d6d119a7",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "4 months ago",
+      "lastEditedAt": null,
+      "text": "Caring staffs with reasonable price\nAccepting an international insurance for direct billing no need to self-pay first (if they have contract) is fantastic!\nAnd there are pharmacy, market, convenience store around hospital so convenient.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "费用与账单"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "7bb20a7ae602f67d:sha256:1940963a24453cb58d5a2513",
+      "reviewId": "sha256:1940963a24453cb58d5a2513",
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "locationKey": "7bb20a7ae602f67d",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "6 days ago",
+      "lastEditedAt": null,
+      "text": "Had a wonderful experience at Tower F (Sunway Children's Specialist Centre) when my kids were admitted recently. From start to finish, the service was truly seamless and reassuring. The doctors were thorough and patient, and the nurses were incredibly gentle, attentive, and caring with my kids. The facilities are tiptop—super clean, modern, and very kid-friendly, which really helped keep the little ones calm and comfortable. Even the food was great! Thank you to the entire team at Tower F for taking such good care of us.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "环境与设施",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "7bb20a7ae602f67d:sha256:597b9c14826af29ec3469ac7",
+      "reviewId": "sha256:597b9c14826af29ec3469ac7",
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "locationKey": "7bb20a7ae602f67d",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "a month ago",
+      "lastEditedAt": null,
+      "text": "Sunway Hospital truly feels like a home away from home. All the staff are incredibly friendly, caring, polite and thoughtful. Every little detail is taken care of with our comfort and convenience in mind. They even provide transport after discharge, which is such a thoughtful touch! Truly 5-star service and care. Thank you to the entire team for making our stay so comfortable and pleasant! ❤️",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "费用与账单"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "7bb20a7ae602f67d:sha256:4a6360a66ada9aa6bec96187",
+      "reviewId": "sha256:4a6360a66ada9aa6bec96187",
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "locationKey": "7bb20a7ae602f67d",
+      "rating": 1.0,
+      "publishedAt": null,
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
+      "text": "I would like to formally raise a complaint regarding my unpleasant experience during my consultation at the Breast and Endocrine Clinic.\n\nDuring my consultation, I felt that the doctor was extremely rude, dismissive, and unprofessional towards me. As a patient, I believe I have the right to ask questions and receive clear explanations regarding my health and medical condition. However, the way the doctor responded to me made me feel uncomfortable, disrespected, and discouraged from asking further questions.\n\nI understand that doctors may have busy schedules and many patients to attend to, but this should not be an excuse for treating patients rudely. Patients attend consultations because they are concerned about their health and deserve patience, understanding, and respectful communication.\n\nI was also dissatisfied with the clinic assistant’s attitude and handling of my appointment. My appointment was around 3:26 PM. After taking my queue number, I waited in front of the clinic. One of the clinic assistants informed me that there would be a delay and suggested that I could go for lunch while waiting, assuring me that I would be contacted when it was my turn. Trusting the information given to me, I went for lunch.\n\nHowever, when I returned, the situation was handled in a way that left me feeling blamed as the patient. The clinic assistant denied or did not acknowledge the earlier instructions, and I felt that my concerns were not taken seriously. Unfortunately, I cannot recall the names of the staff members involved, but I clearly remember the experience and the way I was treated.\n\nThis experience was very disappointing, especially when I came to the hospital seeking medical consultation and assistance. Instead of feeling cared for and reassured, I left feeling upset and disrespected.\n\nI would also like to raise a concern regarding the number of doctors available at the Breast and Endocrine Clinic. If the clinic is experiencing a high patient volume or delays, I hope the hospital management will consider reviewing its staffing arrangements to ensure patients receive proper attention and consultations without unnecessary stress.\n\nI sincerely hope that the hospital management will investigate this incident, review the conduct of the doctor and clinic staff involved, and take appropriate action to improve patient service and communication.\n\nPatients deserve to be treated with dignity, regardless of their race, background, or circumstances. I hope every patient is given equal respect, fairness, and professional care.\n\nThank you for taking the time to look into my complaint. I hope this feedback will lead to improvements and prevent other patients from experiencing the same situation.",
+      "textZh": "",
+      "sentiment": "negative",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "160e975233fdfe76:sha256:680f712cee73f1353f490bcd",
+      "reviewId": "sha256:680f712cee73f1353f490bcd",
+      "entity": "Raffles Medical Group",
+      "location": "Raffles Hospital（Singapore）",
+      "locationKey": "160e975233fdfe76",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "5 months ago",
+      "lastEditedAt": null,
+      "text": "I recently visited Raffles Hospital for a health screening and had a smooth & pleasant experience. The registration process was quick, the staff were friendly, courteous &  professional and the overall environment was clean, comfortable & well organized. From the blood test and health screening to the doctor’s consultation, everything was carried out efficiently with minimal waiting time, making the entire visit hassle-free.\n\nI would like to extend my sincere thanks to Dr. Garnepudi Madhavi for her patience and practical advice on how I can improve my overall health. Her professionalism and caring approach made me feel reassured & well informed.\n\nAs a thoughtful gesture, the hospital also provided three bottles of Vitamin C & Vitamin D supplements, along with a light meal after the health screening. It was a simple yet meaningful touch that was greatly appreciated and made the overall experience even more pleasant.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "环境与设施",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
     {
       "id": "6dd5562e41b8f382:Ci9DQUlRQUNvZENodHljRjlvT2xSYVR6ZDRWbWg1VTJ4cGNUUkZRa2hHWDNaU1gxRRAB",
       "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2xSYVR6ZDRWbWg1VTJ4cGNUUkZRa2hHWDNaU1gxRRAB",
@@ -2030,7 +2312,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2050,7 +2332,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2070,7 +2352,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2090,7 +2372,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2110,7 +2392,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2133,7 +2415,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2155,7 +2437,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2178,7 +2460,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2200,7 +2482,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2220,7 +2502,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2243,7 +2525,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2263,7 +2545,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2283,7 +2565,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2303,7 +2585,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2323,7 +2605,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2343,7 +2625,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2366,7 +2648,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2390,7 +2672,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2412,7 +2694,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2434,7 +2716,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2454,7 +2736,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2476,7 +2758,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2498,7 +2780,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2521,7 +2803,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2544,7 +2826,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2564,7 +2846,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2590,7 +2872,7 @@
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "isNew": false,
-      "isUpdated": true
+      "isUpdated": false
     },
     {
       "id": "b0e4ff6b92a62b6e:Ci9DQUlRQUNvZENodHljRjlvT25aUlJYSlZTakpwYlRWV1RIRlZWMUoxWTA0M09VRRAB",
@@ -2609,7 +2891,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2629,7 +2911,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2649,7 +2931,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2669,7 +2951,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2691,7 +2973,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2713,7 +2995,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2735,7 +3017,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2800,7 +3082,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2820,7 +3102,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2862,7 +3144,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2882,7 +3164,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2904,7 +3186,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4511,7 +4793,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4531,7 +4813,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4551,7 +4833,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4613,7 +4895,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4738,7 +5020,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4849,7 +5131,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4873,7 +5155,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4895,7 +5177,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4915,7 +5197,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4935,7 +5217,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4955,7 +5237,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4975,7 +5257,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -4995,7 +5277,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5017,7 +5299,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5037,7 +5319,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5142,7 +5424,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5162,7 +5444,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5182,7 +5464,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5202,7 +5484,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5224,7 +5506,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5244,7 +5526,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5264,7 +5546,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5284,7 +5566,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5468,7 +5750,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5511,7 +5793,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5531,7 +5813,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5551,7 +5833,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5573,7 +5855,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5595,7 +5877,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5637,7 +5919,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5680,7 +5962,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5700,7 +5982,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5723,7 +6005,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5745,7 +6027,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5765,7 +6047,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5785,7 +6067,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5847,7 +6129,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5890,7 +6172,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5912,7 +6194,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5932,7 +6214,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -5974,7 +6256,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -6555,7 +6837,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -6575,7 +6857,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -6702,7 +6984,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -6810,7 +7092,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7012,7 +7294,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7167,7 +7449,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7454,7 +7736,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7474,7 +7756,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7494,7 +7776,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7534,7 +7816,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7577,7 +7859,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7597,7 +7879,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7726,7 +8008,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -7748,7 +8030,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8421,7 +8703,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8461,7 +8743,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8523,7 +8805,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8543,7 +8825,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8583,7 +8865,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -8794,7 +9076,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9015,7 +9297,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9035,7 +9317,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9078,7 +9360,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9098,7 +9380,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9118,7 +9400,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9181,7 +9463,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9310,7 +9592,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9608,7 +9890,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9630,7 +9912,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9690,7 +9972,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9752,7 +10034,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9819,7 +10101,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9862,7 +10144,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -9926,7 +10208,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10051,7 +10333,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10155,7 +10437,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10175,7 +10457,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10195,7 +10477,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10215,7 +10497,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10235,7 +10517,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10255,7 +10537,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10342,7 +10624,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10362,7 +10644,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10448,7 +10730,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10528,7 +10810,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10570,7 +10852,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -10592,7 +10874,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11388,7 +11670,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11408,7 +11690,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11468,7 +11750,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11579,7 +11861,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11621,7 +11903,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11641,7 +11923,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11766,7 +12048,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -11875,7 +12157,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12005,7 +12287,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12047,7 +12329,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12157,7 +12439,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12177,7 +12459,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12324,7 +12606,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12344,7 +12626,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12364,7 +12646,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12427,7 +12709,7 @@
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
       "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -12458,7 +12740,8 @@
       "locationKey": "160e975233fdfe76",
       "rating": 5.0,
       "publishedAt": "2026-11-21T06:05:41Z",
-      "lastEditedAt": "2026-11-21T06:05:41Z",
+      "relativeDate": "2 weeks ago",
+      "lastEditedAt": null,
       "text": "I had a pleasant 4-day stay at Raffles Hospital (Ward 10D) from 30 October to 2 November. The nurses were caring, attentive and helpful throughout my stay.\n\nSpecial thanks to Nurse Gayatri for her patience and assistance in accompanying me to the bathroom and helping with my daily meal orders. Nurse Farah was also wonderful in sharing her personal experience and useful tips on managing and recovering from sciatica.\n\nI truly appreciate their kindness, dedication and personal touch. Thank you to the entire Ward 10D team for making my stay a comfortable one!",
       "textZh": "",
       "sentiment": "positive",
@@ -12467,9 +12750,9 @@
         "环境与设施"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwdE5VaE1YMDlXY0RoTGJsbEJkMjlvTUZReFlXYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOlptNUhMX09WcDhLbllBd29oMFQxYWc%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -12735,7 +13018,8 @@
       "locationKey": "160e975233fdfe76",
       "rating": 5.0,
       "publishedAt": "2026-11-20T08:01:30Z",
-      "lastEditedAt": "2026-11-20T08:01:30Z",
+      "relativeDate": "Edited 2 weeks ago",
+      "lastEditedAt": null,
       "text": "I would like to express my sincere appreciation to Raffles Hospital for the excellent care and service I received during my recent stay.\n\nA special thank you to Dr Devin Tan Kuan Jin from the A&E department for his caring and patient approach. His attentiveness and kindness made a reassuring difference during a stressful time.\n\nI would also like to give a special mention to the concierge and bell staff at the drop-off point. They were welcoming, courteous and always ready to offer assistance. Their friendly smiles, helpful attitude and thoughtful service made a positive impression from the moment I arrived. It is wonderful to see such warmth and hospitality from the front-line team. They may seem like small gestures, but they truly make a difference to a patient’s overall experience.\n\nMy appreciation also goes to the wonderful staff at the Raffles Nuclear Medicine Centre for their professionalism, patience and care throughout the process.\n\nA heartfelt thank you to Dr Sibi Sunny, who was exceptionally patient, dedicated, kind, compassionate and professional. His genuine concern and reassuring manner made me feel that I was in good hands. What touched me most was his willingness to go beyond his duties to help. I could feel that he truly had my best interests at heart and was never just doing his job. Doctors like him are truly special, and I feel fortunate to have been under his care.\n\nI would also like to commend the nursing team (10C)  for being attentive, caring and always ready to assist. Their kindness and dedication made my hospital stay much more comfortable.\n\nIt is reassuring to experience healthcare professionals who combine medical expertise with genuine compassion.\n\nThank you to all the doctors, nurses and staff at Raffles Hospital for making a difficult experience so much more positive. Your dedication is truly appreciated!",
       "textZh": "",
       "sentiment": "positive",
@@ -12744,9 +13028,9 @@
         "医患沟通"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSWNVWmtlREZRTkVWYVVUUkJVbkJRYTJKcGJHYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOjhIcUZkeDFQNEVaUTRBUnBQa2JpbGc%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15150,7 +15434,8 @@
       "locationKey": "8d5cb502d6d119a7",
       "rating": 1.0,
       "publishedAt": "2026-10-15T02:03:07Z",
-      "lastEditedAt": "2026-10-15T02:03:07Z",
+      "relativeDate": "a month ago",
+      "lastEditedAt": null,
       "text": "I went to do emergency with 39.3 degree fever. I was going to faint. Everybody was slow as hell, nobody cared, they just check tempreture and says wait. We waited almost 1hour for empty hospital. They did only urine test, and gave me antibiotic. I have lots of pain right now in my throat. I will go another hospital. -100 quality and some stuff very rude.",
       "textZh": "",
       "sentiment": "negative",
@@ -15159,9 +15444,9 @@
         "服务态度"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
+      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16259,54 +16544,144 @@
   ],
   "errors": [
     {
-      "entity": "Sunway Medical Centre",
-      "location": "Sunway Medical Centre（Bandar Sunway）",
-      "error": "SerpApi HTTP 429"
+      "entity": "Mount Elizabeth Hospital",
+      "location": "Mount Elizabeth Hospital（Orchard）",
+      "error": "Mount Elizabeth Hospital / Mount Elizabeth Hospital（Orchard） 地点核验失败：唯一匹配数=0；候选=['Mount Elizabeth Hospital']"
+    },
+    {
+      "entity": "Parkway East Hospital",
+      "location": "Parkway East Hospital",
+      "error": "Parkway East Hospital / Parkway East Hospital 地点核验失败：唯一匹配数=0；候选=['Parkway East Hospital']"
+    },
+    {
+      "entity": "Pantai Hospitals",
+      "location": "Pantai Hospital Kuala Lumpur",
+      "error": "Pantai Hospitals / Pantai Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Pantai Hospital Kuala Lumpur']"
+    },
+    {
+      "entity": "Gleneagles Kuala Lumpur",
+      "location": "Gleneagles Hospital Kuala Lumpur",
+      "error": "Gleneagles Kuala Lumpur / Gleneagles Hospital Kuala Lumpur 地点核验失败：唯一匹配数=0；候选=['Gleneagles Hospital Kuala Lumpur']"
+    },
+    {
+      "entity": "Subang Jaya Medical Centre",
+      "location": "Subang Jaya Medical Centre",
+      "error": "Subang Jaya Medical Centre / Subang Jaya Medical Centre 地点核验失败：唯一匹配数=0；候选=['Subang Jaya Medical Centre (SJMC)']"
+    },
+    {
+      "entity": "Island Hospital",
+      "location": "Island Hospital Penang",
+      "error": "Island Hospital / Island Hospital Penang 公开页未返回评分或评论数"
+    },
+    {
+      "entity": "Prince Court Medical Centre",
+      "location": "Prince Court Medical Centre",
+      "error": "Prince Court Medical Centre / Prince Court Medical Centre 地点核验失败：唯一匹配数=0；候选=['Prince Court Medical Centre']"
+    },
+    {
+      "entity": "Fortis Healthcare",
+      "location": "Fortis Memorial Research Institute（Gurugram）",
+      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
+    },
+    {
+      "entity": "Fortis Healthcare",
+      "location": "Fortis Escorts Heart Institute（New Delhi）",
+      "error": "Fortis Healthcare / Fortis Escorts Heart Institute（New Delhi） 地点核验失败：唯一匹配数=0；候选=['FORTIS ESCORTS HEART INSTITUTE, Masihgarh, Okhla, New Delhi, Delhi 110025']"
+    },
+    {
+      "entity": "Acibadem Healthcare Group",
+      "location": "Acibadem Maslak Hospital（Istanbul）",
+      "error": "Acibadem Healthcare Group / Acibadem Maslak Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acibadem Maslak Hospital']"
+    },
+    {
+      "entity": "Acibadem Healthcare Group",
+      "location": "Acibadem Altunizade Hospital（Istanbul）",
+      "error": "Acibadem Healthcare Group / Acibadem Altunizade Hospital（Istanbul） 地点核验失败：唯一匹配数=0；候选=['Acıbadem Altunizade Hastanesi']"
+    },
+    {
+      "entity": "Bumrungrad International Hospital",
+      "location": "Bumrungrad International Hospital（Bangkok）",
+      "error": "Bumrungrad International Hospital / Bumrungrad International Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bumrungrad International Hospital']"
+    },
+    {
+      "entity": "Samitivej Hospitals",
+      "location": "Samitivej Sukhumvit Hospital（Bangkok）",
+      "error": "Samitivej Hospitals / Samitivej Sukhumvit Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Samitivej Sukhumvit Hospital']"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Hospital Headquarters（Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Cancer Hospital（Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok International Hospital（Brain x Bone, Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
+    },
+    {
+      "entity": "MedPark Hospital",
+      "location": "MedPark Hospital（Bangkok）",
+      "error": "MedPark Hospital / MedPark Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['MedPark Hospital']"
+    },
+    {
+      "entity": "Praram 9 Hospital",
+      "location": "Praram 9 Hospital（Bangkok）",
+      "error": "Praram 9 Hospital / Praram 9 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Praram 9 Hospital']"
+    },
+    {
+      "entity": "Phyathai Hospital Group",
+      "location": "Phyathai 1 Hospital（Bangkok）",
+      "error": "Phyathai Hospital Group / Phyathai 1 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 1 Hospital']"
+    },
+    {
+      "entity": "Phyathai Hospital Group",
+      "location": "Phyathai 2 Hospital（Bangkok）",
+      "error": "Phyathai Hospital Group / Phyathai 2 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 2 Hospital']"
     },
     {
       "entity": "KPJ Healthcare",
       "location": "KPJ Damansara Specialist Hospital",
-      "error": "SerpApi HTTP 429"
+      "error": "KPJ Healthcare / KPJ Damansara Specialist Hospital 公开页未返回评分或评论数"
     },
     {
       "entity": "KPJ Healthcare",
       "location": "KPJ Ampang Puteri Specialist Hospital",
-      "error": "SerpApi HTTP 429"
+      "error": "KPJ Healthcare / KPJ Ampang Puteri Specialist Hospital 公开页未返回评分或评论数"
     },
     {
       "entity": "Mahkota Medical Centre",
       "location": "Mahkota Medical Centre（Melaka）",
-      "error": "SerpApi HTTP 429"
-    },
-    {
-      "entity": "Raffles Medical Group",
-      "location": "Raffles Hospital（Singapore）",
-      "error": "SerpApi HTTP 429"
+      "error": "Mahkota Medical Centre / Mahkota Medical Centre（Melaka） 公开页未返回评分或评论数"
     },
     {
       "entity": "Singapore General Hospital",
       "location": "Singapore General Hospital",
-      "error": "SerpApi HTTP 429"
+      "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
     },
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=9；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai', 'Apollo Hospital, Greams Road Canteen', 'Apollo Main Hospital OP Sindoori', \"Apollo Children's Hospital Chennai - Children's Hospital in Chennai\"]"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Bannerghatta Road, Bengaluru）",
-      "error": "SerpApi HTTP 429"
+      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
     },
     {
       "entity": "Aster DM Healthcare",
       "location": "Aster CMI Hospital（Bengaluru）",
-      "error": "SerpApi HTTP 429"
+      "error": "Aster DM Healthcare / Aster CMI Hospital（Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Aster Cmi Hospital, NH 7, New Airport Road, Sahakar Nagar, Sanjeevini Nagar, Bengaluru, Karnataka 560092']"
     },
     {
       "entity": "Aster DM Healthcare",
       "location": "Aster Medcity（Kochi）",
-      "error": "SerpApi HTTP 429"
+      "error": "Aster DM Healthcare / Aster Medcity（Kochi） 地点核验失败：唯一匹配数=0；候选=['Aster Medcity Hospital - Multispeciality Hospital in Kochi']"
     }
   ]
 }
