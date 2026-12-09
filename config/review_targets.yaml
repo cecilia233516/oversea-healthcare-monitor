@@ -1,14 +1,14 @@
 # 患者口碑监测：只采集 Google Maps 上可核实的具体医院／院区。
-# 通过 SerpApi 接口访问，不在项目内直接抓取 Google 页面，也不绕过验证码或访问限制。
-# 使用前请确认 SerpApi 与数据来源平台的条款允许你的使用、保存和公开展示方式。
+# 通过 Google 官方 Places API (New) 访问，不直接抓取 Google 页面，不绕过验证码或访问限制。
+# 需要 GOOGLE_PLACES_API_KEY 和已启用结算的 Google Cloud 项目；按 SKU 使用每月免费额度。
+# 使用、保存和公开展示前，请核对 Google Maps Platform 当前条款与属性展示要求。
 version: 1
 
 settings:
   language: en
   timeout_seconds: 60
   request_delay_seconds: 0.4
-  initial_pages: 2
-  max_daily_pages: 10
+  refresh_interval_hours: 48  # 每日任务运行，但每个院区约每 48 小时刷新，留出重试额度
   snapshot_retention_days: 120
   review_retention_days: 180
   max_stored_reviews: 2500
@@ -18,7 +18,7 @@ settings:
 # mode=group_only：集团／品牌本身没有单一地图评分，不伪造评分。
 # locations：每个地点必须有明确查询词及标题、地址校验词，避免同名错配。
 # select_first=true：仅对人工确认过的完整候选名称选择首个结果，其他地点仍需唯一匹配。
-# 首次运行会缓存地点 data_id；更换 query 或校验词后会重新核验地点。
+# 首次运行会缓存地点 place_id；更换 query 或校验词后会重新核验地点。
 targets:
   - {entity: "IHH Healthcare", mode: group_only, note: "集团总部无单一患者评分；请查看其下属具体医院。"}
   - entity: "Mount Elizabeth Hospital"
