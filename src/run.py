@@ -10,7 +10,7 @@
 
 设计原则（贯穿整个项目）：失败要响亮。
   旧系统每一步都 except: pass，跑挂了还报绿灯，产出英文页面没人发现。
-  新系统反过来：任何一步出问题就停、就告警、就红叉。
+  新系统反过来：任何一步出问题就停，就告警，就红叉。
   data/articles.json 和 data/audit/ 由 workflow commit 回仓
   —— runner 无状态，不 commit 回来，明天就没有 7 天历史。
 """
@@ -131,11 +131,11 @@ def main():
     else:
         log("真实热度：未启用，本次保留现有热度文件")
 
-    # ---- 0c. 患者口碑（官方 Places API；按院区轮换，失败保留旧真实值） ----
+    # ---- 0c. 患者口碑（开源引擎读取公开网页；按院区轮换，失败保留旧真实值） ----
     if os.environ.get("REVIEWS_REQUIRED") == "1" or os.environ.get("REVIEWS_ENABLED") == "1":
         import patient_reviews
         try:
-            log("患者口碑：开始采集 Google Places API (New)")
+            log("患者口碑：开始通过开源引擎读取公开 Maps 网页（无需账号或密钥）")
             review_result = patient_reviews.collect()
             refresh = review_result.get("refresh", {})
             log(
