@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-09",
-  "fetched_at": "2026-12-09T12:26:36.029478+00:00",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T15:09:19.276410+00:00",
   "baseline": false,
   "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 4,
-    "cached": 0,
+    "refreshed": 3,
+    "cached": 4,
     "intervalHours": 48.0
   },
   "items": [
@@ -373,7 +373,7 @@
       "rating": 3.4,
       "reviewCount": 44,
       "ratingDelta": null,
-      "reviewCountDelta": null,
+      "reviewCountDelta": 0,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -383,27 +383,31 @@
           "entity": "Fortis Healthcare",
           "name": "Fortis Memorial Research Institute（Gurugram）",
           "query": "Fortis Memorial Research Institute Gurugram India",
-          "data_id": "0x390d18eee773781d:0x40efdcb0f71e7d9a",
           "place_id": "ChIJHXhz5-4YDTkRmn0e97Dc70A",
           "query_signature": "82f3c76101473d75445b79d1ad68393198719097a1a11ae431fa5db42388e073",
           "title": "Fortis Memorial Research Institute: Oncology Department",
-          "address": "sector 29, Arya Samaj Rd, Sector 44, Gurugram, Haryana 122003, India",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x390d18eee773781d:0x40efdcb0f71e7d9a!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "Fortis Memorial Research Institute: Oncology Department, sector 29, Arya Samaj Rd, Sector 44, Gurugram, Haryana 122003",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fortis%20Memorial%20Research%20Institute%3A%20Oncology%20Department&query_place_id=ChIJHXhz5-4YDTkRmn0e97Dc70A",
           "rating": 3.4,
           "reviewCount": 44,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-10",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "pages": 1,
-          "status": "stale",
-          "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
+          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+          "status": "ok",
+          "error": ""
         },
         {
           "key": "dda3a43e17857a5a",
@@ -604,7 +608,7 @@
       "reviewCount": 4969,
       "ratingDelta": null,
       "reviewCountDelta": 1,
-      "newReviewCount": 3,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
@@ -613,27 +617,31 @@
           "entity": "Bangkok Hospital Group",
           "name": "Bangkok Hospital Headquarters（Bangkok）",
           "query": "Bangkok Hospital Headquarters Thailand",
-          "data_id": "0x30e29f467fc7bba1:0x1480d9770210340c",
           "place_id": "ChIJobvHf0af4jARDDQQAnfZgBQ",
           "query_signature": "fce5f0de08bd0921fa9ba229c96a0685882ce2ea4339bc2b5278d9a93691d45e",
           "title": "Bangkok Hospital HQ",
-          "address": "6 Phetchaburi 47 Alley, Lane 8, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29f467fc7bba1:0x1480d9770210340c!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "Bangkok Hospital HQ, 6 Phetchaburi 47 Alley, Lane 8, Bang Kapi, Huai Khwang, Bangkok 10310",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Hospital%20HQ&query_place_id=ChIJobvHf0af4jARDDQQAnfZgBQ",
           "rating": 5.0,
           "reviewCount": 1,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-10",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "pages": 1,
-          "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
+          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+          "status": "ok",
+          "error": ""
         },
         {
           "key": "fd6d320938a5efcf",
@@ -663,7 +671,7 @@
             }
           ],
           "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -793,7 +801,7 @@
       "reviewCount": 800,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "newReviewCount": 2,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -825,7 +833,7 @@
             }
           ],
           "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -956,8 +964,8 @@
       "reviewCount": 17311,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 3,
-      "lowRatingNewCount": 1,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -983,7 +991,7 @@
             }
           ],
           "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1072,7 +1080,7 @@
       "reviewCount": 1593,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1104,7 +1112,7 @@
             }
           ],
           "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1115,13 +1123,13 @@
       "country": "新加坡",
       "mode": "locations",
       "note": "",
-      "status": "partial",
-      "rating": null,
-      "reviewCount": 0,
+      "status": "ok",
+      "rating": 3.4,
+      "reviewCount": 703,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 0,
-      "lowRatingNewCount": 0,
+      "newReviewCount": 3,
+      "lowRatingNewCount": 2,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -1129,13 +1137,26 @@
           "entity": "Singapore General Hospital",
           "name": "Singapore General Hospital",
           "query": "Singapore General Hospital Singapore",
-          "rating": null,
-          "reviewCount": null,
+          "place_id": "ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+          "query_signature": "f115ff2c129750860d5675b16527ba7008039b06ab3649a67d7c900adf519ce7",
+          "title": "Singapore General Hospital",
+          "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+          "rating": 3.4,
+          "reviewCount": 703,
           "ratingDelta": null,
           "reviewCountDelta": null,
-          "snapshots": [],
-          "status": "stale",
-          "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
+          "previousDate": null,
+          "snapshots": [
+            {
+              "date": "2026-12-10",
+              "rating": 3.4,
+              "reviewCount": 703
+            }
+          ],
+          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+          "status": "ok",
+          "error": ""
         }
       ]
     },
@@ -1463,27 +1484,31 @@
       "entity": "Fortis Healthcare",
       "name": "Fortis Memorial Research Institute（Gurugram）",
       "query": "Fortis Memorial Research Institute Gurugram India",
-      "data_id": "0x390d18eee773781d:0x40efdcb0f71e7d9a",
       "place_id": "ChIJHXhz5-4YDTkRmn0e97Dc70A",
       "query_signature": "82f3c76101473d75445b79d1ad68393198719097a1a11ae431fa5db42388e073",
       "title": "Fortis Memorial Research Institute: Oncology Department",
-      "address": "sector 29, Arya Samaj Rd, Sector 44, Gurugram, Haryana 122003, India",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x390d18eee773781d:0x40efdcb0f71e7d9a!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "Fortis Memorial Research Institute: Oncology Department, sector 29, Arya Samaj Rd, Sector 44, Gurugram, Haryana 122003",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fortis%20Memorial%20Research%20Institute%3A%20Oncology%20Department&query_place_id=ChIJHXhz5-4YDTkRmn0e97Dc70A",
       "rating": 3.4,
       "reviewCount": 44,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-10",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "pages": 1,
-      "status": "stale",
-      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
+      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "dda3a43e17857a5a",
@@ -1625,27 +1650,31 @@
       "entity": "Bangkok Hospital Group",
       "name": "Bangkok Hospital Headquarters（Bangkok）",
       "query": "Bangkok Hospital Headquarters Thailand",
-      "data_id": "0x30e29f467fc7bba1:0x1480d9770210340c",
       "place_id": "ChIJobvHf0af4jARDDQQAnfZgBQ",
       "query_signature": "fce5f0de08bd0921fa9ba229c96a0685882ce2ea4339bc2b5278d9a93691d45e",
       "title": "Bangkok Hospital HQ",
-      "address": "6 Phetchaburi 47 Alley, Lane 8, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29f467fc7bba1:0x1480d9770210340c!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "Bangkok Hospital HQ, 6 Phetchaburi 47 Alley, Lane 8, Bang Kapi, Huai Khwang, Bangkok 10310",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Hospital%20HQ&query_place_id=ChIJobvHf0af4jARDDQQAnfZgBQ",
       "rating": 5.0,
       "reviewCount": 1,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-10",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "pages": 1,
-      "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
+      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "fd6d320938a5efcf",
@@ -1675,7 +1704,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1787,7 +1816,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1894,7 +1923,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1964,7 +1993,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1972,13 +2001,26 @@
       "entity": "Singapore General Hospital",
       "name": "Singapore General Hospital",
       "query": "Singapore General Hospital Singapore",
-      "rating": null,
-      "reviewCount": null,
+      "place_id": "ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "query_signature": "f115ff2c129750860d5675b16527ba7008039b06ab3649a67d7c900adf519ce7",
+      "title": "Singapore General Hospital",
+      "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "rating": 3.4,
+      "reviewCount": 703,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "snapshots": [],
-      "status": "stale",
-      "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
+      "previousDate": null,
+      "snapshots": [
+        {
+          "date": "2026-12-10",
+          "rating": 3.4,
+          "reviewCount": 703
+        }
+      ],
+      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "fe251160aedfa1c9",
@@ -2077,6 +2119,80 @@
   ],
   "reviews": [
     {
+      "id": "32c0a1707fdaa7ee:sha256:f1653eb5636469021d50f1e7",
+      "reviewId": "sha256:f1653eb5636469021d50f1e7",
+      "entity": "Singapore General Hospital",
+      "location": "Singapore General Hospital",
+      "locationKey": "32c0a1707fdaa7ee",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "Edited 3 months ago",
+      "lastEditedAt": null,
+      "text": "Was referred by my GP to see the doc in CDLD. Registration was smooth and waited for about 20 minutes to see the doc. Dr Gayathry seems young but could feel her passion and compassion along with Assistant Irene. Am really appreciative of the warmth, patience, kindness and clarity towards counselling me about my conditions. Thankful of the positive experience!\n\nAddition:\nMy second visit was attended by Dr Koh Ye Xin who was friendly and patient in helping me to make a final decision to go for gallbladder removal surgery. His assistant Ms Selvarani was motherly and kind, efficient in processing my admission documents. She even took the trouble to bring me to another small office to get my shampoo for washing prior to surgery.\n\nThe whole process was prompt, detailed, and professional. Another thankful experience!",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "32c0a1707fdaa7ee:sha256:5c77f3dcbbd19bf35f64f398",
+      "reviewId": "sha256:5c77f3dcbbd19bf35f64f398",
+      "entity": "Singapore General Hospital",
+      "location": "Singapore General Hospital",
+      "locationKey": "32c0a1707fdaa7ee",
+      "rating": 1.0,
+      "publishedAt": null,
+      "relativeDate": "a month ago",
+      "lastEditedAt": null,
+      "text": "I would like to share some feedback regarding Staff Nurse Jeysita and her communication with my father during his care.\n\nMy father, my mother, and I felt slightly uncomfortable with the way she communicated with him. My father has difficulty conversing and expressing himself in English, especially when explaining his health concerns and how he is feeling.\n\nI noticed that Nurse Jeysita was speaking Tamil with other staff members and patients’ relatives, so I assumed she was able to communicate in Tamil. However, when speaking to my father and asking him questions about his health, she continued to communicate in English. My father even had to turn to us to ask what the nurse was asking him, which made it clear that he was having difficulty understanding and responding to her questions.\n\nI understand that nurses have many responsibilities and need to gather accurate information about their patients’ health. However, I hope that greater consideration can be given to patients who face language barriers, particularly when discussing their health and well-being. If a nurse is able to communicate with a patient in their preferred language, I believe it would help the patient feel more comfortable, understood, and at ease when sharing their concerns.\n\nI hope this feedback will be taken constructively and that greater sensitivity and understanding can be encouraged in such situations. My intention is not to criticise unnecessarily, but to highlight the importance of effective and compassionate communication between nurses and patients.\n\nThank you for taking the time to consider my feedback",
+      "textZh": "",
+      "sentiment": "negative",
+      "themes": [
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
+      "id": "32c0a1707fdaa7ee:sha256:79e9e7c96a30f0e176d83f83",
+      "reviewId": "sha256:79e9e7c96a30f0e176d83f83",
+      "entity": "Singapore General Hospital",
+      "location": "Singapore General Hospital",
+      "locationKey": "32c0a1707fdaa7ee",
+      "rating": 1.0,
+      "publishedAt": null,
+      "relativeDate": "a month ago",
+      "lastEditedAt": null,
+      "text": "Extremely Poor Communication System at SGH\n\nSGH has an extremely frustrating and inefficient communication system. Individual clinics do not have direct contact numbers, and patients have to go through the hospital’s main telephone lines, which are often overwhelmed with calls.\n\nThis creates significant inconvenience for patients who need to follow up on their existing medical records, check on referrals, or make new appointments. Having to repeatedly call the hospital just to obtain updates is both time-consuming and stressful, especially for patients who are already dealing with health concerns.\n\nWhat makes matters worse is that the main telephone operators can only relay messages to the relevant clinics via email. They are unable to provide immediate assistance or facilitate direct communication with the clinic staff. As a result, patients are left waiting anxiously for a response, often without knowing when they will receive one.\n\nI understand that the hospital operators are doing their best within the limitations of the system, and they should not be blamed for circumstances beyond their control. The real issue lies in the communication arrangements and processes put in place by the hospital management.\n\nI strongly urge SGH management to review and improve its internal communication system. Patients should have a more direct and efficient way to contact the relevant clinics, obtain updates, and manage their appointments without having to endure repeated calls, unnecessary delays, anxiety, and frustration.\n\nEffective communication is an essential part of patient care. I hope the management will take this feedback seriously and implement meaningful improvements rather than leaving both patients and the already helpless telephone operators struggling with an inadequate system.",
+      "textZh": "",
+      "sentiment": "negative",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
       "id": "fd6d320938a5efcf:sha256:79a6ea78e888a8ebf0f30bbf",
       "reviewId": "sha256:79a6ea78e888a8ebf0f30bbf",
       "entity": "Bangkok Hospital Group",
@@ -2097,7 +2213,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2121,7 +2237,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2145,7 +2261,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2168,7 +2284,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2192,7 +2308,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2217,7 +2333,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2241,7 +2357,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2266,7 +2382,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2292,7 +2408,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
       "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -16580,11 +16696,6 @@
     },
     {
       "entity": "Fortis Healthcare",
-      "location": "Fortis Memorial Research Institute（Gurugram）",
-      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
-    },
-    {
-      "entity": "Fortis Healthcare",
       "location": "Fortis Escorts Heart Institute（New Delhi）",
       "error": "Fortis Healthcare / Fortis Escorts Heart Institute（New Delhi） 地点核验失败：唯一匹配数=0；候选=['FORTIS ESCORTS HEART INSTITUTE, Masihgarh, Okhla, New Delhi, Delhi 110025']"
     },
@@ -16607,11 +16718,6 @@
       "entity": "Samitivej Hospitals",
       "location": "Samitivej Sukhumvit Hospital（Bangkok）",
       "error": "Samitivej Hospitals / Samitivej Sukhumvit Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Samitivej Sukhumvit Hospital']"
-    },
-    {
-      "entity": "Bangkok Hospital Group",
-      "location": "Bangkok Hospital Headquarters（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Hospital Headquarters（Bangkok） 公开页未返回评分或评论数"
     },
     {
       "entity": "Bangkok Hospital Group",
@@ -16657,11 +16763,6 @@
       "entity": "Mahkota Medical Centre",
       "location": "Mahkota Medical Centre（Melaka）",
       "error": "Mahkota Medical Centre / Mahkota Medical Centre（Melaka） 公开页未返回评分或评论数"
-    },
-    {
-      "entity": "Singapore General Hospital",
-      "location": "Singapore General Hospital",
-      "error": "公开网页采集命令失败：▶ Geocoding \"singapore\"… / ✗ Could not resolve coordinates. Pass lat/lon or a clearer --city."
     },
     {
       "entity": "Apollo Hospitals",
