@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T15:09:19.276410+00:00",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-11T16:10:06.140610+00:00",
   "baseline": false,
-  "translation_status": "unconfigured",
+  "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 3,
-    "cached": 4,
+    "refreshed": 4,
+    "cached": 3,
     "intervalHours": 48.0
   },
   "items": [
@@ -406,7 +406,7 @@
             }
           ],
           "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -605,9 +605,9 @@
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
       "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4969,
+      "reviewCount": 4976,
       "ratingDelta": null,
-      "reviewCountDelta": 1,
+      "reviewCountDelta": 7,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -640,7 +640,7 @@
             }
           ],
           "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -654,10 +654,10 @@
           "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
           "rating": 5.0,
-          "reviewCount": 784,
+          "reviewCount": 791,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-08",
+          "reviewCountDelta": 7,
+          "previousDate": "2026-12-09",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -668,10 +668,15 @@
               "date": "2026-12-09",
               "rating": 5.0,
               "reviewCount": 784
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 5.0,
+              "reviewCount": 791
             }
           ],
-          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -798,9 +803,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.9,
-      "reviewCount": 800,
+      "reviewCount": 801,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
+      "reviewCountDelta": 1,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -816,10 +821,10 @@
           "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
           "rating": 3.9,
-          "reviewCount": 800,
+          "reviewCount": 801,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 0,
-          "previousDate": "2026-12-08",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-09",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -830,10 +835,15 @@
               "date": "2026-12-09",
               "rating": 3.9,
               "reviewCount": 800
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 3.9,
+              "reviewCount": 801
             }
           ],
-          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -961,9 +971,9 @@
       "note": "",
       "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17311,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
+      "reviewCount": 17325,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 14,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -979,19 +989,24 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17311,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "reviewCount": 17325,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 14,
+          "previousDate": "2026-12-09",
           "snapshots": [
             {
               "date": "2026-12-09",
               "rating": 4.7,
               "reviewCount": 17311
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 4.7,
+              "reviewCount": 17325
             }
           ],
-          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1079,7 +1094,7 @@
       "rating": 3.6,
       "reviewCount": 1593,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
+      "reviewCountDelta": 0,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1097,8 +1112,8 @@
           "rating": 3.6,
           "reviewCount": 1593,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-08",
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-09",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1109,10 +1124,15 @@
               "date": "2026-12-09",
               "rating": 3.6,
               "reviewCount": 1593
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 3.6,
+              "reviewCount": 1593
             }
           ],
-          "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1128,8 +1148,8 @@
       "reviewCount": 703,
       "ratingDelta": null,
       "reviewCountDelta": null,
-      "newReviewCount": 3,
-      "lowRatingNewCount": 2,
+      "newReviewCount": 0,
+      "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
         {
@@ -1155,7 +1175,7 @@
             }
           ],
           "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1507,7 +1527,7 @@
         }
       ],
       "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1673,7 +1693,7 @@
         }
       ],
       "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1687,10 +1707,10 @@
       "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "rating": 5.0,
-      "reviewCount": 784,
+      "reviewCount": 791,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-08",
+      "reviewCountDelta": 7,
+      "previousDate": "2026-12-09",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1701,10 +1721,15 @@
           "date": "2026-12-09",
           "rating": 5.0,
           "reviewCount": 784
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 5.0,
+          "reviewCount": 791
         }
       ],
-      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1799,10 +1824,10 @@
       "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "rating": 3.9,
-      "reviewCount": 800,
+      "reviewCount": 801,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
-      "previousDate": "2026-12-08",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-09",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1813,10 +1838,15 @@
           "date": "2026-12-09",
           "rating": 3.9,
           "reviewCount": 800
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 3.9,
+          "reviewCount": 801
         }
       ],
-      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1911,19 +1941,24 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17311,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "reviewCount": 17325,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 14,
+      "previousDate": "2026-12-09",
       "snapshots": [
         {
           "date": "2026-12-09",
           "rating": 4.7,
           "reviewCount": 17311
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 4.7,
+          "reviewCount": 17325
         }
       ],
-      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1978,8 +2013,8 @@
       "rating": 3.6,
       "reviewCount": 1593,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-08",
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-09",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1990,10 +2025,15 @@
           "date": "2026-12-09",
           "rating": 3.6,
           "reviewCount": 1593
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 3.6,
+          "reviewCount": 1593
         }
       ],
-      "fetchedAt": "2026-12-09T12:26:36.029478+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2019,7 +2059,7 @@
         }
       ],
       "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2140,7 +2180,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
       "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2164,7 +2204,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
       "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2189,7 +2229,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
       "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2212,7 +2252,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2236,7 +2276,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2260,7 +2300,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2283,7 +2323,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2307,7 +2347,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2319,7 +2359,7 @@
       "locationKey": "7bb20a7ae602f67d",
       "rating": 5.0,
       "publishedAt": null,
-      "relativeDate": "6 days ago",
+      "relativeDate": "a week ago",
       "lastEditedAt": null,
       "text": "Had a wonderful experience at Tower F (Sunway Children's Specialist Centre) when my kids were admitted recently. From start to finish, the service was truly seamless and reassuring. The doctors were thorough and patient, and the nurses were incredibly gentle, attentive, and caring with my kids. The facilities are tiptop—super clean, modern, and very kid-friendly, which really helped keep the little ones calm and comfortable. Even the food was great! Thank you to the entire team at Tower F for taking such good care of us.",
       "textZh": "",
@@ -2332,7 +2372,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2356,7 +2396,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2368,7 +2408,7 @@
       "locationKey": "7bb20a7ae602f67d",
       "rating": 1.0,
       "publishedAt": null,
-      "relativeDate": "a week ago",
+      "relativeDate": "2 weeks ago",
       "lastEditedAt": null,
       "text": "I would like to formally raise a complaint regarding my unpleasant experience during my consultation at the Breast and Endocrine Clinic.\n\nDuring my consultation, I felt that the doctor was extremely rude, dismissive, and unprofessional towards me. As a patient, I believe I have the right to ask questions and receive clear explanations regarding my health and medical condition. However, the way the doctor responded to me made me feel uncomfortable, disrespected, and discouraged from asking further questions.\n\nI understand that doctors may have busy schedules and many patients to attend to, but this should not be an excuse for treating patients rudely. Patients attend consultations because they are concerned about their health and deserve patience, understanding, and respectful communication.\n\nI was also dissatisfied with the clinic assistant’s attitude and handling of my appointment. My appointment was around 3:26 PM. After taking my queue number, I waited in front of the clinic. One of the clinic assistants informed me that there would be a delay and suggested that I could go for lunch while waiting, assuring me that I would be contacted when it was my turn. Trusting the information given to me, I went for lunch.\n\nHowever, when I returned, the situation was handled in a way that left me feeling blamed as the patient. The clinic assistant denied or did not acknowledge the earlier instructions, and I felt that my concerns were not taken seriously. Unfortunately, I cannot recall the names of the staff members involved, but I clearly remember the experience and the way I was treated.\n\nThis experience was very disappointing, especially when I came to the hospital seeking medical consultation and assistance. Instead of feeling cared for and reassured, I left feeling upset and disrespected.\n\nI would also like to raise a concern regarding the number of doctors available at the Breast and Endocrine Clinic. If the clinic is experiencing a high patient volume or delays, I hope the hospital management will consider reviewing its staffing arrangements to ensure patients receive proper attention and consultations without unnecessary stress.\n\nI sincerely hope that the hospital management will investigate this incident, review the conduct of the doctor and clinic staff involved, and take appropriate action to improve patient service and communication.\n\nPatients deserve to be treated with dignity, regardless of their race, background, or circumstances. I hope every patient is given equal respect, fairness, and professional care.\n\nThank you for taking the time to look into my complaint. I hope this feedback will lead to improvements and prevent other patients from experiencing the same situation.",
       "textZh": "",
@@ -2381,7 +2421,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15562,7 +15602,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16629,28 +16669,6 @@
         "医患沟通"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s0NWRVdFdkVk5zZVZGalVWaGtkVGxrUWpJelZFRRAB!2m1!1s0x0:0xf66d56e994872b73!3m1!1s2@1:CAIQACodChtycF9oOk45dUtWdVNseVFjUVhkdTlkQjIzVEE%7C%7C?hl=en-US",
-      "source": "Google Maps",
-      "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "isNew": false,
-      "isUpdated": false
-    },
-    {
-      "id": "690726287d1c83bc:Ci9DQUlRQUNvZENodHljRjlvT2xaSllsVnhSRUZUUzI5aFZrcFNRa05MVVdGUE1XYxAB",
-      "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2xaSllsVnhSRUZUUzI5aFZrcFNRa05MVVdGUE1XYxAB",
-      "entity": "Parkway East Hospital",
-      "location": "Parkway East Hospital",
-      "locationKey": "690726287d1c83bc",
-      "rating": 5.0,
-      "publishedAt": "2026-06-14T10:09:12Z",
-      "lastEditedAt": "2026-06-14T10:09:12Z",
-      "text": "Good service.",
-      "textZh": "",
-      "sentiment": "positive",
-      "themes": [
-        "服务态度"
-      ],
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaSllsVnhSRUZUUzI5aFZrcFNRa05MVVdGUE1XYxAB!2m1!1s0x0:0xf66d56e994872b73!3m1!1s2@1:CAIQACodChtycF9oOlZJYlVxREFTS29hVkpSQkNLUWFPMWc%7C%7C?hl=en-US",
       "source": "Google Maps",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
       "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",

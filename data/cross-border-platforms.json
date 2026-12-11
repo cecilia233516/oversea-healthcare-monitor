@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-12",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-10T15:06:46.846730+00:00",
+    "lastAttemptAt": "2026-12-11T16:07:33.263664+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-10T15:06:46.846730+00:00"
+    "fetchedAt": "2026-12-11T16:07:33.263664+00:00"
   },
   "platforms": [
     {
@@ -114,6 +114,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-11-28",
+          "displayDate": "2026-11-28",
+          "type": "APP／产品进展",
+          "title": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 - 第一财经",
+          "summary": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 第一财经",
+          "source": "第一财经",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETnZDMmpqYmxrci1jcE54YW11QnhfSGZFQ0dsN3N0SzNtNlMteWtxR3JpWGtPNmpPdGFleGZmRzhteXVpbEU1U3VIOHNuaGN0M2Zz?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-11-27",
           "displayDate": "2026-11-27",
           "type": "平台新闻",
@@ -121,16 +131,6 @@
           "summary": "阿里健康与蚂蚁阿福达成战略合作 履约能力接入进行中 Sohu",
           "source": "Sohu",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkd2ampJdkU1cG9JanFacmFkSlRUUEN6VVM0VzdQYl9EeFNDazMwemhiU0FNUW1YNU9kZkdCZ0Rwb0JxYlExcWR1ODdYdTNhQ2o5WVNpZFZReG84WHZ3RDdXektfLXUyeEptdDh1d0dQY2FXQUotSU50RlNJRUc2dTJwaGlFVmJs?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-27",
-          "displayDate": "2026-11-27",
-          "type": "平台新闻",
-          "title": "1.5亿用户之后，蚂蚁阿福想改变什么？ - 维科号",
-          "summary": "1.5亿用户之后，蚂蚁阿福想改变什么？ 维科号",
-          "source": "维科号",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qV081NldaRVhJVThIaVNTemhlNWtIckZCRkhmYzZtSzEwTDdWYmJoSDhZaFBEbzVqZGIxMmltSW5OWTl0N0NoQzNHNFhpQ0k?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -160,7 +160,7 @@
       "stage": "国内及海外多端已上线",
       "stageTone": "live",
       "channel": "国内 iOS、海外 iOS、海外 Google 版本",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
       "highlights": [
         "多端已上线",
@@ -185,6 +185,16 @@
           "summary": "公开报道显示，国内 iOS、海外 iOS 与海外 Google 版本均已上线；首批重点服务卡塔尔、阿联酋、哈萨克斯坦、印度尼西亚等市场，并覆盖中东、中亚、东南亚及蒙古国等区域。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
+        },
+        {
+          "date": "2026-12-10",
+          "displayDate": "2026-12-10",
+          "type": "APP／产品进展",
+          "title": "JD Health International Stock Advances 4.3% in Hong Kong - 富途牛牛",
+          "summary": "JD Health International Stock Advances 4.3% in Hong Kong 富途牛牛",
+          "source": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3lxTmRvdTN0VmthMEtKRU1sVnA1Q0dIOUhoRktRVjhUMHhROS1ZVUdxRzVzZkUtd1RNVWs0dThGZEozQ1NqM0p1OGVaTllBX1dWcUJoU2pnTHBNbFhyYjVobVdkWHplQ1hLdGNGWEt4cHdrZFBSbTUwUnVhLVpleS03N0F6TnNSZXFEOWh6VjBuV3loNW9EcWF6RQ?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-09",
@@ -254,16 +264,6 @@
           "summary": "京东健康 | 亮相「进博会」，搭建全球医药健康协同新通路 Sohu",
           "source": "Sohu",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0xVWEl2OEMtNmRrQ0lIN3VWajlybjhSdGFqWlBCWk9WYW9oZndPbXdsSm10dkZpNW05MXJtNU9Cb2gtOGlFX3VpSzA4U1RSbTIxU2FnSXU0blB3WUVpUmhWX0RuQzJOTlJ0MGctUHBhNzJoQ21ab1c0NjFFVlIzVHl2aVNLY1JZMDFkMw?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-12",
-          "displayDate": "2026-11-12",
-          "type": "平台新闻",
-          "title": "刘强东放大招，盯上「来华就医」的跨境生意 - 投资界",
-          "summary": "刘强东放大招，盯上「来华就医」的跨境生意 投资界",
-          "source": "投资界",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85blE2LVhNXzJMeWlKZkczLUZWS2lCbERKa19EVnF3YW0wbFJKak5kTkpGVlZ5UTFteGV5TEh6VVhjZ0xTZEpXb1AxSEY1SmdiRTFkMmtR?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -370,6 +370,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-11-04",
+          "displayDate": "2026-11-04",
+          "type": "平台新闻",
+          "title": "中国平安成为2026年APEC官方赞助商，提供超4亿保险保障 - 新京报",
+          "summary": "中国平安成为2026年APEC官方赞助商，提供超4亿保险保障 新京报",
+          "source": "新京报",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yY25VQVNPSVZWZE5TY0lUNEdOZGlFYUpRRHBmNE9DYm0wMmRNY3NrV3hoTWN2NC1fR0lhQmdWTEhXMmVSTTBTSUtZT3hKQ0Z5aG5ocklramxqY0FOdlUtMWFqSlI?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-10-22",
           "displayDate": "2026-10-22",
           "type": "平台新闻",
@@ -387,16 +397,6 @@
           "summary": "港股平安好医生三季报：净利润增35%，AI医疗应用场景持续延伸 潮起网",
           "source": "潮起网",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OYTZvOUpqM1RwS2hkUWYwODRabWpaUmdhaXlVTWNyVjQzTHc0T1BPYks4QmZkaTJMOTBKUGRpT1ZMYkZjYXJwUjBRdEpqdmg5Qi1GOUhWNG9meXV0Z2VSUENn?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-09-23",
-          "displayDate": "2026-09-23",
-          "type": "平台新闻",
-          "title": "平安好医生、北大医疗联合诊锁界启动平安优质诊所网络共建合作 - 凤凰网",
-          "summary": "平安好医生、北大医疗联合诊锁界启动平安优质诊所网络共建合作 凤凰网",
-          "source": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZMlZTT0FWRnc1am5ZRTFRYkxqdnJNdzNRaC13Z3B1ams3XzRsaEdlSVZHSUJ2ZzAzLVlvdTZBVS1aZ1ZLTlduVW50aDA?oc=5",
           "collection": "public_rss"
         }
       ],
