@@ -12,14 +12,14 @@
   "status": "partial",
   "collection_status": "ok",
   "date": "2026-12-12",
-  "fetched_at": "2026-12-11T16:10:06.140610+00:00",
+  "fetched_at": "2026-12-12T15:26:25.683713+00:00",
   "baseline": false,
-  "translation_status": "current",
+  "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 4,
-    "cached": 3,
+    "refreshed": 3,
+    "cached": 4,
     "intervalHours": 48.0
   },
   "items": [
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-08",
+          "previousDate": "2026-12-10",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -403,10 +403,15 @@
               "date": "2026-12-10",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -626,7 +631,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-08",
+          "previousDate": "2026-12-10",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -637,10 +642,15 @@
               "date": "2026-12-10",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -676,7 +686,7 @@
             }
           ],
           "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -843,7 +853,7 @@
             }
           ],
           "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1006,7 +1016,7 @@
             }
           ],
           "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1132,7 +1142,7 @@
             }
           ],
           "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1145,10 +1155,10 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 703,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "newReviewCount": 0,
+      "reviewCount": 702,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": -1,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1163,19 +1173,24 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 703,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "reviewCount": 702,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": -1,
+          "previousDate": "2026-12-10",
           "snapshots": [
             {
               "date": "2026-12-10",
               "rating": 3.4,
               "reviewCount": 703
+            },
+            {
+              "date": "2026-12-12",
+              "rating": 3.4,
+              "reviewCount": 702
             }
           ],
-          "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1206,7 +1221,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1513,7 +1528,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-08",
+      "previousDate": "2026-12-10",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1524,10 +1539,15 @@
           "date": "2026-12-10",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1679,7 +1699,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-08",
+      "previousDate": "2026-12-10",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1690,10 +1710,15 @@
           "date": "2026-12-10",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1729,7 +1754,7 @@
         }
       ],
       "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1846,7 +1871,7 @@
         }
       ],
       "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1958,7 +1983,7 @@
         }
       ],
       "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2033,7 +2058,7 @@
         }
       ],
       "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2047,19 +2072,24 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 703,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "reviewCount": 702,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": -1,
+      "previousDate": "2026-12-10",
       "snapshots": [
         {
           "date": "2026-12-10",
           "rating": 3.4,
           "reviewCount": 703
+        },
+        {
+          "date": "2026-12-12",
+          "rating": 3.4,
+          "reviewCount": 702
         }
       ],
-      "fetchedAt": "2026-12-10T15:09:19.276410+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2073,7 +2103,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -2159,6 +2189,32 @@
   ],
   "reviews": [
     {
+      "id": "32c0a1707fdaa7ee:sha256:066939b2bc7f294dc9fbab4f",
+      "reviewId": "sha256:066939b2bc7f294dc9fbab4f",
+      "entity": "Singapore General Hospital",
+      "location": "Singapore General Hospital",
+      "locationKey": "32c0a1707fdaa7ee",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
+      "text": "I went for my knee replacement operation on the 25 November 2026.\nThe staff working at the Operating theatre were all super friendly.  Everyone who tended to me made special effort to tell me what he/she was doing! I was not nervous at all.\nFrom the nurse who gave me my name tag ,  the operation gown, to anaesthetist and other staff made me feel so special and calm.\nBest of all was i I saw Dr KENNY TAY!! I knew I was in good hands.\n\nDr Kenny Tay did my right knee replacement 2 years ago. Waited for me for 2 years before doing my left knee 2026!!\nSuch a caring, committed , understanding reliable and patient doctor!!.\nMy skin condition was very bad in 2025 so my Derma Specialist advised against any operation until my skin improved. I explained to Dr Kenny and he understood my challenges.\nI am glad that all is well.\nThank you Operating Theatre staff and Dr Kenny!!\nWish all of you the joy of doing what you do best!!",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "医患沟通",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
       "id": "32c0a1707fdaa7ee:sha256:f1653eb5636469021d50f1e7",
       "reviewId": "sha256:f1653eb5636469021d50f1e7",
       "entity": "Singapore General Hospital",
@@ -2179,7 +2235,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2203,7 +2259,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-10T15:09:19.276410+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -10015,7 +10071,8 @@
       "locationKey": "5836269e19e58778",
       "rating": 5.0,
       "publishedAt": "2026-11-30T14:58:25Z",
-      "lastEditedAt": "2026-11-30T14:58:25Z",
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
       "text": "We recently visited Fortis Hospital, Gurgaon, for my wife's OPD consultation with Dr. Mamta Pattnayak, Additional Director – Obstetrics & Gynaecology, and had a wonderful experience.\n\nDr. Mamta is truly a fantastic and highly professional doctor. She gave us ample time, patiently addressed all our queries and concerns, and, most importantly, counselled my wife with great care, empathy, and understanding.\n\nIt is rare to come across a doctor who combines such exceptional clinical professionalism with a compassionate and patient-centric approach.\nWe are extremely satisfied with the consultation and truly appreciate the time and attention she devoted to us.\n\nThank you, Dr. Mamta Pattnayak, for the excellent consultation and reassuring experience. Highly recommended!",
       "textZh": "",
       "sentiment": "positive",
@@ -10023,9 +10080,9 @@
         "医患沟通"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wRExYUlNSWGR6TlRGbll6WmZabWxCU0UxR04yYxAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpDLXRSRXdzNTFnYzZfZmlBSE1GN2c%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15769,7 +15826,8 @@
       "locationKey": "5836269e19e58778",
       "rating": 1.0,
       "publishedAt": "2026-10-06T03:16:51Z",
-      "lastEditedAt": "2026-10-06T03:16:51Z",
+      "relativeDate": "2 months ago",
+      "lastEditedAt": null,
       "text": "Very Poor experience with Dr. Pradeep Kumar Bansal from the Urology department. He is far far away from compassion, empathy and consideration for his patients. His behaviour is very rude and doesn’t like when patients reach out to him for any help post consultation or treatment. I had to escalate this to Fortis management, now its up to them how they fix this experience they are delivering to patients, but definitely a dent on the brand name.",
       "textZh": "",
       "sentiment": "negative",
@@ -15778,9 +15836,9 @@
         "治疗体验"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSMGJ6aGFjRUYyZVVSaWRGTndOMlphTWxSUFFsRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOkR0bzhacEF2eURidFNwN2ZaMlRPQlE%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15812,7 +15870,8 @@
       "locationKey": "5836269e19e58778",
       "rating": 1.0,
       "publishedAt": "2026-10-04T10:14:25Z",
-      "lastEditedAt": "2026-10-04T10:14:25Z",
+      "relativeDate": "2 months ago",
+      "lastEditedAt": null,
       "text": "I previously admitted a family member under Dr. Amit Javed, and I had a very positive experience with him. He is an excellent, highly professional, and caring doctor. Because of my trust in doctors like him, I chose this hospital again.\n\nHowever, I am disappointed to say that many of the same support-service issues I experienced during my previous admission happened again this time.Despite my earlier experience, I have not seen the level of improvement I expected.\n\nThis time, I admitted my mother through the Emergency Department due to severe abdominal pain. She remained admitted for two days, but unfortunately, there was no significant relief in her pain.\n\nI requested the staff of Dr. Arvind Khurana** to refer my mother’s case to Dr. Amit Javed. At around 1:30 PM, I was informed that the referral would be completed within 5–10 minutes. I also informed the ward staff and followed up several times. However, despite repeated calls and requests, the referral was completed only around 8:00 PM.\n\nThis delay was particularly concerning because my mother was in pain and the family was already under considerable stress. By the time the referral was finally completed, Dr. Amit Javed had already left the hospital because of the late hour.As a result, we were unable to consult the doctor we had specifically requested.\n\nThe TPA desk experience was also disappointing. I submitted all the required documents at around 4:00 PM, but the initial request was reportedly not sent until the next day at around 1:00 PM. We had to make repeated calls and follow-ups simply to get updates. The lack of timely communication made an already stressful situation more difficult.\n\nMy main concern is that these are not completely new issues for me. I experienced similar problems during my previous admission as well.When the same concerns continue to occur, it suggests that there may be a need for better coordination, monitoring, and accountability within the support departments.\n\nI want to make one thing clear: my criticism is mainly about the hospital's support services, not the doctors. The doctors I have interacted with have generally been professional, dedicated, and helpful. Dr. Amit Javed, in particular, is an excellent doctor, and I have great respect for his professionalism.\n\nHowever, good doctors need to be supported by an equally efficient hospital system. The management should seriously review the nursing staff, ward coordination, referral process, TPA desk, communication, response time, and overall patient-support system.\n\nI am sharing this review not simply to complain, but because I genuinely hope the hospital management takes this feedback constructively and makes measurable improvements. Patients and their families should not have to spend hours repeatedly following up for basic coordination, especially when someone is already unwell.\n\nExcellent doctors are a major strength of this hospital. I hope the management can bring the support services up to the same standard.",
       "textZh": "",
       "sentiment": "negative",
@@ -15822,9 +15881,9 @@
         "医患沟通"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wZmFtRmlVV1JwYlMxUkxXcE5Ra2wxTmxwUGQwRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpfamFiUWRpbS1RLWpNQkl1NlpPd0E%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16785,7 +16844,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "entity": "Apollo Hospitals",

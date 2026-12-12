@@ -7,12 +7,12 @@
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-11T16:07:33.263664+00:00",
+    "lastAttemptAt": "2026-12-12T15:24:29.377405+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-11T16:07:33.263664+00:00"
+    "fetchedAt": "2026-12-12T15:24:29.377405+00:00"
   },
   "platforms": [
     {
@@ -27,7 +27,7 @@
       "stage": "国际化已宣布 · 香港版规划中",
       "stageTone": "planned",
       "channel": "现有 App；国际版与香港版为计划",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "summary": "已宣布启动国际化，香港版规划加入跨境就医、预约与跨境商保直付；国际版的实际上线范围仍需后续核验。",
       "highlights": [
         "国际版规划",
@@ -52,6 +52,16 @@
           "summary": "公开报道介绍大湾区跨境商保理赔方案，可作为观察阿福后续香港跨境服务与保险支付衔接的前置动态；不据此推断国际版已经上线。",
           "source": "星岛环球网",
           "url": "https://m.stnn.cc/c/2026-01-25/4033130.shtml"
+        },
+        {
+          "date": "2026-12-11",
+          "displayDate": "2026-12-11",
+          "type": "平台新闻",
+          "title": "无屏AI健康手环压至199元 蚂蚁阿福背后的战略布局深度解析 - 36Kr",
+          "summary": "无屏AI健康手环压至199元 蚂蚁阿福背后的战略布局深度解析 36Kr",
+          "source": "36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wa3JHN3ZCTzZkNGtKTTMxcGpUc1BfRnVhLUFxQWstTWxIbTBjbUZIekZRcHRhNTVOY2tvbkVhMDRWd2tDU0l4elNGUzVpQW1PelEw?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-09",
@@ -94,6 +104,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-04",
+          "displayDate": "2026-12-04",
+          "type": "平台新闻",
+          "title": "360图龙锋入选“人工智能+”应用案例；蚂蚁阿福亮相“非洲创业者峰会”｜早资道 - 腾讯新闻",
+          "summary": "360图龙锋入选“人工智能+”应用案例；蚂蚁阿福亮相“非洲创业者峰会”｜早资道 腾讯新闻",
+          "source": "腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pTVBYWXdvWXAwdmtYTkRxLWtUWVl3bmJUalQ0X3AtVkRZQUVIWDVjRmVScEVzYUNiQ1JqUjJSbVlEcGlrYldvMnNRcjdGRTg3VEhJWmV3?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-03",
           "displayDate": "2026-12-03",
           "type": "平台新闻",
@@ -111,26 +131,6 @@
           "summary": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台 36Kr",
           "source": "36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Cd1NhMmNoSndYNU1tZWVrZl9JRjdtT2JwLUpOSm9rNXNUYnl6X2Q0c3FrR1VvMUxHU3RDS2dQRFhDN0pMdk5qYmpnZDNDUQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-28",
-          "displayDate": "2026-11-28",
-          "type": "APP／产品进展",
-          "title": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 - 第一财经",
-          "summary": "蚂蚁阿福上线“视频看健康”，医疗AI万亿蓝海争夺战打响 第一财经",
-          "source": "第一财经",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETnZDMmpqYmxrci1jcE54YW11QnhfSGZFQ0dsN3N0SzNtNlMteWtxR3JpWGtPNmpPdGFleGZmRzhteXVpbEU1U3VIOHNuaGN0M2Zz?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-27",
-          "displayDate": "2026-11-27",
-          "type": "平台新闻",
-          "title": "阿里健康与蚂蚁阿福达成战略合作 履约能力接入进行中 - Sohu",
-          "summary": "阿里健康与蚂蚁阿福达成战略合作 履约能力接入进行中 Sohu",
-          "source": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkd2ampJdkU1cG9JanFacmFkSlRUUEN6VVM0VzdQYl9EeFNDazMwemhiU0FNUW1YNU9kZkdCZ0Rwb0JxYlExcWR1ODdYdTNhQ2o5WVNpZFZReG84WHZ3RDdXektfLXUyeEptdDh1d0dQY2FXQUotSU50RlNJRUc2dTJwaGlFVmJs?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -160,7 +160,7 @@
       "stage": "国内及海外多端已上线",
       "stageTone": "live",
       "channel": "国内 iOS、海外 iOS、海外 Google 版本",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
       "highlights": [
         "多端已上线",
@@ -187,6 +187,16 @@
           "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
         },
         {
+          "date": "2026-12-11",
+          "displayDate": "2026-12-11",
+          "type": "APP／产品进展",
+          "title": "JD Health International Stock Rallies 1.7% in Hong Kong - Moomoo",
+          "summary": "JD Health International Stock Rallies 1.7% in Hong Kong Moomoo",
+          "source": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUpjYk5vUm9OZS00cnZWYTlUby1hMDgwa3h4a2w4THRFZnpaNFVha1F5LURZakFBQ28yNXlGUGQwNFRvM1kzbTNVZHNUMmdhdVNvNmlBNUVFaDRaTTl2Rmw0anF5Y3lIX0NmMGdmN2Q4a3BqNVVxM3I5bzJuSnNPa21NTWNjS2xuVE9qM3dpbzE4a3QxYjM3STdHNDF2RXNrRmRPM3lKbzM5ck0xdTM2el9mcFQ1bXRyT3hYclZhdUpiNVpQQmtFRnFzMk0wNWdRVEZSYg?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-10",
           "displayDate": "2026-12-10",
           "type": "APP／产品进展",
@@ -194,6 +204,16 @@
           "summary": "JD Health International Stock Advances 4.3% in Hong Kong 富途牛牛",
           "source": "富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3lxTmRvdTN0VmthMEtKRU1sVnA1Q0dIOUhoRktRVjhUMHhROS1ZVUdxRzVzZkUtd1RNVWs0dThGZEozQ1NqM0p1OGVaTllBX1dWcUJoU2pnTHBNbFhyYjVobVdkWHplQ1hLdGNGWEt4cHdrZFBSbTUwUnVhLVpleS03N0F6TnNSZXFEOWh6VjBuV3loNW9EcWF6RQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-10",
+          "displayDate": "2026-12-10",
+          "type": "APP／产品进展",
+          "title": "JD Health International Stock Advances 4.3% in Hong Kong - Moomoo",
+          "summary": "JD Health International Stock Advances 4.3% in Hong Kong Moomoo",
+          "source": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2p4QXpoRDA2UExIb0U4amtkYjI1MTR0Z24tRE5oYlNCOWlrVXY5LXBqUzJVMXFZU3JtMUx6VFJNamVDZ01rUnp3ZWRvbEFTaGx6ekhDeFk0NGM1VzZSVUVhVFB6S3pqTHZWQTJjRXRoTE9iNUFFRm40N1ktRWdMTjlVWm41d0t3NS1Ib0NpZVo2QU9GcUMtd1FDUFZrTGMxSS1FTjRoNA?oc=5",
           "collection": "public_rss"
         },
         {
@@ -245,26 +265,6 @@
           "source": "腾讯新闻",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55T2dIQ2UzczlQc2dLNFY2Ym83TV85Zlh1ZVR5aF9laWJmNGpxaUR2WWc2eFA3TV9ULUNGNDd6M21aZkxvVlQ5cFh6SHZtOGV0OG5YYUNB?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-17",
-          "displayDate": "2026-11-17",
-          "type": "APP／产品进展",
-          "title": "京东健康发布2026年第三季度业绩：AI+供应链双轮驱动，进博会“全球朋友圈”再扩容 - 腾讯新闻",
-          "summary": "京东健康发布2026年第三季度业绩：AI+供应链双轮驱动，进博会“全球朋友圈”再扩容 腾讯新闻",
-          "source": "腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzVXJwQVNwZkdvNVdFV3dCZXlzS1lXTGp5RXUwUzBfRVhFb1hiMTVxc0ZiUnp2VVN2RlF3YV9VZ0lwWXN3XzQ5T1l1Uks2Und0RWpuQTdR?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-16",
-          "displayDate": "2026-11-16",
-          "type": "平台新闻",
-          "title": "京东健康 | 亮相「进博会」，搭建全球医药健康协同新通路 - Sohu",
-          "summary": "京东健康 | 亮相「进博会」，搭建全球医药健康协同新通路 Sohu",
-          "source": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0xVWEl2OEMtNmRrQ0lIN3VWajlybjhSdGFqWlBCWk9WYW9oZndPbXdsSm10dkZpNW05MXJtNU9Cb2gtOGlFX3VpSzA4U1RSbTIxU2FnSXU0blB3WUVpUmhWX0RuQzJOTlJ0MGctUHBhNzJoQ21ab1c0NjFFVlIzVHl2aVNLY1JZMDFkMw?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -293,7 +293,7 @@
       "stage": "深圳地区试点",
       "stageTone": "pilot",
       "channel": "H5／小程序扫码接入，无需下载 App",
-      "updated": "2026-11-23",
+      "updated": "2026-11-24",
       "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
       "highlights": [
         "深圳试点",
@@ -320,6 +320,16 @@
           "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
         },
         {
+          "date": "2026-11-24",
+          "displayDate": "2026-11-24",
+          "type": "平台新闻",
+          "title": "一只候鸟，一位远方的客人，和一份承诺约定 中国平安的APEC时间：30秒、15分钟，与20年 - 经济观察网",
+          "summary": "一只候鸟，一位远方的客人，和一份承诺约定 中国平安的APEC时间：30秒、15分钟，与20年 经济观察网",
+          "source": "经济观察网",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02TEh3a1B5N3hKeDUwN3ljNjZab01VXzgzcmRJTW9CaDk1c2RjTGpEaHNWYVJKZ3FKcUZjSkJsVFVTQ2hWQl8yWEpZQ2ZMdUJXempCVFJ3?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-11-23",
           "displayDate": "2026-11-23",
           "type": "平台新闻",
@@ -337,6 +347,16 @@
           "summary": "保险业护航APEC深圳峰会多家保险机构以专业服务筑牢安全屏障|深圳市|亚太|平安|亚太经合组织|广东省_新浪新闻 新浪网",
           "source": "新浪网",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6WHdSR040Y2I4NHd2bk1IQ0VROWN3eG5VeXp6ZWwydC1NX3pPdDNKNDRvMEh6LTh3VXZsNzVzSUItTjAyZUVWR1JlcnVKdTEtUndadm8yaG9KYUZoMU9HN0JtcHN1ZFZ5YzlkUUcyS3lfQQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-11-13",
+          "displayDate": "2026-11-13",
+          "type": "平台新闻",
+          "title": "中国平安拿下APEC唯一保险赞助，排面拉满 - 电商派",
+          "summary": "中国平安拿下APEC唯一保险赞助，排面拉满 电商派",
+          "source": "电商派",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zYlo0Nkh0RnJCcExLeVV3enhxSE1TTUlKY2dBN1RjcmFmWmZ1T1JJQVhrazJDYTlhOFNuQi1yblVyUThCb1k2YlZ0Vi1NZGJJU1FLdGh1aFFtanNfcUFYNw?oc=5",
           "collection": "public_rss"
         },
         {
@@ -377,26 +397,6 @@
           "summary": "中国平安成为2026年APEC官方赞助商，提供超4亿保险保障 新京报",
           "source": "新京报",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yY25VQVNPSVZWZE5TY0lUNEdOZGlFYUpRRHBmNE9DYm0wMmRNY3NrV3hoTWN2NC1fR0lhQmdWTEhXMmVSTTBTSUtZT3hKQ0Z5aG5ocklramxqY0FOdlUtMWFqSlI?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-10-22",
-          "displayDate": "2026-10-22",
-          "type": "平台新闻",
-          "title": "港股平安好医生三季报：净利润增35%，AI医疗应用场景持续延伸 - 21财经",
-          "summary": "港股平安好医生三季报：净利润增35%，AI医疗应用场景持续延伸 21财经",
-          "source": "21财经",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX3RYajhBUGUtYy02N09iUGVTZ0VEbF9SbC1JcFM0UGlETU02cjBZNjBYaV9reTdhM0Q3bGxjU2dfWlJCclZObFZTTkV4aGVHTVp6NVlfMzROZEQwamxOYWNjNUJxUWlqaHU3Z19TRl9ncld3Q0FvLWpZbDBBdTY3bnpKbVNHeS0ybVZ2YXJYNA?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-10-22",
-          "displayDate": "2026-10-22",
-          "type": "平台新闻",
-          "title": "港股平安好医生三季报：净利润增35%，AI医疗应用场景持续延伸 - 潮起网",
-          "summary": "港股平安好医生三季报：净利润增35%，AI医疗应用场景持续延伸 潮起网",
-          "source": "潮起网",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OYTZvOUpqM1RwS2hkUWYwODRabWpaUmdhaXlVTWNyVjQzTHc0T1BPYks4QmZkaTJMOTBKUGRpT1ZMYkZjYXJwUjBRdEpqdmg5Qi1GOUhWNG9meXV0Z2VSUENn?oc=5",
           "collection": "public_rss"
         }
       ],

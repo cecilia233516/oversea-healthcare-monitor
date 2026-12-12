@@ -12,7 +12,7 @@
   "fetched_at": "2026-12-11T16:10:06.082670+00:00",
   "date": "2026-12-10",
   "is_demo": false,
-  "status": "partial",
+  "status": "stale",
   "source": "Google Trends 网页公开端点 · 非官方接口（全球，共同锚点校准）",
   "items": [
     {
@@ -1086,5 +1086,8 @@
       "anchor_mean": 46.1667,
       "scale": 2.16606498
     }
-  ]
+  ],
+  "collection_status": "failed",
+  "last_attempt_at": "2026-12-12T15:26:25.642271+00:00",
+  "collection_error": "Google Trends HTTP 429（公开端点限流）"
 }
