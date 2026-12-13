@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-12",
-  "fetched_at": "2026-12-12T15:26:25.683713+00:00",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T14:15:19.214077+00:00",
   "baseline": false,
-  "translation_status": "unconfigured",
+  "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 3,
-    "cached": 4,
+    "refreshed": 0,
+    "cached": 7,
     "intervalHours": 48.0
   },
   "items": [
@@ -411,7 +411,7 @@
             }
           ],
           "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -650,7 +650,7 @@
             }
           ],
           "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -1158,7 +1158,7 @@
       "reviewCount": 702,
       "ratingDelta": 0.0,
       "reviewCountDelta": -1,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1190,7 +1190,7 @@
             }
           ],
           "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1221,7 +1221,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
+          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1547,7 +1547,7 @@
         }
       ],
       "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1718,7 +1718,7 @@
         }
       ],
       "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2089,7 +2089,7 @@
         }
       ],
       "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2103,7 +2103,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -2211,7 +2211,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-12T15:26:25.683713+00:00",
       "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -16844,7 +16844,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-nwa0kdm1/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "entity": "Apollo Hospitals",

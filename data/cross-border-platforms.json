@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-12T15:24:29.377405+00:00",
+    "lastAttemptAt": "2026-12-13T14:12:20.476518+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-12T15:24:29.377405+00:00"
+    "fetchedAt": "2026-12-13T14:12:20.476518+00:00"
   },
   "platforms": [
     {
@@ -84,6 +84,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-08",
+          "displayDate": "2026-12-08",
+          "type": "APP／产品进展",
+          "title": "阿福医生版上线：打通阿福App，全球范围率先实现医患双端布局和深度联动 - QQ News",
+          "summary": "阿福医生版上线：打通阿福App，全球范围率先实现医患双端布局和深度联动 QQ News",
+          "source": "QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MUE96aWJpOUxYY0c2emV1dHk5RHJHR1FnenRzankxVkV4bUk0dlRIU1JTSWIwTy02LVJxYmlTa2thQVNmY1J6NDR4ZlQyUnM4WmVhN2dR?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-05",
           "displayDate": "2026-12-05",
           "type": "APP／产品进展",
@@ -121,16 +131,6 @@
           "summary": "火到非洲！中国的“蚂蚁阿福”现象，激发非洲健康AI热 Jiemian.com",
           "source": "Jiemian.com",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVnV5RFZpN256THJIYjNRaVNCNlEwWGhRWERBaVhkX3JjWHBtanVYNnl1aWVpTmloemdqN3BoVnR1ZWFIWGNETkRCMVJYb2lweUMyVDF3?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-28",
-          "displayDate": "2026-11-28",
-          "type": "APP／产品进展",
-          "title": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台 - 36Kr",
-          "summary": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台 36Kr",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Cd1NhMmNoSndYNU1tZWVrZl9JRjdtT2JwLUpOSm9rNXNUYnl6X2Q0c3FrR1VvMUxHU3RDS2dQRFhDN0pMdk5qYmpnZDNDUQ?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -237,6 +237,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-11-26",
+          "displayDate": "2026-11-26",
+          "type": "APP／产品进展",
+          "title": "11月医疗APP榜：蚂蚁阿福 小荷AI医生 京东健康居前10 平安好医生 丁香医生等无缘前 - Sohu",
+          "summary": "11月医疗APP榜：蚂蚁阿福 小荷AI医生 京东健康居前10 平安好医生 丁香医生等无缘前 Sohu",
+          "source": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwSjJsT2t2dEpDMXpNNzBQWll3TDIxU2NMRkJnaW5RQ21kZ2RGTnM0ZmJOR0dQTGJvSXN1cjN4RXhzWFUyb1BFLVNlV0c4QmNQMW1J?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-11-24",
           "displayDate": "2026-11-24",
           "type": "平台新闻",
@@ -254,16 +264,6 @@
           "summary": "健康消费新需求呼唤新供给 中国经济网",
           "source": "中国经济网",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlV2xnUGlCc3hlX2F1dnltV0pFNWRRMWdqRS1ncFZBOGpOMzEzQ1pTenFtaWRGZXNxWXpSNEFfZUNCQVM4M1dPSS05UGttMHZDVVpzX3lNSmxRU0hpSDE4bGZHSmFndHVJMDZj?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-17",
-          "displayDate": "2026-11-17",
-          "type": "APP／产品进展",
-          "title": "京东健康发布2026年Q3业绩：单季首发新药超50款 AI交互量增超5倍 - 腾讯新闻",
-          "summary": "京东健康发布2026年Q3业绩：单季首发新药超50款 AI交互量增超5倍 腾讯新闻",
-          "source": "腾讯新闻",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55T2dIQ2UzczlQc2dLNFY2Ym83TV85Zlh1ZVR5aF9laWJmNGpxaUR2WWc2eFA3TV9ULUNGNDd6M21aZkxvVlQ5cFh6SHZtOGV0OG5YYUNB?oc=5",
           "collection": "public_rss"
         }
       ],
