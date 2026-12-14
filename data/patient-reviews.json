@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-13",
-  "fetched_at": "2026-12-13T14:15:19.214077+00:00",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T15:22:51.899131+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 0,
-    "cached": 7,
+    "refreshed": 3,
+    "cached": 3,
     "intervalHours": 48.0
   },
   "items": [
@@ -612,7 +612,7 @@
       "rating": 4.92,
       "reviewCount": 4976,
       "ratingDelta": null,
-      "reviewCountDelta": 7,
+      "reviewCountDelta": 0,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -666,8 +666,8 @@
           "rating": 5.0,
           "reviewCount": 791,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 7,
-          "previousDate": "2026-12-09",
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -683,10 +683,15 @@
               "date": "2026-12-12",
               "rating": 5.0,
               "reviewCount": 791
+            },
+            {
+              "date": "2026-12-14",
+              "rating": 5.0,
+              "reviewCount": 791
             }
           ],
-          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -815,7 +820,7 @@
       "rating": 3.9,
       "reviewCount": 801,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
+      "reviewCountDelta": 0,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -833,8 +838,8 @@
           "rating": 3.9,
           "reviewCount": 801,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-09",
+          "reviewCountDelta": 0,
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -850,10 +855,15 @@
               "date": "2026-12-12",
               "rating": 3.9,
               "reviewCount": 801
+            },
+            {
+              "date": "2026-12-14",
+              "rating": 3.9,
+              "reviewCount": 801
             }
           ],
-          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -979,7 +989,7 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 4.7,
       "reviewCount": 17325,
       "ratingDelta": 0.0,
@@ -1016,8 +1026,8 @@
             }
           ],
           "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
         }
       ]
     },
@@ -1102,9 +1112,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1593,
+      "reviewCount": 1598,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
+      "reviewCountDelta": 5,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1120,10 +1130,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1593,
+          "reviewCount": 1598,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 0,
-          "previousDate": "2026-12-09",
+          "reviewCountDelta": 5,
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1139,10 +1149,15 @@
               "date": "2026-12-12",
               "rating": 3.6,
               "reviewCount": 1593
+            },
+            {
+              "date": "2026-12-14",
+              "rating": 3.6,
+              "reviewCount": 1598
             }
           ],
-          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1221,7 +1236,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1734,8 +1749,8 @@
       "rating": 5.0,
       "reviewCount": 791,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 7,
-      "previousDate": "2026-12-09",
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1751,10 +1766,15 @@
           "date": "2026-12-12",
           "rating": 5.0,
           "reviewCount": 791
+        },
+        {
+          "date": "2026-12-14",
+          "rating": 5.0,
+          "reviewCount": 791
         }
       ],
-      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1851,8 +1871,8 @@
       "rating": 3.9,
       "reviewCount": 801,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-09",
+      "reviewCountDelta": 0,
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1868,10 +1888,15 @@
           "date": "2026-12-12",
           "rating": 3.9,
           "reviewCount": 801
+        },
+        {
+          "date": "2026-12-14",
+          "rating": 3.9,
+          "reviewCount": 801
         }
       ],
-      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1983,8 +2008,8 @@
         }
       ],
       "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "key": "627cd724e4a10ea9",
@@ -2036,10 +2061,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1593,
+      "reviewCount": 1598,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
-      "previousDate": "2026-12-09",
+      "reviewCountDelta": 5,
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2055,10 +2080,15 @@
           "date": "2026-12-12",
           "rating": 3.6,
           "reviewCount": 1593
+        },
+        {
+          "date": "2026-12-14",
+          "rating": 3.6,
+          "reviewCount": 1598
         }
       ],
-      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2103,7 +2133,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -2308,7 +2338,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2332,7 +2362,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2379,7 +2409,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2403,7 +2433,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2503,7 +2533,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -6078,7 +6108,8 @@
       "locationKey": "fd6d320938a5efcf",
       "rating": 5.0,
       "publishedAt": "2026-12-06T08:41:16Z",
-      "lastEditedAt": "2026-12-06T08:41:16Z",
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
       "text": "Ward 9 D — The nurses here are truly wonderful. They are so patient, kind, and attentive to every detail. Whenever we needed help or had questions, they responded quickly with a warm smile and made us feel genuinely cared for. Thank you so much to the entire nursing team!",
       "textZh": "",
       "sentiment": "positive",
@@ -6086,9 +6117,9 @@
         "服务态度"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t4RFEweHlRMlZITjNKWmJGSkRURU0xTkRWT1ZGRRAB!2m1!1s0x0:0xaf995a3d8adaf875!3m1!1s2@1:CAIQACodChtycF9oOkxDQ0xyQ2VHN3JZbFJDTEM1NDVOVFE%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -10761,7 +10792,8 @@
       "locationKey": "160e975233fdfe76",
       "rating": 5.0,
       "publishedAt": "2026-11-28T11:37:12Z",
-      "lastEditedAt": "2026-11-28T11:37:12Z",
+      "relativeDate": "2 weeks ago",
+      "lastEditedAt": null,
       "text": "*Subject: Appreciation - Excellent Care After Surgery*\n\nDear Raffles Hospital Management,\n\nI would like to give my sincere feedback and appreciation for the excellent care I received.\n\nDr Ganessn and the anaesthetist did a great job. I did not feel any nausea or discomfort after surgery, and I felt very well looked after.\n\nAll the nurses were very dedicated in their work.\n\nA few nurses performed with beyond excellence, especially:\n- Hana\n- Cheryll\n- Yuqi\n- Seema\n\nIn particular, Hana went all the way out in caring for all patients in my ward. She has high energy, is always cheerful, and never hesitated to help anyone, even beyond her duties. She made all of us feel comfortable, safe and well cared for.\n\nI am truly grateful for their kindness, professionalism and attentiveness throughout my stay.\n\nThank you to the whole team for making my recovery so comfortable.\n\nWarm Regards\nFarridha",
       "textZh": "",
       "sentiment": "positive",
@@ -10770,9 +10802,9 @@
         "治疗体验"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKVU4zRkpWa04xY0VKcloxUjZUa016VUZsWlRsRRAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOlJUN3FJVkN1cEJrZ1R6TkMzUFlZTlE%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -13231,7 +13263,7 @@
       "locationKey": "160e975233fdfe76",
       "rating": 5.0,
       "publishedAt": "2026-11-20T08:01:30Z",
-      "relativeDate": "Edited 2 weeks ago",
+      "relativeDate": "Edited 3 weeks ago",
       "lastEditedAt": null,
       "text": "I would like to express my sincere appreciation to Raffles Hospital for the excellent care and service I received during my recent stay.\n\nA special thank you to Dr Devin Tan Kuan Jin from the A&E department for his caring and patient approach. His attentiveness and kindness made a reassuring difference during a stressful time.\n\nI would also like to give a special mention to the concierge and bell staff at the drop-off point. They were welcoming, courteous and always ready to offer assistance. Their friendly smiles, helpful attitude and thoughtful service made a positive impression from the moment I arrived. It is wonderful to see such warmth and hospitality from the front-line team. They may seem like small gestures, but they truly make a difference to a patient’s overall experience.\n\nMy appreciation also goes to the wonderful staff at the Raffles Nuclear Medicine Centre for their professionalism, patience and care throughout the process.\n\nA heartfelt thank you to Dr Sibi Sunny, who was exceptionally patient, dedicated, kind, compassionate and professional. His genuine concern and reassuring manner made me feel that I was in good hands. What touched me most was his willingness to go beyond his duties to help. I could feel that he truly had my best interests at heart and was never just doing his job. Doctors like him are truly special, and I feel fortunate to have been under his care.\n\nI would also like to commend the nursing team (10C)  for being attentive, caring and always ready to assist. Their kindness and dedication made my hospital stay much more comfortable.\n\nIt is reassuring to experience healthcare professionals who combine medical expertise with genuine compassion.\n\nThank you to all the doctors, nurses and staff at Raffles Hospital for making a difficult experience so much more positive. Your dedication is truly appreciated!",
       "textZh": "",
@@ -13243,7 +13275,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSWNVWmtlREZRTkVWYVVUUkJVbkJRYTJKcGJHYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOjhIcUZkeDFQNEVaUTRBUnBQa2JpbGc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-09T12:26:36.029478+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15659,7 +15691,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16709,30 +16741,6 @@
       "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
       "isNew": false,
       "isUpdated": false
-    },
-    {
-      "id": "690726287d1c83bc:Ci9DQUlRQUNvZENodHljRjlvT2s0NWRVdFdkVk5zZVZGalVWaGtkVGxrUWpJelZFRRAB",
-      "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2s0NWRVdFdkVk5zZVZGalVWaGtkVGxrUWpJelZFRRAB",
-      "entity": "Parkway East Hospital",
-      "location": "Parkway East Hospital",
-      "locationKey": "690726287d1c83bc",
-      "rating": 5.0,
-      "publishedAt": "2026-06-17T11:37:12Z",
-      "lastEditedAt": "2026-06-17T11:37:12Z",
-      "text": "Very efficient hospital. I was examined fast and admission was all done quickly. Stayed at the orchid suite and all the nurses and doctors were so kind and helpful. Frequent checks throughout the day and night, and the nurses will always check in on me & telling me to let them know if I ever need anything.\n\nFood on the menu was impressive. Doesn’t even seem like food that you expect in hospitals.\n\nI didn’t catch most of their names but one. Saroja Veerappan, she was the one who processed my discharge. She was one of the many kind nurses that I met throughout my admission & just makes you feel very well taken care of.",
-      "textZh": "",
-      "sentiment": "positive",
-      "themes": [
-        "服务态度",
-        "费用与账单",
-        "医患沟通"
-      ],
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s0NWRVdFdkVk5zZVZGalVWaGtkVGxrUWpJelZFRRAB!2m1!1s0x0:0xf66d56e994872b73!3m1!1s2@1:CAIQACodChtycF9oOk45dUtWdVNseVFjUVhkdTlkQjIzVEE%7C%7C?hl=en-US",
-      "source": "Google Maps",
-      "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "isNew": false,
-      "isUpdated": false
     }
   ],
   "errors": [
@@ -16827,6 +16835,11 @@
       "error": "Phyathai Hospital Group / Phyathai 2 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 2 Hospital']"
     },
     {
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
+    },
+    {
       "entity": "KPJ Healthcare",
       "location": "KPJ Damansara Specialist Hospital",
       "error": "KPJ Healthcare / KPJ Damansara Specialist Hospital 公开页未返回评分或评论数"
@@ -16844,7 +16857,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "entity": "Apollo Hospitals",
