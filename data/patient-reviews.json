@@ -11,14 +11,14 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T15:22:51.899131+00:00",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-15T20:05:13.711317+00:00",
   "baseline": false,
-  "translation_status": "current",
+  "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 3,
+    "refreshed": 5,
     "cached": 3,
     "intervalHours": 48.0
   },
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-10",
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -408,10 +408,15 @@
               "date": "2026-12-12",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-16",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -610,9 +615,9 @@
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
       "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4976,
+      "reviewCount": 4984,
       "ratingDelta": null,
-      "reviewCountDelta": 0,
+      "reviewCountDelta": 8,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -631,7 +636,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-10",
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -647,10 +652,15 @@
               "date": "2026-12-12",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-16",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -691,7 +701,7 @@
             }
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -699,27 +709,31 @@
           "entity": "Bangkok Hospital Group",
           "name": "Bangkok Cancer Hospital（Bangkok）",
           "query": "Bangkok Cancer Hospital Bangkok Thailand",
-          "data_id": "0x30e29e5b990f7a85:0x3b05d35498b8514a",
           "place_id": "ChIJhXoPmVue4jARSlG4mFTTBTs",
           "query_signature": "e9626a90b587c7ee0d06e9fd48c0ca1ba31feae6e9f27f7960b18d69a0a089ec",
           "title": "Bangkok Cancer Hospital Wattanosoth",
-          "address": "85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-          "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29e5b990f7a85:0x3b05d35498b8514a!5m2!4m1!1i2!9m1!1b1?hl=en",
+          "address": "Bangkok Cancer Hospital Wattanosoth, 85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Cancer%20Hospital%20Wattanosoth&query_place_id=ChIJhXoPmVue4jARSlG4mFTTBTs",
           "rating": 4.9,
-          "reviewCount": 624,
-          "ratingDelta": null,
-          "reviewCountDelta": null,
-          "previousDate": null,
+          "reviewCount": 632,
+          "ratingDelta": 0.0,
+          "reviewCountDelta": 8,
+          "previousDate": "2026-12-08",
           "snapshots": [
             {
               "date": "2026-12-08",
               "rating": 4.9,
               "reviewCount": 624
+            },
+            {
+              "date": "2026-12-16",
+              "rating": 4.9,
+              "reviewCount": 632
             }
           ],
-          "pages": 2,
-          "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
+          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+          "status": "ok",
+          "error": ""
         },
         {
           "key": "1152681fb042188c",
@@ -863,7 +877,7 @@
             }
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -989,9 +1003,9 @@
       "country": "马来西亚",
       "mode": "locations",
       "note": "",
-      "status": "partial",
+      "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17325,
+      "reviewCount": 17339,
       "ratingDelta": 0.0,
       "reviewCountDelta": 14,
       "newReviewCount": 0,
@@ -1009,10 +1023,10 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17325,
+          "reviewCount": 17339,
           "ratingDelta": 0.0,
           "reviewCountDelta": 14,
-          "previousDate": "2026-12-09",
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-09",
@@ -1023,11 +1037,16 @@
               "date": "2026-12-12",
               "rating": 4.7,
               "reviewCount": 17325
+            },
+            {
+              "date": "2026-12-16",
+              "rating": 4.7,
+              "reviewCount": 17339
             }
           ],
-          "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-          "status": "stale",
-          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
+          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+          "status": "ok",
+          "error": ""
         }
       ]
     },
@@ -1157,7 +1176,7 @@
             }
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1170,9 +1189,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 702,
+      "reviewCount": 703,
       "ratingDelta": 0.0,
-      "reviewCountDelta": -1,
+      "reviewCountDelta": 1,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1188,10 +1207,10 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 702,
+          "reviewCount": 703,
           "ratingDelta": 0.0,
-          "reviewCountDelta": -1,
-          "previousDate": "2026-12-10",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-12",
           "snapshots": [
             {
               "date": "2026-12-10",
@@ -1202,10 +1221,15 @@
               "date": "2026-12-12",
               "rating": 3.4,
               "reviewCount": 702
+            },
+            {
+              "date": "2026-12-16",
+              "rating": 3.4,
+              "reviewCount": 703
             }
           ],
-          "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1236,7 +1260,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
+          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1543,7 +1567,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-10",
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1559,10 +1583,15 @@
           "date": "2026-12-12",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1714,7 +1743,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-10",
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1730,10 +1759,15 @@
           "date": "2026-12-12",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1774,7 +1808,7 @@
         }
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1782,27 +1816,31 @@
       "entity": "Bangkok Hospital Group",
       "name": "Bangkok Cancer Hospital（Bangkok）",
       "query": "Bangkok Cancer Hospital Bangkok Thailand",
-      "data_id": "0x30e29e5b990f7a85:0x3b05d35498b8514a",
       "place_id": "ChIJhXoPmVue4jARSlG4mFTTBTs",
       "query_signature": "e9626a90b587c7ee0d06e9fd48c0ca1ba31feae6e9f27f7960b18d69a0a089ec",
       "title": "Bangkok Cancer Hospital Wattanosoth",
-      "address": "85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
-      "mapsUrl": "https://www.google.com/maps/place/data=!4m7!3m6!1s0x30e29e5b990f7a85:0x3b05d35498b8514a!5m2!4m1!1i2!9m1!1b1?hl=en",
+      "address": "Bangkok Cancer Hospital Wattanosoth, 85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Cancer%20Hospital%20Wattanosoth&query_place_id=ChIJhXoPmVue4jARSlG4mFTTBTs",
       "rating": 4.9,
-      "reviewCount": 624,
-      "ratingDelta": null,
-      "reviewCountDelta": null,
-      "previousDate": null,
+      "reviewCount": 632,
+      "ratingDelta": 0.0,
+      "reviewCountDelta": 8,
+      "previousDate": "2026-12-08",
       "snapshots": [
         {
           "date": "2026-12-08",
           "rating": 4.9,
           "reviewCount": 624
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 4.9,
+          "reviewCount": 632
         }
       ],
-      "pages": 2,
-      "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
+      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "1152681fb042188c",
@@ -1896,7 +1934,7 @@
         }
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1991,10 +2029,10 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17325,
+      "reviewCount": 17339,
       "ratingDelta": 0.0,
       "reviewCountDelta": 14,
-      "previousDate": "2026-12-09",
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-09",
@@ -2005,11 +2043,16 @@
           "date": "2026-12-12",
           "rating": 4.7,
           "reviewCount": 17325
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 4.7,
+          "reviewCount": 17339
         }
       ],
-      "fetchedAt": "2026-12-11T16:10:06.140610+00:00",
-      "status": "stale",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
+      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "627cd724e4a10ea9",
@@ -2088,7 +2131,7 @@
         }
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2102,10 +2145,10 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 702,
+      "reviewCount": 703,
       "ratingDelta": 0.0,
-      "reviewCountDelta": -1,
-      "previousDate": "2026-12-10",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-12",
       "snapshots": [
         {
           "date": "2026-12-10",
@@ -2116,10 +2159,15 @@
           "date": "2026-12-12",
           "rating": 3.4,
           "reviewCount": 702
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 3.4,
+          "reviewCount": 703
         }
       ],
-      "fetchedAt": "2026-12-12T15:26:25.683713+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2133,7 +2181,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -2219,6 +2267,30 @@
   ],
   "reviews": [
     {
+      "id": "7bb20a7ae602f67d:sha256:3559c8f7a0b8967a0abcfd81",
+      "reviewId": "sha256:3559c8f7a0b8967a0abcfd81",
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "locationKey": "7bb20a7ae602f67d",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "2 months ago",
+      "lastEditedAt": null,
+      "text": "all nurse and doctor are knowledgeable and cared for my child. the child's emergency section is really great and helpful. it gives me the biggest impact as the whole process since I arrive to hospital and warded is smooth and took less than 3 hours. this is my first time here but the guideline from all are very clear on what I should do, how, and the do & don't while caring for my child. what i really love their children section, whether emergency or ward, all are filled with elfy and cartoons.. so I can distract my daughter to find animals in the curtain. my daughter (2years) did not cry when they insert the first needle to her. because she was happily looking at the animals (in the curtain) around the wards.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
       "id": "32c0a1707fdaa7ee:sha256:066939b2bc7f294dc9fbab4f",
       "reviewId": "sha256:066939b2bc7f294dc9fbab4f",
       "entity": "Singapore General Hospital",
@@ -2240,7 +2312,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-12T15:26:25.683713+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2265,7 +2337,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2289,7 +2361,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2458,7 +2530,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2482,7 +2554,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-11T16:10:06.140610+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -10102,7 +10174,7 @@
       "locationKey": "5836269e19e58778",
       "rating": 5.0,
       "publishedAt": "2026-11-30T14:58:25Z",
-      "relativeDate": "a week ago",
+      "relativeDate": "2 weeks ago",
       "lastEditedAt": null,
       "text": "We recently visited Fortis Hospital, Gurgaon, for my wife's OPD consultation with Dr. Mamta Pattnayak, Additional Director – Obstetrics & Gynaecology, and had a wonderful experience.\n\nDr. Mamta is truly a fantastic and highly professional doctor. She gave us ample time, patiently addressed all our queries and concerns, and, most importantly, counselled my wife with great care, empathy, and understanding.\n\nIt is rare to come across a doctor who combines such exceptional clinical professionalism with a compassionate and patient-centric approach.\nWe are extremely satisfied with the consultation and truly appreciate the time and attention she devoted to us.\n\nThank you, Dr. Mamta Pattnayak, for the excellent consultation and reassuring experience. Highly recommended!",
       "textZh": "",
@@ -10113,7 +10185,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wRExYUlNSWGR6TlRGbll6WmZabWxCU0UxR04yYxAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpDLXRSRXdzNTFnYzZfZmlBSE1GN2c%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15870,7 +15942,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSMGJ6aGFjRUYyZVVSaWRGTndOMlphTWxSUFFsRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOkR0bzhacEF2eURidFNwN2ZaMlRPQlE%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15915,7 +15987,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wZmFtRmlVV1JwYlMxUkxXcE5Ra2wxTmxwUGQwRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpfamFiUWRpbS1RLWpNQkl1NlpPd0E%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-12T15:26:25.683713+00:00",
+      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16806,11 +16878,6 @@
     },
     {
       "entity": "Bangkok Hospital Group",
-      "location": "Bangkok Cancer Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
-    },
-    {
-      "entity": "Bangkok Hospital Group",
       "location": "Bangkok International Hospital（Brain x Bone, Bangkok）",
       "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
     },
@@ -16835,11 +16902,6 @@
       "error": "Phyathai Hospital Group / Phyathai 2 Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Phyathai 2 Hospital']"
     },
     {
-      "entity": "Sunway Medical Centre",
-      "location": "Sunway Medical Centre（Bandar Sunway）",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-rwl6qt9a/places.json  (opens in Excel or Google Sheets)"
-    },
-    {
       "entity": "KPJ Healthcare",
       "location": "KPJ Damansara Specialist Hospital",
       "error": "KPJ Healthcare / KPJ Damansara Specialist Hospital 公开页未返回评分或评论数"
@@ -16857,7 +16919,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-6xmgtyfw/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "entity": "Apollo Hospitals",
