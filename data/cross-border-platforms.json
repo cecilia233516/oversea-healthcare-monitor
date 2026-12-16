@@ -7,12 +7,17 @@
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-15T20:02:39.778022+00:00",
+    "lastAttemptAt": "2026-12-16T12:06:41.176481+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
-    "collectionStatus": "ok",
-    "collectionErrors": [],
+    "collectionStatus": "partial",
+    "collectionErrors": [
+      {
+        "platform": "jd-joydoctor",
+        "error": "RSS HTTP 429"
+      }
+    ],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-15T20:02:39.778022+00:00"
+    "fetchedAt": "2026-12-16T12:06:41.176481+00:00"
   },
   "platforms": [
     {
@@ -84,6 +89,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-11",
+          "displayDate": "2026-12-11",
+          "type": "平台新闻",
+          "title": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ - 36Kr",
+          "summary": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ 36Kr",
+          "source": "36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LMVBtSlBVOVBkaDRNSWxoLUxKMlFFSVNvNG5jSkdqeXo4VnozeHZJeXRsZFJUTkxJYVBKcTZUX2xDcjZiZ1k2R1JNM1V5dw?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-09",
           "displayDate": "2026-12-09",
           "type": "平台新闻",
@@ -121,16 +136,6 @@
           "summary": "阿福App国际版已在非洲地区上线 当地医生：想把阿福留下来 第一财经",
           "source": "第一财经",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SSXFJUHJLVDNobzFBVjVYZzREb1VrOTJURklieElScHphb1pqUWtIVlBIX1BZSWd2cUJObFZBN0RaeGdOcGZueUJOTk5wX0pacHhj?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-04",
-          "displayDate": "2026-12-04",
-          "type": "平台新闻",
-          "title": "蚂蚁阿福亮相非洲，当地创业者期待AI带来医疗普惠 - 新浪财经",
-          "summary": "蚂蚁阿福亮相非洲，当地创业者期待AI带来医疗普惠 新浪财经",
-          "source": "新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0M3aVhYWDBhdVBzRHpMa2JwdE5oMDVLNTFGWk1PY05IU2JuVGpTX1htcmdhNVFMWWhOQ09GMTR4WkdPTDRSUUplZVVIZTlHWUVqS3FCSFY0aVg0c3dnOGxoOEY1X0xIbTNyUHhsaTBwcHR6allzTXpHWk1MY1BZbEpfOTVDYXRVS3NvY3ZNUENEZ1h6VEUtblZBMG1VbTEyekFoT3RWLXBGMzFrdmZCT29OcHNVNFBNODRRVWR1bk8xeDlHN2E3MEhIaE9aOHhQTnBWNQ?oc=5",
           "collection": "public_rss"
         }
       ],
