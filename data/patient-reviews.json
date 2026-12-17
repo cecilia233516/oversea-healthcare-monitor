@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-16",
-  "fetched_at": "2026-12-16T12:09:38.230793+00:00",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T06:57:13.707477+00:00",
   "baseline": false,
-  "translation_status": "current",
+  "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 0,
-    "cached": 8,
+    "refreshed": 1,
+    "cached": 5,
     "intervalHours": 48.0
   },
   "items": [
@@ -701,8 +701,8 @@
             }
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -830,7 +830,7 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "rating": 3.9,
       "reviewCount": 801,
       "ratingDelta": 0.0,
@@ -877,8 +877,8 @@
             }
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
         }
       ]
     },
@@ -1131,10 +1131,10 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1598,
+      "reviewCount": 1607,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 5,
-      "newReviewCount": 0,
+      "reviewCountDelta": 9,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1149,10 +1149,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1598,
+          "reviewCount": 1607,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 5,
-          "previousDate": "2026-12-12",
+          "reviewCountDelta": 9,
+          "previousDate": "2026-12-14",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1173,10 +1173,15 @@
               "date": "2026-12-14",
               "rating": 3.6,
               "reviewCount": 1598
+            },
+            {
+              "date": "2026-12-17",
+              "rating": 3.6,
+              "reviewCount": 1607
             }
           ],
-          "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1808,8 +1813,8 @@
         }
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -1934,8 +1939,8 @@
         }
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "key": "fffe237fb85edd6c",
@@ -2104,10 +2109,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1598,
+      "reviewCount": 1607,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 5,
-      "previousDate": "2026-12-12",
+      "reviewCountDelta": 9,
+      "previousDate": "2026-12-14",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2128,10 +2133,15 @@
           "date": "2026-12-14",
           "rating": 3.6,
           "reviewCount": 1598
+        },
+        {
+          "date": "2026-12-17",
+          "rating": 3.6,
+          "reviewCount": 1607
         }
       ],
-      "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2266,6 +2276,31 @@
     }
   ],
   "reviews": [
+    {
+      "id": "160e975233fdfe76:sha256:b48c9373556b7b781b21ad30",
+      "reviewId": "sha256:b48c9373556b7b781b21ad30",
+      "entity": "Raffles Medical Group",
+      "location": "Raffles Hospital（Singapore）",
+      "locationKey": "160e975233fdfe76",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "5 months ago",
+      "lastEditedAt": null,
+      "text": "Our family is incredibly grateful for the outstanding care my mother received during her hospitalization at Raffles Hospital. From the moment she was admitted until her discharge, every member of the medical team showed genuine compassion, professionalism, and dedication.\nA special thank you to Dr. Andrew Fong Wei Liang, whose expertise, patience, and clear explanations gave our family great confidence throughout her treatment. He took the time to answer our questions, ensured my mother received the best possible care, and always treated her with kindness and respect.\nWe would also like to express our heartfelt appreciation to the nurses and the entire healthcare team. Their attentiveness, warmth, and tireless efforts made my mother's stay as comfortable as possible and provided reassurance to our family during a difficult time.\nThank you, Dr. Andrew Fong Wei Liang and the entire Raffles Hospital team, for your exceptional care and unwavering commitment to your patients. We highly recommend Raffles Hospital to anyone seeking high-quality medical care.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "费用与账单",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-17T06:57:13.707477+00:00",
+      "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
     {
       "id": "7bb20a7ae602f67d:sha256:3559c8f7a0b8967a0abcfd81",
       "reviewId": "sha256:3559c8f7a0b8967a0abcfd81",
@@ -2605,7 +2640,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
+      "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -13347,7 +13382,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSWNVWmtlREZRTkVWYVVUUkJVbkJRYTJKcGJHYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOjhIcUZkeDFQNEVaUTRBUnBQa2JpbGc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
+      "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16878,6 +16913,11 @@
     },
     {
       "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Heart Hospital（Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
       "location": "Bangkok International Hospital（Brain x Bone, Bangkok）",
       "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
     },
@@ -16885,6 +16925,11 @@
       "entity": "MedPark Hospital",
       "location": "MedPark Hospital（Bangkok）",
       "error": "MedPark Hospital / MedPark Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['MedPark Hospital']"
+    },
+    {
+      "entity": "Thonburi Hospital",
+      "location": "Thonburi Hospital（Bangkok）",
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "entity": "Praram 9 Hospital",
