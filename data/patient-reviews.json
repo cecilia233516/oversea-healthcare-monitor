@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T06:57:13.707477+00:00",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T06:20:22.854846+00:00",
   "baseline": false,
-  "translation_status": "unconfigured",
+  "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 1,
-    "cached": 5,
+    "refreshed": 5,
+    "cached": 1,
     "intervalHours": 48.0
   },
   "items": [
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-12",
+          "previousDate": "2026-12-16",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -413,10 +413,15 @@
               "date": "2026-12-16",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-18",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -636,7 +641,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-12",
+          "previousDate": "2026-12-16",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -657,10 +662,15 @@
               "date": "2026-12-16",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-18",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -702,7 +712,7 @@
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
           "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -732,8 +742,8 @@
             }
           ],
           "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
         },
         {
           "key": "1152681fb042188c",
@@ -830,7 +840,7 @@
       "country": "泰国",
       "mode": "locations",
       "note": "",
-      "status": "partial",
+      "status": "ok",
       "rating": 3.9,
       "reviewCount": 801,
       "ratingDelta": 0.0,
@@ -853,7 +863,7 @@
           "reviewCount": 801,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-12",
+          "previousDate": "2026-12-14",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -874,11 +884,16 @@
               "date": "2026-12-14",
               "rating": 3.9,
               "reviewCount": 801
+            },
+            {
+              "date": "2026-12-18",
+              "rating": 3.9,
+              "reviewCount": 801
             }
           ],
-          "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-          "status": "stale",
-          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
+          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+          "status": "ok",
+          "error": ""
         }
       ]
     },
@@ -1005,9 +1020,9 @@
       "note": "",
       "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17339,
+      "reviewCount": 17354,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 14,
+      "reviewCountDelta": 15,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1023,10 +1038,10 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17339,
+          "reviewCount": 17354,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 14,
-          "previousDate": "2026-12-12",
+          "reviewCountDelta": 15,
+          "previousDate": "2026-12-16",
           "snapshots": [
             {
               "date": "2026-12-09",
@@ -1042,10 +1057,15 @@
               "date": "2026-12-16",
               "rating": 4.7,
               "reviewCount": 17339
+            },
+            {
+              "date": "2026-12-18",
+              "rating": 4.7,
+              "reviewCount": 17354
             }
           ],
-          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1134,7 +1154,7 @@
       "reviewCount": 1607,
       "ratingDelta": 0.0,
       "reviewCountDelta": 9,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1181,7 +1201,7 @@
             }
           ],
           "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1194,7 +1214,7 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 703,
+      "reviewCount": 704,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
       "newReviewCount": 0,
@@ -1212,10 +1232,10 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 703,
+          "reviewCount": 704,
           "ratingDelta": 0.0,
           "reviewCountDelta": 1,
-          "previousDate": "2026-12-12",
+          "previousDate": "2026-12-16",
           "snapshots": [
             {
               "date": "2026-12-10",
@@ -1231,10 +1251,15 @@
               "date": "2026-12-16",
               "rating": 3.4,
               "reviewCount": 703
+            },
+            {
+              "date": "2026-12-18",
+              "rating": 3.4,
+              "reviewCount": 704
             }
           ],
-          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1572,7 +1597,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-12",
+      "previousDate": "2026-12-16",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1593,10 +1618,15 @@
           "date": "2026-12-16",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-18",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1748,7 +1778,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-12",
+      "previousDate": "2026-12-16",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1769,10 +1799,15 @@
           "date": "2026-12-16",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-18",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1814,7 +1849,7 @@
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
       "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -1844,8 +1879,8 @@
         }
       ],
       "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
     },
     {
       "key": "1152681fb042188c",
@@ -1915,7 +1950,7 @@
       "reviewCount": 801,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-12",
+      "previousDate": "2026-12-14",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1936,11 +1971,16 @@
           "date": "2026-12-14",
           "rating": 3.9,
           "reviewCount": 801
+        },
+        {
+          "date": "2026-12-18",
+          "rating": 3.9,
+          "reviewCount": 801
         }
       ],
-      "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
-      "status": "stale",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
+      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "fffe237fb85edd6c",
@@ -2034,10 +2074,10 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17339,
+      "reviewCount": 17354,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 14,
-      "previousDate": "2026-12-12",
+      "reviewCountDelta": 15,
+      "previousDate": "2026-12-16",
       "snapshots": [
         {
           "date": "2026-12-09",
@@ -2053,10 +2093,15 @@
           "date": "2026-12-16",
           "rating": 4.7,
           "reviewCount": 17339
+        },
+        {
+          "date": "2026-12-18",
+          "rating": 4.7,
+          "reviewCount": 17354
         }
       ],
-      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2141,7 +2186,7 @@
         }
       ],
       "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2155,10 +2200,10 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 703,
+      "reviewCount": 704,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
-      "previousDate": "2026-12-12",
+      "previousDate": "2026-12-16",
       "snapshots": [
         {
           "date": "2026-12-10",
@@ -2174,10 +2219,15 @@
           "date": "2026-12-16",
           "rating": 3.4,
           "reviewCount": 703
+        },
+        {
+          "date": "2026-12-18",
+          "rating": 3.4,
+          "reviewCount": 704
         }
       ],
-      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2298,7 +2348,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-17T06:57:13.707477+00:00",
       "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2333,7 +2383,7 @@
       "locationKey": "32c0a1707fdaa7ee",
       "rating": 5.0,
       "publishedAt": null,
-      "relativeDate": "a week ago",
+      "relativeDate": "2 weeks ago",
       "lastEditedAt": null,
       "text": "I went for my knee replacement operation on the 25 November 2026.\nThe staff working at the Operating theatre were all super friendly.  Everyone who tended to me made special effort to tell me what he/she was doing! I was not nervous at all.\nFrom the nurse who gave me my name tag ,  the operation gown, to anaesthetist and other staff made me feel so special and calm.\nBest of all was i I saw Dr KENNY TAY!! I knew I was in good hands.\n\nDr Kenny Tay did my right knee replacement 2 years ago. Waited for me for 2 years before doing my left knee 2026!!\nSuch a caring, committed , understanding reliable and patient doctor!!.\nMy skin condition was very bad in 2025 so my Derma Specialist advised against any operation until my skin improved. I explained to Dr Kenny and he understood my challenges.\nI am glad that all is well.\nThank you Operating Theatre staff and Dr Kenny!!\nWish all of you the joy of doing what you do best!!",
       "textZh": "",
@@ -2347,7 +2397,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-12T15:26:25.683713+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2372,7 +2422,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2396,7 +2446,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-10T15:09:19.276410+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2516,7 +2566,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2540,7 +2590,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15786,7 +15836,7 @@
       "locationKey": "8d5cb502d6d119a7",
       "rating": 1.0,
       "publishedAt": "2026-10-15T02:03:07Z",
-      "relativeDate": "a month ago",
+      "relativeDate": "2 months ago",
       "lastEditedAt": null,
       "text": "I went to do emergency with 39.3 degree fever. I was going to faint. Everybody was slow as hell, nobody cared, they just check tempreture and says wait. We waited almost 1hour for empty hospital. They did only urine test, and gave me antibiotic. I have lots of pain right now in my throat. I will go another hospital. -100 quality and some stuff very rude.",
       "textZh": "",
@@ -15798,7 +15848,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-14T15:22:51.899131+00:00",
+      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16914,7 +16964,12 @@
     {
       "entity": "Bangkok Hospital Group",
       "location": "Bangkok Heart Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Cancer Hospital（Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
     },
     {
       "entity": "Bangkok Hospital Group",
@@ -16925,11 +16980,6 @@
       "entity": "MedPark Hospital",
       "location": "MedPark Hospital（Bangkok）",
       "error": "MedPark Hospital / MedPark Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['MedPark Hospital']"
-    },
-    {
-      "entity": "Thonburi Hospital",
-      "location": "Thonburi Hospital（Bangkok）",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-qchp46ks/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "entity": "Praram 9 Hospital",
