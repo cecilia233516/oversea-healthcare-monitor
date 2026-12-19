@@ -1,27 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-18T06:17:48.593546+00:00",
+    "lastAttemptAt": "2026-12-19T05:56:32.902140+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
-    "collectionStatus": "partial",
-    "collectionErrors": [
-      {
-        "platform": "pingan-globalcare",
-        "error": "RSS HTTP 429"
-      },
-      {
-        "platform": "lumalink-global",
-        "error": "RSS HTTP 429"
-      }
-    ],
+    "collectionStatus": "ok",
+    "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-18T06:17:48.593546+00:00"
+    "fetchedAt": "2026-12-19T05:56:32.902140+00:00"
   },
   "platforms": [
     {
@@ -169,7 +160,7 @@
       "stage": "国内及海外多端已上线",
       "stageTone": "live",
       "channel": "国内 iOS、海外 iOS、海外 Google 版本",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
       "highlights": [
         "多端已上线",
@@ -194,6 +185,16 @@
           "summary": "公开报道显示，国内 iOS、海外 iOS 与海外 Google 版本均已上线；首批重点服务卡塔尔、阿联酋、哈萨克斯坦、印度尼西亚等市场，并覆盖中东、中亚、东南亚及蒙古国等区域。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
+        },
+        {
+          "date": "2026-12-18",
+          "displayDate": "2026-12-18",
+          "type": "平台新闻",
+          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 手机新浪网",
+          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 手机新浪网",
+          "source": "手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52XzladHlBcDF3TS1iYmg5cldoYklxVDh2ejZoSmJwV2FCMl9ScWN3RjF6ZEZXTXh6bUY3QVVuRFpQM2RpeF9TR1RsVlJFS3BidEpHVUwxUEMzWk9YNlJrSUZYY0xldm9GMHdOaERXYjc?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-14",
@@ -264,16 +265,6 @@
           "source": "Moomoo",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdllvSWZWeU5PNnBIMS13bFpCRzJuQmMzMF9Ea2U1Wm1TaWZVS0U0UW5wTWJQRlBDb3FHZFhwVEdSRGptd0k5VkhRaUhQSVdiLUl0OVI4TWdKVFB5OUF1QkJrLW0zOEduQ3J1RXFpbUtWbmExTkFkbjJUTmZHNjF4NGFMUXJ0cmZCdUU3Tnl3ZmxTX2dIelRsUUI5Wi0wajhMcktaNA?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-26",
-          "displayDate": "2026-11-26",
-          "type": "APP／产品进展",
-          "title": "11月医疗APP榜：蚂蚁阿福 小荷AI医生 京东健康居前10 平安好医生 丁香医生等无缘前 - Sohu",
-          "summary": "11月医疗APP榜：蚂蚁阿福 小荷AI医生 京东健康居前10 平安好医生 丁香医生等无缘前 Sohu",
-          "source": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwSjJsT2t2dEpDMXpNNzBQWll3TDIxU2NMRkJnaW5RQ21kZ2RGTnM0ZmJOR0dQTGJvSXN1cjN4RXhzWFUyb1BFLVNlV0c4QmNQMW1J?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -302,7 +293,7 @@
       "stage": "深圳地区试点",
       "stageTone": "pilot",
       "channel": "H5／小程序扫码接入，无需下载 App",
-      "updated": "2026-11-24",
+      "updated": "2026-12-18",
       "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
       "highlights": [
         "深圳试点",
@@ -327,6 +318,16 @@
           "summary": "公开展会报道将其定位为面向在华外籍人士的医疗服务，提供线上音视频问诊、专车接送和线下全程陪诊，并明确深圳地区试点口径。",
           "source": "经济观察网",
           "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
+        },
+        {
+          "date": "2026-12-18",
+          "displayDate": "2026-12-18",
+          "type": "平台新闻",
+          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 手机新浪网",
+          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 手机新浪网",
+          "source": "手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52XzladHlBcDF3TS1iYmg5cldoYklxVDh2ejZoSmJwV2FCMl9ScWN3RjF6ZEZXTXh6bUY3QVVuRFpQM2RpeF9TR1RsVlJFS3BidEpHVUwxUEMzWk9YNlJrSUZYY0xldm9GMHdOaERXYjc?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-11-24",
@@ -396,16 +397,6 @@
           "summary": "中国平安保险(02318)成为2026年 APEC 官方赞助商财经新闻Financial News AAstocks",
           "source": "AAstocks",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmpHNEh0TS1JVjVtT1JlUWNqaTc2bk9iNURNUDdUQXZlb1ZVSDdEMGdSc1BhOWFuQnRMZkJSazktQW1pRkNoemhfU1poZGNicE0xWV9sY3dSS2JVSUw5ZUlxbU9uVDJGcWxPaXlhaVRoeEt4SVhERzZMS0JCOFJVaW5UWDJiWFl0TjNOeTBzM2V6WldkaFpFVA?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-11",
-          "displayDate": "2026-11-11",
-          "type": "APP／产品进展",
-          "title": "平安好医生推出跨境健康服务，支持19种语言问诊 - Sohu",
-          "summary": "平安好医生推出跨境健康服务，支持19种语言问诊 Sohu",
-          "source": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kM1NDUHpOVnotZTBRb1FzeWI2TU5PX2hWWTVuLXh6QmxIQ0R5YlJmdERqdkxuUjlwLXA3V09xbDF3dU1DS2FLdzU3dkgydWFpNERpWU9B?oc=5",
           "collection": "public_rss"
         }
       ],

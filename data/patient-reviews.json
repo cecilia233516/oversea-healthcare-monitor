@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-18T06:20:22.854846+00:00",
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T05:59:05.059262+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 5,
-    "cached": 1,
+    "refreshed": 0,
+    "cached": 6,
     "intervalHours": 48.0
   },
   "items": [
@@ -421,7 +421,7 @@
             }
           ],
           "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -670,7 +670,7 @@
             }
           ],
           "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -712,7 +712,7 @@
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
           "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
+          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -892,7 +892,7 @@
             }
           ],
           "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1065,7 +1065,7 @@
             }
           ],
           "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1259,7 +1259,7 @@
             }
           ],
           "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1626,7 +1626,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1807,7 +1807,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1849,7 +1849,7 @@
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
       "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -1979,7 +1979,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2101,7 +2101,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2227,7 +2227,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -16964,7 +16964,7 @@
     {
       "entity": "Bangkok Hospital Group",
       "location": "Bangkok Heart Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Mission Hospital Bangkok']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
     },
     {
       "entity": "Bangkok Hospital Group",
