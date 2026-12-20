@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-19",
-  "fetched_at": "2026-12-19T05:59:05.059262+00:00",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T05:58:26.661123+00:00",
   "baseline": false,
-  "translation_status": "current",
+  "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 0,
-    "cached": 6,
+    "refreshed": 1,
+    "cached": 5,
     "intervalHours": 48.0
   },
   "items": [
@@ -1151,10 +1151,10 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1607,
+      "reviewCount": 1608,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 9,
-      "newReviewCount": 0,
+      "reviewCountDelta": 1,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1169,10 +1169,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1607,
+          "reviewCount": 1608,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 9,
-          "previousDate": "2026-12-14",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-17",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1198,10 +1198,15 @@
               "date": "2026-12-17",
               "rating": 3.6,
               "reviewCount": 1607
+            },
+            {
+              "date": "2026-12-20",
+              "rating": 3.6,
+              "reviewCount": 1608
             }
           ],
-          "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -2154,10 +2159,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1607,
+      "reviewCount": 1608,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 9,
-      "previousDate": "2026-12-14",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-17",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2183,10 +2188,15 @@
           "date": "2026-12-17",
           "rating": 3.6,
           "reviewCount": 1607
+        },
+        {
+          "date": "2026-12-20",
+          "rating": 3.6,
+          "reviewCount": 1608
         }
       ],
-      "fetchedAt": "2026-12-17T06:57:13.707477+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2326,6 +2336,30 @@
     }
   ],
   "reviews": [
+    {
+      "id": "160e975233fdfe76:sha256:c809a4064232c8ef56080b31",
+      "reviewId": "sha256:c809a4064232c8ef56080b31",
+      "entity": "Raffles Medical Group",
+      "location": "Raffles Hospital（Singapore）",
+      "locationKey": "160e975233fdfe76",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "5 days ago",
+      "lastEditedAt": null,
+      "text": "I would like to express my heartfelt appreciation to Dr Robbin (O&G) for the excellent care and professionalism he showed during my consultation today.\n\nFrom the moment I met him, I felt very comfortable and reassured. He was incredibly gentle, patient and attentive throughout the consultation. He took the time to explain everything in detail, performed the scan carefully and constantly made sure I was comfortable.\n\nWhat I truly appreciated was how thoroughly he explained my condition, the medications I was taking, why each medication was necessary and what I should expect moving forward. He also clearly explained the next steps in my treatment plan and arranged for my next scan, ensuring that I understood everything before leaving.\n\nIt is not just about having a doctor who is knowledgeable, but having one who genuinely cares about the patient's comfort, feelings and understanding. Dr Robbin demonstrated all of these qualities.\n\nDuring an uncertain and emotionally challenging time, his gentle approach, clear explanations and reassurance made a significant difference to my experience.\n\nDoctors like him truly deserve recognition and appreciation. Thank you, Dr Robbin, for your kindness, patience, dedication and outstanding care. I am genuinely grateful to have been under your care today.\n\nA truly professional doctor with both expertise and compassion. Highly appreciated and highly recommended!",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "医患沟通",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-20T05:58:26.661123+00:00",
+      "lastSeenAt": "2026-12-20T05:58:26.661123+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
     {
       "id": "160e975233fdfe76:sha256:b48c9373556b7b781b21ad30",
       "reviewId": "sha256:b48c9373556b7b781b21ad30",
@@ -2690,7 +2724,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
+      "lastSeenAt": "2026-12-20T05:58:26.661123+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -13420,7 +13454,7 @@
       "locationKey": "160e975233fdfe76",
       "rating": 5.0,
       "publishedAt": "2026-11-20T08:01:30Z",
-      "relativeDate": "Edited 3 weeks ago",
+      "relativeDate": "Edited 4 weeks ago",
       "lastEditedAt": null,
       "text": "I would like to express my sincere appreciation to Raffles Hospital for the excellent care and service I received during my recent stay.\n\nA special thank you to Dr Devin Tan Kuan Jin from the A&E department for his caring and patient approach. His attentiveness and kindness made a reassuring difference during a stressful time.\n\nI would also like to give a special mention to the concierge and bell staff at the drop-off point. They were welcoming, courteous and always ready to offer assistance. Their friendly smiles, helpful attitude and thoughtful service made a positive impression from the moment I arrived. It is wonderful to see such warmth and hospitality from the front-line team. They may seem like small gestures, but they truly make a difference to a patient’s overall experience.\n\nMy appreciation also goes to the wonderful staff at the Raffles Nuclear Medicine Centre for their professionalism, patience and care throughout the process.\n\nA heartfelt thank you to Dr Sibi Sunny, who was exceptionally patient, dedicated, kind, compassionate and professional. His genuine concern and reassuring manner made me feel that I was in good hands. What touched me most was his willingness to go beyond his duties to help. I could feel that he truly had my best interests at heart and was never just doing his job. Doctors like him are truly special, and I feel fortunate to have been under his care.\n\nI would also like to commend the nursing team (10C)  for being attentive, caring and always ready to assist. Their kindness and dedication made my hospital stay much more comfortable.\n\nIt is reassuring to experience healthcare professionals who combine medical expertise with genuine compassion.\n\nThank you to all the doctors, nurses and staff at Raffles Hospital for making a difficult experience so much more positive. Your dedication is truly appreciated!",
       "textZh": "",
@@ -13432,7 +13466,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSWNVWmtlREZRTkVWYVVUUkJVbkJRYTJKcGJHYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOjhIcUZkeDFQNEVaUTRBUnBQa2JpbGc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-17T06:57:13.707477+00:00",
+      "lastSeenAt": "2026-12-20T05:58:26.661123+00:00",
       "isNew": false,
       "isUpdated": false
     },

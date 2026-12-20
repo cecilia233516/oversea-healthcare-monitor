@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-19T05:56:32.902140+00:00",
+    "lastAttemptAt": "2026-12-20T05:55:54.638217+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-19T05:56:32.902140+00:00"
+    "fetchedAt": "2026-12-20T05:55:54.638217+00:00"
   },
   "platforms": [
     {
@@ -27,7 +27,7 @@
       "stage": "国际化已宣布 · 香港版规划中",
       "stageTone": "planned",
       "channel": "现有 App；国际版与香港版为计划",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "summary": "已宣布启动国际化，香港版规划加入跨境就医、预约与跨境商保直付；国际版的实际上线范围仍需后续核验。",
       "highlights": [
         "国际版规划",
@@ -52,6 +52,16 @@
           "summary": "公开报道介绍大湾区跨境商保理赔方案，可作为观察阿福后续香港跨境服务与保险支付衔接的前置动态；不据此推断国际版已经上线。",
           "source": "星岛环球网",
           "url": "https://m.stnn.cc/c/2026-01-25/4033130.shtml"
+        },
+        {
+          "date": "2026-12-18",
+          "displayDate": "2026-12-18",
+          "type": "APP／产品进展",
+          "title": "蚂蚁阿福推出299元无屏AI健康手环 价格贵吗? - Sohu",
+          "summary": "蚂蚁阿福推出299元无屏AI健康手环 价格贵吗? Sohu",
+          "source": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWp6MEswTEcwbEhBajBFQkU0VFFzamVjNHZ6anMxSjVtU0Q4SENXTXNPam1fVl9NQUxPQi1CSUVKY3pQdUZVcmIwcGVMYmRRb0x3dXlKVjg1NExlRm96ZG0tUG5HNWRyd1hUVFVHLXJvMFE3NV91X2swMFJfd0h5VHN5akl6d1RfQTVQNw?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-17",
@@ -121,16 +131,6 @@
           "summary": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知 雷峰网",
           "source": "雷峰网",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRW9GTTh6VFNhWHpLZ2lqbHNQVUpQWHBNVUhNdmlWeFVMV2FQbzRDamo2cWQxVEV2T1B2bkI0Yzkyb1ZDSDZwWFh3c0dFVFBoMjNzaXNDUXVacFhKc2hBeXZvQjUyMmoyRjdDSjRBTkdFQS0wTGk4?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-09",
-          "displayDate": "2026-12-09",
-          "type": "平台新闻",
-          "title": "世界互联网大会领先科技奖出炉！蚂蚁集团旗下健康AI蚂蚁阿福获奖 - pc-sjzs.zhanqirsj.com",
-          "summary": "世界互联网大会领先科技奖出炉！蚂蚁集团旗下健康AI蚂蚁阿福获奖 pc-sjzs.zhanqirsj.com",
-          "source": "pc-sjzs.zhanqirsj.com",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oZHFnQ2RPS25wWURkZFFZTHJYMVRpZUxzZmpLalR2ZDFhN2w5T3hvc01RVVp1VUI2VUFPVXJhTzNJZDFRTXFXeW1PRnRuMXVvTl9DNnlxUWF3eG9E?oc=5",
           "collection": "public_rss"
         }
       ],
