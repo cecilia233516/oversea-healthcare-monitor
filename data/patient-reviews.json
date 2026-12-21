@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20T05:58:26.661123+00:00",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T06:59:31.290175+00:00",
   "baseline": false,
   "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 1,
-    "cached": 5,
+    "refreshed": 5,
+    "cached": 1,
     "intervalHours": 48.0
   },
   "items": [
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-16",
+          "previousDate": "2026-12-18",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -418,10 +418,15 @@
               "date": "2026-12-18",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-21",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -641,7 +646,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-16",
+          "previousDate": "2026-12-18",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -667,10 +672,15 @@
               "date": "2026-12-18",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-21",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -712,7 +722,7 @@
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
           "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
+          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -863,7 +873,7 @@
           "reviewCount": 801,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-14",
+          "previousDate": "2026-12-18",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -889,10 +899,15 @@
               "date": "2026-12-18",
               "rating": 3.9,
               "reviewCount": 801
+            },
+            {
+              "date": "2026-12-21",
+              "rating": 3.9,
+              "reviewCount": 801
             }
           ],
-          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1020,10 +1035,10 @@
       "note": "",
       "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17354,
+      "reviewCount": 17369,
       "ratingDelta": 0.0,
       "reviewCountDelta": 15,
-      "newReviewCount": 0,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1038,10 +1053,10 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17354,
+          "reviewCount": 17369,
           "ratingDelta": 0.0,
           "reviewCountDelta": 15,
-          "previousDate": "2026-12-16",
+          "previousDate": "2026-12-18",
           "snapshots": [
             {
               "date": "2026-12-09",
@@ -1062,10 +1077,15 @@
               "date": "2026-12-18",
               "rating": 4.7,
               "reviewCount": 17354
+            },
+            {
+              "date": "2026-12-21",
+              "rating": 4.7,
+              "reviewCount": 17369
             }
           ],
-          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1154,7 +1174,7 @@
       "reviewCount": 1608,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1206,7 +1226,7 @@
             }
           ],
           "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1219,9 +1239,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 704,
+      "reviewCount": 706,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
+      "reviewCountDelta": 2,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1237,10 +1257,10 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 704,
+          "reviewCount": 706,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-16",
+          "reviewCountDelta": 2,
+          "previousDate": "2026-12-18",
           "snapshots": [
             {
               "date": "2026-12-10",
@@ -1261,10 +1281,15 @@
               "date": "2026-12-18",
               "rating": 3.4,
               "reviewCount": 704
+            },
+            {
+              "date": "2026-12-21",
+              "rating": 3.4,
+              "reviewCount": 706
             }
           ],
-          "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1602,7 +1627,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-16",
+      "previousDate": "2026-12-18",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1628,10 +1653,15 @@
           "date": "2026-12-18",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1783,7 +1813,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-16",
+      "previousDate": "2026-12-18",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1809,10 +1839,15 @@
           "date": "2026-12-18",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1854,7 +1889,7 @@
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
       "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -1955,7 +1990,7 @@
       "reviewCount": 801,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-14",
+      "previousDate": "2026-12-18",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1981,10 +2016,15 @@
           "date": "2026-12-18",
           "rating": 3.9,
           "reviewCount": 801
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 3.9,
+          "reviewCount": 801
         }
       ],
-      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2079,10 +2119,10 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17354,
+      "reviewCount": 17369,
       "ratingDelta": 0.0,
       "reviewCountDelta": 15,
-      "previousDate": "2026-12-16",
+      "previousDate": "2026-12-18",
       "snapshots": [
         {
           "date": "2026-12-09",
@@ -2103,10 +2143,15 @@
           "date": "2026-12-18",
           "rating": 4.7,
           "reviewCount": 17354
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 4.7,
+          "reviewCount": 17369
         }
       ],
-      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2196,7 +2241,7 @@
         }
       ],
       "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2210,10 +2255,10 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 704,
+      "reviewCount": 706,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-16",
+      "reviewCountDelta": 2,
+      "previousDate": "2026-12-18",
       "snapshots": [
         {
           "date": "2026-12-10",
@@ -2234,10 +2279,15 @@
           "date": "2026-12-18",
           "rating": 3.4,
           "reviewCount": 704
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 3.4,
+          "reviewCount": 706
         }
       ],
-      "fetchedAt": "2026-12-18T06:20:22.854846+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2337,6 +2387,30 @@
   ],
   "reviews": [
     {
+      "id": "7bb20a7ae602f67d:sha256:3c475d87ab335267c3de136e",
+      "reviewId": "sha256:3c475d87ab335267c3de136e",
+      "entity": "Sunway Medical Centre",
+      "location": "Sunway Medical Centre（Bandar Sunway）",
+      "locationKey": "7bb20a7ae602f67d",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
+      "text": "This was our third time coming into Sunmed and the expectations were far exceeded once again.\n\nSmooth and fast process from children’s emergency up to ward admission. This time we got into the new paeds ward in Tower F. The environment and rooms were colourfully decorated, thus making it an even more comfortable stay.\n\nThank you to Dr Noor Zehan once again and to the nurses in ward 3H especially Ruby and Zahida. Your service and utmost care will be one that we shall remember for a very long time.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "环境与设施"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
       "id": "160e975233fdfe76:sha256:c809a4064232c8ef56080b31",
       "reviewId": "sha256:c809a4064232c8ef56080b31",
       "entity": "Raffles Medical Group",
@@ -2357,7 +2431,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-20T05:58:26.661123+00:00",
       "lastSeenAt": "2026-12-20T05:58:26.661123+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -2600,7 +2674,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2624,7 +2698,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2636,7 +2710,7 @@
       "locationKey": "7bb20a7ae602f67d",
       "rating": 5.0,
       "publishedAt": null,
-      "relativeDate": "a week ago",
+      "relativeDate": "2 weeks ago",
       "lastEditedAt": null,
       "text": "Had a wonderful experience at Tower F (Sunway Children's Specialist Centre) when my kids were admitted recently. From start to finish, the service was truly seamless and reassuring. The doctors were thorough and patient, and the nurses were incredibly gentle, attentive, and caring with my kids. The facilities are tiptop—super clean, modern, and very kid-friendly, which really helped keep the little ones calm and comfortable. Even the food was great! Thank you to the entire team at Tower F for taking such good care of us.",
       "textZh": "",
@@ -2649,7 +2723,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2673,7 +2747,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15882,7 +15956,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-18T06:20:22.854846+00:00",
+      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16998,7 +17072,7 @@
     {
       "entity": "Bangkok Hospital Group",
       "location": "Bangkok Heart Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'The Bangkok Christian Hospital', 'Bangkok Heart Center Co.,Ltd.', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
     },
     {
       "entity": "Bangkok Hospital Group",

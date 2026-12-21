@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-20T05:55:54.638217+00:00",
+    "lastAttemptAt": "2026-12-21T06:56:59.587209+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-20T05:55:54.638217+00:00"
+    "fetchedAt": "2026-12-21T06:56:59.587209+00:00"
   },
   "platforms": [
     {
@@ -94,6 +94,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-15",
+          "displayDate": "2026-12-15",
+          "type": "平台新闻",
+          "title": "苹果烤出焦糖香，木瓜混着牛奶热，冬天把水果吃明白了|蚂蚁阿福|水果|加热|维生素 C|苹果_新浪新闻 - 手机新浪网",
+          "summary": "苹果烤出焦糖香，木瓜混着牛奶热，冬天把水果吃明白了|蚂蚁阿福|水果|加热|维生素 C|苹果_新浪新闻 手机新浪网",
+          "source": "手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYRlR5Y1N4NUxoWjFoWllweW1BTWFTdmFvbE84SHFSM0hnWmpEX1J0OXhWRkZ3ZWtUSVlhVERHdkZ6YnVJWHBXejBKX2NwNjBsWEtzSTVaVVdzb0pPTlVXS0t4UQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-14",
           "displayDate": "2026-12-14",
           "type": "平台新闻",
@@ -121,16 +131,6 @@
           "summary": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ 36Kr",
           "source": "36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LMVBtSlBVOVBkaDRNSWxoLUxKMlFFSVNvNG5jSkdqeXo4VnozeHZJeXRsZFJUTkxJYVBKcTZUX2xDcjZiZ1k2R1JNM1V5dw?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-09",
-          "displayDate": "2026-12-09",
-          "type": "平台新闻",
-          "title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知 - 雷峰网",
-          "summary": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知 雷峰网",
-          "source": "雷峰网",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRW9GTTh6VFNhWHpLZ2lqbHNQVUpQWHBNVUhNdmlWeFVMV2FQbzRDamo2cWQxVEV2T1B2bkI0Yzkyb1ZDSDZwWFh3c0dFVFBoMjNzaXNDUXVacFhKc2hBeXZvQjUyMmoyRjdDSjRBTkdFQS0wTGk4?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -197,6 +197,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-18",
+          "displayDate": "2026-12-18",
+          "type": "平台新闻",
+          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 新浪财经",
+          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 新浪财经",
+          "source": "新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMWFnNmRGbnpXZ2o2YzlUbmtYRV9PSzVTXzhpczNYQkUxY3U5emdzRjA4ZS1YaUtFanEyaTZ5Tlk2NnlBXzg1bzRma25keXowZFFNb09qMG1YRkVOdVhqcHBoNkI0SlVMeEhvaHpR?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-14",
           "displayDate": "2026-12-14",
           "type": "APP／产品进展",
@@ -254,16 +264,6 @@
           "summary": "JD Health International Stock Slides 2.6% in Hong Kong 富途牛牛",
           "source": "富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUhpWkE2ak1QYktXa1FZNktJUkZ1MzlfTVBGUUhXaXBURDZfdXc4b044M0F6VHZqRy0ydk1oMWQxaEZaUW5nN081MzAySTNERy1qTVkyUDZQVHBxWW8wOTNlNldQMGxyNEQ5UV9KMEFzb2FzbG5GTFVneEktd2lCVjlDRDd2UXNlY1dZR3hZMkYtaDlOcFpZaQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-09",
-          "displayDate": "2026-12-09",
-          "type": "APP／产品进展",
-          "title": "JD Health International Stock Slides 2.6% in Hong Kong - Moomoo",
-          "summary": "JD Health International Stock Slides 2.6% in Hong Kong Moomoo",
-          "source": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdllvSWZWeU5PNnBIMS13bFpCRzJuQmMzMF9Ea2U1Wm1TaWZVS0U0UW5wTWJQRlBDb3FHZFhwVEdSRGptd0k5VkhRaUhQSVdiLUl0OVI4TWdKVFB5OUF1QkJrLW0zOEduQ3J1RXFpbUtWbmExTkFkbjJUTmZHNjF4NGFMUXJ0cmZCdUU3Tnl3ZmxTX2dIelRsUUI5Wi0wajhMcktaNA?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -330,6 +330,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-18",
+          "displayDate": "2026-12-18",
+          "type": "平台新闻",
+          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 新浪财经",
+          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 新浪财经",
+          "source": "新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMWFnNmRGbnpXZ2o2YzlUbmtYRV9PSzVTXzhpczNYQkUxY3U5emdzRjA4ZS1YaUtFanEyaTZ5Tlk2NnlBXzg1bzRma25keXowZFFNb09qMG1YRkVOdVhqcHBoNkI0SlVMeEhvaHpR?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-11-24",
           "displayDate": "2026-11-24",
           "type": "平台新闻",
@@ -387,16 +397,6 @@
           "summary": "刘强东放大招，盯上「来华就医」的跨境生意 投资界",
           "source": "投资界",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85blE2LVhNXzJMeWlKZkczLUZWS2lCbERKa19EVnF3YW0wbFJKak5kTkpGVlZ5UTFteGV5TEh6VVhjZ0xTZEpXb1AxSEY1SmdiRTFkMmtR?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-12",
-          "displayDate": "2026-11-12",
-          "type": "平台新闻",
-          "title": "中国平安保险(02318)成为2026年 APEC 官方赞助商财经新闻Financial News - AAstocks",
-          "summary": "中国平安保险(02318)成为2026年 APEC 官方赞助商财经新闻Financial News AAstocks",
-          "source": "AAstocks",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmpHNEh0TS1JVjVtT1JlUWNqaTc2bk9iNURNUDdUQXZlb1ZVSDdEMGdSc1BhOWFuQnRMZkJSazktQW1pRkNoemhfU1poZGNicE0xWV9sY3dSS2JVSUw5ZUlxbU9uVDJGcWxPaXlhaVRoeEt4SVhERzZMS0JCOFJVaW5UWDJiWFl0TjNOeTBzM2V6WldkaFpFVA?oc=5",
           "collection": "public_rss"
         }
       ],
