@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-21T06:56:59.587209+00:00",
+    "lastAttemptAt": "2026-12-22T07:20:39.409237+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-21T06:56:59.587209+00:00"
+    "fetchedAt": "2026-12-22T07:20:39.409237+00:00"
   },
   "platforms": [
     {
@@ -27,7 +27,7 @@
       "stage": "国际化已宣布 · 香港版规划中",
       "stageTone": "planned",
       "channel": "现有 App；国际版与香港版为计划",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "summary": "已宣布启动国际化，香港版规划加入跨境就医、预约与跨境商保直付；国际版的实际上线范围仍需后续核验。",
       "highlights": [
         "国际版规划",
@@ -52,6 +52,36 @@
           "summary": "公开报道介绍大湾区跨境商保理赔方案，可作为观察阿福后续香港跨境服务与保险支付衔接的前置动态；不据此推断国际版已经上线。",
           "source": "星岛环球网",
           "url": "https://m.stnn.cc/c/2026-01-25/4033130.shtml"
+        },
+        {
+          "date": "2026-12-22",
+          "displayDate": "2026-12-22",
+          "type": "APP／产品进展",
+          "title": "郑州人，你的家庭医生上线了 - 大河财立方",
+          "summary": "郑州人，你的家庭医生上线了 大河财立方",
+          "source": "大河财立方",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kZHpLbW5wZXdYclM0NWJWeElGamdXb21TNVoxRXJHdWFkSDJCRHRra1o1a05BMkhnajZkcm41SnQ1dHNBT2VoYUdfNWpRaktHdjFfRE95VQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "上海市人民政府新闻办公室 - 上海市人民政府新闻办公室",
+          "summary": "上海市人民政府新闻办公室 上海市人民政府新闻办公室",
+          "source": "上海市人民政府新闻办公室",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjFJRk1McnVGS0thRUZHMXNiRkh5T2lmamFIZGU1RmpScGlIcHA0VHV6bGhXWGxRYTRCeVljT19DbmdXbll1VlJfamRaRWlfV1B6T3pFaktIRlZVTU5OcVVpRUxxMmZCUmN6VW44SzhvekNDNF81bDY3czZRQVlSeXhvdFFfdXpyZ20zazIyMDlZUEVJRjNrQ2pB?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-20",
+          "displayDate": "2026-12-20",
+          "type": "平台新闻",
+          "title": "飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家 - 上观新闻",
+          "summary": "飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家 上观新闻",
+          "source": "上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBERGZyTGc4OGRsaGxTX2FzaktmSzkzb2I3UUd0MHlZMGZva3B3N2NubW50ekVtcWZmSF9iTFFRSElCc1pvRFh2TjR2OVhqVGJGUWJpTTlyZHRLYTRXc2c?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-18",
@@ -102,36 +132,6 @@
           "source": "手机新浪网",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYRlR5Y1N4NUxoWjFoWllweW1BTWFTdmFvbE84SHFSM0hnWmpEX1J0OXhWRkZ3ZWtUSVlhVERHdkZ6YnVJWHBXejBKX2NwNjBsWEtzSTVaVVdzb0pPTlVXS0t4UQ?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-14",
-          "displayDate": "2026-12-14",
-          "type": "平台新闻",
-          "title": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ - 创业邦",
-          "summary": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ 创业邦",
-          "source": "创业邦",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3VWZ3WXNXZTllUG12Qk5qUWZPRG9SZTdPc2dKSnJFUUJzZzBWbXd1NzVrb0E1Wkd2SHZzT3hrZjZ4RkwyZ29iV2ZQYWRwbHpQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-11",
-          "displayDate": "2026-12-11",
-          "type": "平台新闻",
-          "title": "无屏AI健康手环压至199元 蚂蚁阿福背后的战略布局深度解析 - 36Kr",
-          "summary": "无屏AI健康手环压至199元 蚂蚁阿福背后的战略布局深度解析 36Kr",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wa3JHN3ZCTzZkNGtKTTMxcGpUc1BfRnVhLUFxQWstTWxIbTBjbUZIekZRcHRhNTVOY2tvbkVhMDRWd2tDU0l4elNGUzVpQW1PelEw?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-11",
-          "displayDate": "2026-12-11",
-          "type": "平台新闻",
-          "title": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ - 36Kr",
-          "summary": "把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？ 36Kr",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LMVBtSlBVOVBkaDRNSWxoLUxKMlFFSVNvNG5jSkdqeXo4VnozeHZJeXRsZFJUTkxJYVBKcTZUX2xDcjZiZ1k2R1JNM1V5dw?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -160,7 +160,7 @@
       "stage": "国内及海外多端已上线",
       "stageTone": "live",
       "channel": "国内 iOS、海外 iOS、海外 Google 版本",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
       "highlights": [
         "多端已上线",
@@ -185,6 +185,36 @@
           "summary": "公开报道显示，国内 iOS、海外 iOS 与海外 Google 版本均已上线；首批重点服务卡塔尔、阿联酋、哈萨克斯坦、印度尼西亚等市场，并覆盖中东、中亚、东南亚及蒙古国等区域。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - 潮起网",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ 潮起网",
+          "source": "潮起网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaWDI1Rnl4STEzMnR5QTJldkRSbXpCLW1kamZvQndsZnEtQUM4WkJmV3p0bzZobWVWS2dyaDhNUkdEaGdoLTMyV1ltSVZvd0JxUEpXY3FoQ3d3Y2FxQzFrTXRjaw?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "外国患者赴华求医需求增长，创新疗法可及性成吸引力，支付签证等环节仍待打通 - 虎嗅网",
+          "summary": "外国患者赴华求医需求增长，创新疗法可及性成吸引力，支付签证等环节仍待打通 虎嗅网",
+          "source": "虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GZFR1NDZ5MzdkQ3BHcGlMV0xIMC04M3Z1Vm0ybUd1QUJlbjd2MllQbWtHU1VqYTMtTXY1ZDE3TnhGR250bFl5UDZWcC1scjU3dDBPYQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程京东蚂蚁字节齐入局，中国跨境医疗为何升温？ - Dosya Haber",
+          "summary": "携程京东蚂蚁字节齐入局，中国跨境医疗为何升温？ Dosya Haber",
+          "source": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVcDR1OWZCQW9aVEtYdURtTkN2b250THdIM0NuS3doeUxPWWZlYkVmYUMzcThaTjc4R0xwa0dWelFSamRldGFJRHNrYjJmcDYxTlhaSG9VajFlRV9ZeGFaTWhEZXQ?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-18",
@@ -235,36 +265,6 @@
           "source": "Moomoo",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUpjYk5vUm9OZS00cnZWYTlUby1hMDgwa3h4a2w4THRFZnpaNFVha1F5LURZakFBQ28yNXlGUGQwNFRvM1kzbTNVZHNUMmdhdVNvNmlBNUVFaDRaTTl2Rmw0anF5Y3lIX0NmMGdmN2Q4a3BqNVVxM3I5bzJuSnNPa21NTWNjS2xuVE9qM3dpbzE4a3QxYjM3STdHNDF2RXNrRmRPM3lKbzM5ck0xdTM2el9mcFQ1bXRyT3hYclZhdUpiNVpQQmtFRnFzMk0wNWdRVEZSYg?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-10",
-          "displayDate": "2026-12-10",
-          "type": "APP／产品进展",
-          "title": "JD Health International Stock Advances 4.3% in Hong Kong - 富途牛牛",
-          "summary": "JD Health International Stock Advances 4.3% in Hong Kong 富途牛牛",
-          "source": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3lxTmRvdTN0VmthMEtKRU1sVnA1Q0dIOUhoRktRVjhUMHhROS1ZVUdxRzVzZkUtd1RNVWs0dThGZEozQ1NqM0p1OGVaTllBX1dWcUJoU2pnTHBNbFhyYjVobVdkWHplQ1hLdGNGWEt4cHdrZFBSbTUwUnVhLVpleS03N0F6TnNSZXFEOWh6VjBuV3loNW9EcWF6RQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-10",
-          "displayDate": "2026-12-10",
-          "type": "APP／产品进展",
-          "title": "JD Health International Stock Advances 4.3% in Hong Kong - Moomoo",
-          "summary": "JD Health International Stock Advances 4.3% in Hong Kong Moomoo",
-          "source": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2p4QXpoRDA2UExIb0U4amtkYjI1MTR0Z24tRE5oYlNCOWlrVXY5LXBqUzJVMXFZU3JtMUx6VFJNamVDZ01rUnp3ZWRvbEFTaGx6ekhDeFk0NGM1VzZSVUVhVFB6S3pqTHZWQTJjRXRoTE9iNUFFRm40N1ktRWdMTjlVWm41d0t3NS1Ib0NpZVo2QU9GcUMtd1FDUFZrTGMxSS1FTjRoNA?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-09",
-          "displayDate": "2026-12-09",
-          "type": "APP／产品进展",
-          "title": "JD Health International Stock Slides 2.6% in Hong Kong - 富途牛牛",
-          "summary": "JD Health International Stock Slides 2.6% in Hong Kong 富途牛牛",
-          "source": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUhpWkE2ak1QYktXa1FZNktJUkZ1MzlfTVBGUUhXaXBURDZfdXc4b044M0F6VHZqRy0ydk1oMWQxaEZaUW5nN081MzAySTNERy1qTVkyUDZQVHBxWW8wOTNlNldQMGxyNEQ5UV9KMEFzb2FzbG5GTFVneEktd2lCVjlDRDd2UXNlY1dZR3hZMkYtaDlOcFpZaQ?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -293,7 +293,7 @@
       "stage": "深圳地区试点",
       "stageTone": "pilot",
       "channel": "H5／小程序扫码接入，无需下载 App",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
       "highlights": [
         "深圳试点",
@@ -318,6 +318,36 @@
           "summary": "公开展会报道将其定位为面向在华外籍人士的医疗服务，提供线上音视频问诊、专车接送和线下全程陪诊，并明确深圳地区试点口径。",
           "source": "经济观察网",
           "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - 潮起网",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ 潮起网",
+          "source": "潮起网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaWDI1Rnl4STEzMnR5QTJldkRSbXpCLW1kamZvQndsZnEtQUM4WkJmV3p0bzZobWVWS2dyaDhNUkdEaGdoLTMyV1ltSVZvd0JxUEpXY3FoQ3d3Y2FxQzFrTXRjaw?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程京东蚂蚁字节齐入局，中国跨境医疗为何升温？ - Dosya Haber",
+          "summary": "携程京东蚂蚁字节齐入局，中国跨境医疗为何升温？ Dosya Haber",
+          "source": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVcDR1OWZCQW9aVEtYdURtTkN2b250THdIM0NuS3doeUxPWWZlYkVmYUMzcThaTjc4R0xwa0dWelFSamRldGFJRHNrYjJmcDYxTlhaSG9VajFlRV9ZeGFaTWhEZXQ?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "AXA安盛与平安健康险及金融壹账通宣布战略合作 携手打造跨境就医更优体验 - 每日经济新闻",
+          "summary": "AXA安盛与平安健康险及金融壹账通宣布战略合作 携手打造跨境就医更优体验 每日经济新闻",
+          "source": "每日经济新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01VlRWOTM5UGlQTTRJUThYS1pKU2tVTVM3VDA1dE5YYm5OcjB1TFhEWkM0Rl9tOElGa2tyQ1YwZmdWdTBaMXRBbnN0Y1RPYjNnRWtRb2gxU19BQ2V6d0JHMmYwNHp0dw?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-18",
@@ -367,36 +397,6 @@
           "summary": "保险业护航APEC深圳峰会多家保险机构以专业服务筑牢安全屏障|深圳市|亚太|平安|亚太经合组织|广东省_新浪新闻 新浪网",
           "source": "新浪网",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6WHdSR040Y2I4NHd2bk1IQ0VROWN3eG5VeXp6ZWwydC1NX3pPdDNKNDRvMEh6LTh3VXZsNzVzSUItTjAyZUVWR1JlcnVKdTEtUndadm8yaG9KYUZoMU9HN0JtcHN1ZFZ5YzlkUUcyS3lfQQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-15",
-          "displayDate": "2026-11-15",
-          "type": "平台新闻",
-          "title": "中国平安成为2026年亚太经合组织（APEC）第三十三次领导人非正式会议官方赞助商 - 新浪财经",
-          "summary": "中国平安成为2026年亚太经合组织（APEC）第三十三次领导人非正式会议官方赞助商 新浪财经",
-          "source": "新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZTlEdElYV1JYdWJVUDdQQmIzX3R2bVkzZFFuUWFuTWFiYnJRZXhlbTY0UGd5Q3pZUW9PckxXODhEak1LUWJWQlZQSkFHa3JjWWM5QlBaelY4a3F1V0ZCalNRQkRELVFndkxPNWxBV1dFb0FyZEE?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-13",
-          "displayDate": "2026-11-13",
-          "type": "平台新闻",
-          "title": "中国平安拿下APEC唯一保险赞助，排面拉满 - 电商派",
-          "summary": "中国平安拿下APEC唯一保险赞助，排面拉满 电商派",
-          "source": "电商派",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zYlo0Nkh0RnJCcExLeVV3enhxSE1TTUlKY2dBN1RjcmFmWmZ1T1JJQVhrazJDYTlhOFNuQi1yblVyUThCb1k2YlZ0Vi1NZGJJU1FLdGh1aFFtanNfcUFYNw?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-12",
-          "displayDate": "2026-11-12",
-          "type": "平台新闻",
-          "title": "刘强东放大招，盯上「来华就医」的跨境生意 - 投资界",
-          "summary": "刘强东放大招，盯上「来华就医」的跨境生意 投资界",
-          "source": "投资界",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85blE2LVhNXzJMeWlKZkczLUZWS2lCbERKa19EVnF3YW0wbFJKak5kTkpGVlZ5UTFteGV5TEh6VVhjZ0xTZEpXb1AxSEY1SmdiRTFkMmtR?oc=5",
           "collection": "public_rss"
         }
       ],

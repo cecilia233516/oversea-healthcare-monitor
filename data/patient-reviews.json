@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T06:59:31.290175+00:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T07:23:37.600673+00:00",
   "baseline": false,
-  "translation_status": "unconfigured",
+  "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 5,
-    "cached": 1,
+    "refreshed": 1,
+    "cached": 5,
     "intervalHours": 48.0
   },
   "items": [
@@ -426,7 +426,7 @@
             }
           ],
           "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -680,7 +680,7 @@
             }
           ],
           "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -722,7 +722,7 @@
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
           "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -907,7 +907,7 @@
             }
           ],
           "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1038,7 +1038,7 @@
       "reviewCount": 17369,
       "ratingDelta": 0.0,
       "reviewCountDelta": 15,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1085,7 +1085,7 @@
             }
           ],
           "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1171,7 +1171,7 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1608,
+      "reviewCount": 1609,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
       "newReviewCount": 0,
@@ -1189,10 +1189,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1608,
+          "reviewCount": 1609,
           "ratingDelta": 0.0,
           "reviewCountDelta": 1,
-          "previousDate": "2026-12-17",
+          "previousDate": "2026-12-20",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1223,10 +1223,15 @@
               "date": "2026-12-20",
               "rating": 3.6,
               "reviewCount": 1608
+            },
+            {
+              "date": "2026-12-22",
+              "rating": 3.6,
+              "reviewCount": 1609
             }
           ],
-          "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-22T07:23:37.600673+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1289,7 +1294,7 @@
             }
           ],
           "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1661,7 +1666,7 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1847,7 +1852,7 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1889,7 +1894,7 @@
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
       "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -2024,7 +2029,7 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2151,7 +2156,7 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2204,10 +2209,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1608,
+      "reviewCount": 1609,
       "ratingDelta": 0.0,
       "reviewCountDelta": 1,
-      "previousDate": "2026-12-17",
+      "previousDate": "2026-12-20",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2238,10 +2243,15 @@
           "date": "2026-12-20",
           "rating": 3.6,
           "reviewCount": 1608
+        },
+        {
+          "date": "2026-12-22",
+          "rating": 3.6,
+          "reviewCount": 1609
         }
       ],
-      "fetchedAt": "2026-12-20T05:58:26.661123+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-22T07:23:37.600673+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2287,7 +2297,7 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2407,7 +2417,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-21T06:59:31.290175+00:00",
       "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -17072,7 +17082,7 @@
     {
       "entity": "Bangkok Hospital Group",
       "location": "Bangkok Heart Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Bumrungrad International Hospital']"
+      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
     },
     {
       "entity": "Bangkok Hospital Group",
