@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T07:23:37.600673+00:00",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T06:57:48.585053+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 1,
-    "cached": 5,
+    "refreshed": 0,
+    "cached": 6,
     "intervalHours": 48.0
   },
   "items": [
@@ -1231,7 +1231,7 @@
             }
           ],
           "fetchedAt": "2026-12-22T07:23:37.600673+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -2251,7 +2251,7 @@
         }
       ],
       "fetchedAt": "2026-12-22T07:23:37.600673+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {

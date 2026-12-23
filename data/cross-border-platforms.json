@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-22T07:20:39.409237+00:00",
+    "lastAttemptAt": "2026-12-23T06:55:16.601724+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-22T07:20:39.409237+00:00"
+    "fetchedAt": "2026-12-23T06:55:16.601724+00:00"
   },
   "platforms": [
     {
@@ -217,6 +217,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - QQ News",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ QQ News",
+          "source": "QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRWJyMVY0Y3pqcHV2dHd1UkxqRXY5X2xZTFkzMGdWSjREX3lwZUVncHRLUWhpcVlBbG0zbV84Q20zZ2lYc1U2dk5ITG5OWmRaNXVRWHJB?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-18",
           "displayDate": "2026-12-18",
           "type": "平台新闻",
@@ -254,16 +264,6 @@
           "summary": "美年健康集团入选2026全球最具影响力100家AI医疗医药公司 雪球",
           "source": "雪球",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbFh0cDRfTHlfTWN0QnVQMGlSV0J1Y1E2WkthUjFGT29LZjQxQ3RxOVVxdVYtNjNoQ2tENzkxMWxadlh2VmFQT2RSM1k0dmtn?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-11",
-          "displayDate": "2026-12-11",
-          "type": "APP／产品进展",
-          "title": "JD Health International Stock Rallies 1.7% in Hong Kong - Moomoo",
-          "summary": "JD Health International Stock Rallies 1.7% in Hong Kong Moomoo",
-          "source": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUpjYk5vUm9OZS00cnZWYTlUby1hMDgwa3h4a2w4THRFZnpaNFVha1F5LURZakFBQ28yNXlGUGQwNFRvM1kzbTNVZHNUMmdhdVNvNmlBNUVFaDRaTTl2Rmw0anF5Y3lIX0NmMGdmN2Q4a3BqNVVxM3I5bzJuSnNPa21NTWNjS2xuVE9qM3dpbzE4a3QxYjM3STdHNDF2RXNrRmRPM3lKbzM5ck0xdTM2el9mcFQ1bXRyT3hYclZhdUpiNVpQQmtFRnFzMk0wNWdRVEZSYg?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -350,6 +350,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-21",
+          "displayDate": "2026-12-21",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - QQ News",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ QQ News",
+          "source": "QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FRWJyMVY0Y3pqcHV2dHd1UkxqRXY5X2xZTFkzMGdWSjREX3lwZUVncHRLUWhpcVlBbG0zbV84Q20zZ2lYc1U2dk5ITG5OWmRaNXVRWHJB?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-18",
           "displayDate": "2026-12-18",
           "type": "平台新闻",
@@ -387,16 +397,6 @@
           "summary": "一只候鸟，一位远方的客人，和一份承诺约定 经济观察网",
           "source": "经济观察网",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90My1BUS1lUEdMbExSWjZudWVxTlhMTDVLOGkxLUJsV3k2cGRRT29RNkd2d0hQWHhUMDN3RUc4OVFiTlpZYWQyUDhBZXRuUzFESmJ0YXJn?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-18",
-          "displayDate": "2026-11-18",
-          "type": "平台新闻",
-          "title": "保险业护航APEC深圳峰会多家保险机构以专业服务筑牢安全屏障|深圳市|亚太|平安|亚太经合组织|广东省_新浪新闻 - 新浪网",
-          "summary": "保险业护航APEC深圳峰会多家保险机构以专业服务筑牢安全屏障|深圳市|亚太|平安|亚太经合组织|广东省_新浪新闻 新浪网",
-          "source": "新浪网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6WHdSR040Y2I4NHd2bk1IQ0VROWN3eG5VeXp6ZWwydC1NX3pPdDNKNDRvMEh6LTh3VXZsNzVzSUItTjAyZUVWR1JlcnVKdTEtUndadm8yaG9KYUZoMU9HN0JtcHN1ZFZ5YzlkUUcyS3lfQQ?oc=5",
           "collection": "public_rss"
         }
       ],
