@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-23T06:55:16.601724+00:00",
+    "lastAttemptAt": "2026-12-24T07:05:34.326693+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-23T06:55:16.601724+00:00"
+    "fetchedAt": "2026-12-24T07:05:34.326693+00:00"
   },
   "platforms": [
     {
@@ -293,7 +293,7 @@
       "stage": "深圳地区试点",
       "stageTone": "pilot",
       "channel": "H5／小程序扫码接入，无需下载 App",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
       "highlights": [
         "深圳试点",
@@ -318,6 +318,16 @@
           "summary": "公开展会报道将其定位为面向在华外籍人士的医疗服务，提供线上音视频问诊、专车接送和线下全程陪诊，并明确深圳地区试点口径。",
           "source": "经济观察网",
           "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
+        },
+        {
+          "date": "2026-12-23",
+          "displayDate": "2026-12-23",
+          "type": "平台新闻",
+          "title": "金融壹账通携手平安健康险与AXA安盛达成战略合作 以科技助力跨境医疗服务 - 中宏网",
+          "summary": "金融壹账通携手平安健康险与AXA安盛达成战略合作 以科技助力跨境医疗服务 中宏网",
+          "source": "中宏网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EdmNRMFBrX2FDZHRWMGxrelBOT0NaeGVGZ3A0Ml9qLUFWRV9IOEo0ckJPX0t1Z0xBRENDSnc5SksyRW1ySVdIOGpWTVpGT1R1VXFtT1dZMUczdXdXcmVsYXpn?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-21",
@@ -387,16 +397,6 @@
           "summary": "一只候鸟，一位远方的客人，和一份承诺约定 中国平安的APEC时间：30秒、15分钟，与20年 经济观察网",
           "source": "经济观察网",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02TEh3a1B5N3hKeDUwN3ljNjZab01VXzgzcmRJTW9CaDk1c2RjTGpEaHNWYVJKZ3FKcUZjSkJsVFVTQ2hWQl8yWEpZQ2ZMdUJXempCVFJ3?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-23",
-          "displayDate": "2026-11-23",
-          "type": "平台新闻",
-          "title": "一只候鸟，一位远方的客人，和一份承诺约定 - 经济观察网",
-          "summary": "一只候鸟，一位远方的客人，和一份承诺约定 经济观察网",
-          "source": "经济观察网",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90My1BUS1lUEdMbExSWjZudWVxTlhMTDVLOGkxLUJsV3k2cGRRT29RNkd2d0hQWHhUMDN3RUc4OVFiTlpZYWQyUDhBZXRuUzFESmJ0YXJn?oc=5",
           "collection": "public_rss"
         }
       ],

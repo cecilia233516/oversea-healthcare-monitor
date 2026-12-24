@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T06:57:48.585053+00:00",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T07:08:06.754091+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 0,
-    "cached": 6,
+    "refreshed": 5,
+    "cached": 1,
     "intervalHours": 48.0
   },
   "items": [
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-18",
+          "previousDate": "2026-12-21",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -423,10 +423,15 @@
               "date": "2026-12-21",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-24",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -646,7 +651,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-18",
+          "previousDate": "2026-12-21",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -677,10 +682,15 @@
               "date": "2026-12-21",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-24",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -722,7 +732,7 @@
           ],
           "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
           "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
+          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-dksdzzlw/places.json  (opens in Excel or Google Sheets)"
         },
         {
           "key": "b0e4ff6b92a62b6e",
@@ -873,7 +883,7 @@
           "reviewCount": 801,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-18",
+          "previousDate": "2026-12-21",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -904,10 +914,15 @@
               "date": "2026-12-21",
               "rating": 3.9,
               "reviewCount": 801
+            },
+            {
+              "date": "2026-12-24",
+              "rating": 3.9,
+              "reviewCount": 801
             }
           ],
-          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1035,9 +1050,9 @@
       "note": "",
       "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17369,
+      "reviewCount": 17388,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 15,
+      "reviewCountDelta": 19,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1053,10 +1068,10 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17369,
+          "reviewCount": 17388,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 15,
-          "previousDate": "2026-12-18",
+          "reviewCountDelta": 19,
+          "previousDate": "2026-12-21",
           "snapshots": [
             {
               "date": "2026-12-09",
@@ -1082,10 +1097,15 @@
               "date": "2026-12-21",
               "rating": 4.7,
               "reviewCount": 17369
+            },
+            {
+              "date": "2026-12-24",
+              "rating": 4.7,
+              "reviewCount": 17388
             }
           ],
-          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1244,9 +1264,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 706,
+      "reviewCount": 707,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 2,
+      "reviewCountDelta": 1,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1262,10 +1282,10 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 706,
+          "reviewCount": 707,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 2,
-          "previousDate": "2026-12-18",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-21",
           "snapshots": [
             {
               "date": "2026-12-10",
@@ -1291,10 +1311,15 @@
               "date": "2026-12-21",
               "rating": 3.4,
               "reviewCount": 706
+            },
+            {
+              "date": "2026-12-24",
+              "rating": 3.4,
+              "reviewCount": 707
             }
           ],
-          "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1632,7 +1657,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-18",
+      "previousDate": "2026-12-21",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1663,10 +1688,15 @@
           "date": "2026-12-21",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-24",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1818,7 +1848,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-18",
+      "previousDate": "2026-12-21",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1849,10 +1879,15 @@
           "date": "2026-12-21",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-24",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1894,7 +1929,7 @@
       ],
       "fetchedAt": "2026-12-14T15:22:51.899131+00:00",
       "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-dksdzzlw/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "key": "b0e4ff6b92a62b6e",
@@ -1995,7 +2030,7 @@
       "reviewCount": 801,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-18",
+      "previousDate": "2026-12-21",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2026,10 +2061,15 @@
           "date": "2026-12-21",
           "rating": 3.9,
           "reviewCount": 801
+        },
+        {
+          "date": "2026-12-24",
+          "rating": 3.9,
+          "reviewCount": 801
         }
       ],
-      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2124,10 +2164,10 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17369,
+      "reviewCount": 17388,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 15,
-      "previousDate": "2026-12-18",
+      "reviewCountDelta": 19,
+      "previousDate": "2026-12-21",
       "snapshots": [
         {
           "date": "2026-12-09",
@@ -2153,10 +2193,15 @@
           "date": "2026-12-21",
           "rating": 4.7,
           "reviewCount": 17369
+        },
+        {
+          "date": "2026-12-24",
+          "rating": 4.7,
+          "reviewCount": 17388
         }
       ],
-      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2265,10 +2310,10 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 706,
+      "reviewCount": 707,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 2,
-      "previousDate": "2026-12-18",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-21",
       "snapshots": [
         {
           "date": "2026-12-10",
@@ -2294,10 +2339,15 @@
           "date": "2026-12-21",
           "rating": 3.4,
           "reviewCount": 706
+        },
+        {
+          "date": "2026-12-24",
+          "rating": 3.4,
+          "reviewCount": 707
         }
       ],
-      "fetchedAt": "2026-12-21T06:59:31.290175+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-24T07:08:06.754091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2684,7 +2734,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2708,7 +2758,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -10377,7 +10427,7 @@
       "locationKey": "5836269e19e58778",
       "rating": 5.0,
       "publishedAt": "2026-11-30T14:58:25Z",
-      "relativeDate": "2 weeks ago",
+      "relativeDate": "3 weeks ago",
       "lastEditedAt": null,
       "text": "We recently visited Fortis Hospital, Gurgaon, for my wife's OPD consultation with Dr. Mamta Pattnayak, Additional Director – Obstetrics & Gynaecology, and had a wonderful experience.\n\nDr. Mamta is truly a fantastic and highly professional doctor. She gave us ample time, patiently addressed all our queries and concerns, and, most importantly, counselled my wife with great care, empathy, and understanding.\n\nIt is rare to come across a doctor who combines such exceptional clinical professionalism with a compassionate and patient-centric approach.\nWe are extremely satisfied with the consultation and truly appreciate the time and attention she devoted to us.\n\nThank you, Dr. Mamta Pattnayak, for the excellent consultation and reassuring experience. Highly recommended!",
       "textZh": "",
@@ -10388,7 +10438,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wRExYUlNSWGR6TlRGbll6WmZabWxCU0UxR04yYxAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpDLXRSRXdzNTFnYzZfZmlBSE1GN2c%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -15966,7 +16016,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20weGQzRlFORkJXUW0xR05GOVpZbEpqYkVNMFltYxAB!2m1!1s0x0:0x68733fd8e885ed0c!3m1!1s2@1:CAIQACodChtycF9oOm0xd3FQNFBWQm1GNF9ZYlJjbEM0Ymc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16145,7 +16195,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSMGJ6aGFjRUYyZVVSaWRGTndOMlphTWxSUFFsRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOkR0bzhacEF2eURidFNwN2ZaMlRPQlE%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -16190,7 +16240,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wZmFtRmlVV1JwYlMxUkxXcE5Ra2wxTmxwUGQwRRAB!2m1!1s0x0:0x40efdcb0f71e7d9a!3m1!1s2@1:CAIQACodChtycF9oOmpfamFiUWRpbS1RLWpNQkl1NlpPd0E%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-15T20:05:13.711317+00:00",
+      "lastSeenAt": "2026-12-24T07:08:06.754091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -17082,7 +17132,7 @@
     {
       "entity": "Bangkok Hospital Group",
       "location": "Bangkok Heart Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Heart Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Hospital', 'Bangkok International Hospital', 'Bangkok Heart Center Co.,Ltd.', 'The Bangkok Christian Hospital', 'Longa Heart Health Medical Center']"
+      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-dksdzzlw/places.json  (opens in Excel or Google Sheets)"
     },
     {
       "entity": "Bangkok Hospital Group",
