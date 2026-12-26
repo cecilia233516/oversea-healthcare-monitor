@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-25",
-  "fetched_at": "2026-12-25T07:29:50.092184+00:00",
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T07:02:44.427276+00:00",
   "baseline": false,
   "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 2,
-    "cached": 5,
+    "refreshed": 1,
+    "cached": 7,
     "intervalHours": 48.0
   },
   "items": [
@@ -630,10 +630,10 @@
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
       "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4980,
+      "reviewCount": 4968,
       "ratingDelta": null,
-      "reviewCountDelta": 4,
-      "newReviewCount": 0,
+      "reviewCountDelta": -16,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
       "locations": [
@@ -736,7 +736,7 @@
             }
           ],
           "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -750,10 +750,10 @@
           "address": "Bangkok Cancer Hospital Wattanosoth, 85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Cancer%20Hospital%20Wattanosoth&query_place_id=ChIJhXoPmVue4jARSlG4mFTTBTs",
           "rating": 4.9,
-          "reviewCount": 632,
+          "reviewCount": 620,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 8,
-          "previousDate": "2026-12-08",
+          "reviewCountDelta": -12,
+          "previousDate": "2026-12-16",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -764,11 +764,16 @@
               "date": "2026-12-16",
               "rating": 4.9,
               "reviewCount": 632
+            },
+            {
+              "date": "2026-12-26",
+              "rating": 4.9,
+              "reviewCount": 620
             }
           ],
-          "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-          "status": "stale",
-          "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
+          "fetchedAt": "2026-12-26T07:02:44.427276+00:00",
+          "status": "ok",
+          "error": ""
         },
         {
           "key": "1152681fb042188c",
@@ -1199,7 +1204,7 @@
       "reviewCount": 1615,
       "ratingDelta": 0.0,
       "reviewCountDelta": 6,
-      "newReviewCount": 1,
+      "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1261,7 +1266,7 @@
             }
           ],
           "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1360,7 +1365,7 @@
           "reviewCountDelta": null,
           "snapshots": [],
           "status": "stale",
-          "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-huqc6nor/places.json  (opens in Excel or Google Sheets)"
+          "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
         },
         {
           "key": "7a0f67eafb1f76d8",
@@ -1943,7 +1948,7 @@
         }
       ],
       "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1957,10 +1962,10 @@
       "address": "Bangkok Cancer Hospital Wattanosoth, 85 Soi Phetchaburi 47 Yaek 10, Bang Kapi, Huai Khwang, Bangkok 10310",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Cancer%20Hospital%20Wattanosoth&query_place_id=ChIJhXoPmVue4jARSlG4mFTTBTs",
       "rating": 4.9,
-      "reviewCount": 632,
+      "reviewCount": 620,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 8,
-      "previousDate": "2026-12-08",
+      "reviewCountDelta": -12,
+      "previousDate": "2026-12-16",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1971,11 +1976,16 @@
           "date": "2026-12-16",
           "rating": 4.9,
           "reviewCount": 632
+        },
+        {
+          "date": "2026-12-26",
+          "rating": 4.9,
+          "reviewCount": 620
         }
       ],
-      "fetchedAt": "2026-12-15T20:05:13.711317+00:00",
-      "status": "stale",
-      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
+      "fetchedAt": "2026-12-26T07:02:44.427276+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "1152681fb042188c",
@@ -2316,7 +2326,7 @@
         }
       ],
       "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2381,7 +2391,7 @@
       "reviewCountDelta": null,
       "snapshots": [],
       "status": "stale",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-huqc6nor/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "key": "7a0f67eafb1f76d8",
@@ -2467,6 +2477,31 @@
   ],
   "reviews": [
     {
+      "id": "b0e4ff6b92a62b6e:sha256:5ab74bba8523e978ca010b79",
+      "reviewId": "sha256:5ab74bba8523e978ca010b79",
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Cancer Hospital（Bangkok）",
+      "locationKey": "b0e4ff6b92a62b6e",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "2 months ago",
+      "lastEditedAt": null,
+      "text": "Eveyone in W4 is so kind and soft spoken during they stay. I was really impressed with how everyone maintain their smile throughout the day. The treatment and care is also very soft and excellent. The responses are also very quick and attitudes are also very pleasant. Rather than hospital we felt like home. Wish to meet everyone again (But not as nurses/doctors and patient hehe). Have a nice day everyone. From I609.\nทุกคนสู้ๆนะคะ",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "服务态度",
+        "医患沟通",
+        "治疗体验"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Cancer%20Hospital%20Wattanosoth&query_place_id=ChIJhXoPmVue4jARSlG4mFTTBTs",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-26T07:02:44.427276+00:00",
+      "lastSeenAt": "2026-12-26T07:02:44.427276+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
+    {
       "id": "160e975233fdfe76:sha256:0b7a24099e3bcfc4f19f2400",
       "reviewId": "sha256:0b7a24099e3bcfc4f19f2400",
       "entity": "Raffles Medical Group",
@@ -2487,7 +2522,7 @@
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-25T07:29:50.092184+00:00",
       "lastSeenAt": "2026-12-25T07:29:50.092184+00:00",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false
     },
     {
@@ -3082,7 +3117,8 @@
       "locationKey": "b0e4ff6b92a62b6e",
       "rating": 5.0,
       "publishedAt": "2026-12-08T08:45:14Z",
-      "lastEditedAt": "2026-12-08T08:45:14Z",
+      "relativeDate": "2 weeks ago",
+      "lastEditedAt": null,
       "text": "We have been admitted to Bangkok Hospital's W Building (Ward 5) for nearly 9 months now, and the nursing staff's service and hospitality are truly unmatched. They are so friendly, attentive, and kind—they even brought a lovely gift for my mother in law and spent time making her laugh and feel special. Previously, we also stayed twice in the International Building (Ward 5), where the nurses were just as wonderful. Thank you to the entire team for taking such great care of Mumma and always lifting her spirits!",
       "textZh": "",
       "sentiment": "positive",
@@ -3090,9 +3126,9 @@
         "服务态度"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCd1dUaHdUVkJWWlhkbFowODVSUzFMUlZsbmVIYxAB!2m1!1s0x0:0x3b05d35498b8514a!3m1!1s2@1:CAIQACodChtycF9oOlBwWThwTVBVZXdlZ085RS1LRVlneHc%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-26T07:02:44.427276+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -6605,7 +6641,8 @@
       "locationKey": "b0e4ff6b92a62b6e",
       "rating": 5.0,
       "publishedAt": "2026-12-06T06:58:22Z",
-      "lastEditedAt": "2026-12-06T06:58:22Z",
+      "relativeDate": "2 weeks ago",
+      "lastEditedAt": null,
       "text": "My heartfelt gratitude to Dr. Somsak Wankijcharoen( Otolaryngologist), Dr. Jiravadee Chatuthasri (Otolaryngologist), the nursing team of Ward 4W, and all the staff who took such wonderful care of me throughout my postoperative recovery.\n\nYour professionalism, attentiveness, kindness, and warm hospitality truly made a difference. Every gentle word, thoughtful gesture, and reassuring smile helped ease my worries and made my recovery a much more comfortable and positive experience.\n\nThank you not only for your excellent medical care but also for the genuine compassion and warmth you showed me. I truly appreciate everyone’s dedication and am deeply grateful to have been in such caring hands. 🙏🙏🙏❤️❤️❤️",
       "textZh": "",
       "sentiment": "positive",
@@ -6614,9 +6651,9 @@
         "治疗体验"
       ],
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SVWJHTkhSRkZSY25oeFlUZDBibTlGZVdKNGExRRAB!2m1!1s0x0:0x3b05d35498b8514a!3m1!1s2@1:CAIQACodChtycF9oOnRUbGNHRFFRcnhxYTd0bm9FeWJ4a1E%7C%7C?hl=en-US",
-      "source": "Google Maps",
+      "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T11:41:10.402932+00:00",
-      "lastSeenAt": "2026-12-08T11:41:10.402932+00:00",
+      "lastSeenAt": "2026-12-26T07:02:44.427276+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -17090,26 +17127,6 @@
       "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
       "isNew": false,
       "isUpdated": false
-    },
-    {
-      "id": "7f22810aa20227f3:Ci9DQUlRQUNvZENodHljRjlvT210ek5XY3laWFZ1Vm0xbE9VUlhXRWxCTTBoT01sRRAB",
-      "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT210ek5XY3laWFZ1Vm0xbE9VUlhXRWxCTTBoT01sRRAB",
-      "entity": "Mount Elizabeth Hospital",
-      "location": "Mount Elizabeth Hospital（Orchard）",
-      "locationKey": "7f22810aa20227f3",
-      "rating": 5.0,
-      "publishedAt": "2026-06-29T06:43:05Z",
-      "lastEditedAt": "2026-06-29T06:43:05Z",
-      "text": "",
-      "textZh": "",
-      "sentiment": "positive",
-      "themes": [],
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT210ek5XY3laWFZ1Vm0xbE9VUlhXRWxCTTBoT01sRRAB!2m1!1s0x0:0xe3db3f1109109b86!3m1!1s2@1:CAIQACodChtycF9oOmtzNWcyZXVuVm1lOURXWElBM0hOMlE%7C%7C?hl=en-US",
-      "source": "Google Maps",
-      "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "isNew": false,
-      "isUpdated": false
     }
   ],
   "errors": [
@@ -17175,11 +17192,6 @@
     },
     {
       "entity": "Bangkok Hospital Group",
-      "location": "Bangkok Cancer Hospital（Bangkok）",
-      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
-    },
-    {
-      "entity": "Bangkok Hospital Group",
       "location": "Bangkok International Hospital（Brain x Bone, Bangkok）",
       "error": "Bangkok Hospital Group / Bangkok International Hospital（Brain x Bone, Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok International Hospital']"
     },
@@ -17221,7 +17233,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Greams Road, Chennai）",
-      "error": "公开网页采集命令失败：⚠ Incomplete: 1 of 1 tiles or places failed or stopped early, so parts of the area are missing. Rerun later. / saved → /tmp/oversea-reviews-huqc6nor/places.json  (opens in Excel or Google Sheets)"
+      "error": "Apollo Hospitals / Apollo Hospitals（Greams Road, Chennai） 地点核验失败：唯一匹配数=2；候选=['Apollo Hospitals Greams Lane | Hospital in Chennai', 'Apollo One Greams Road Chennai - Hospital in Chennai']"
     },
     {
       "entity": "Apollo Hospitals",
