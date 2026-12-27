@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-27",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-26T07:00:10.690883+00:00",
+    "lastAttemptAt": "2026-12-27T06:53:22.528414+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-26T07:00:10.690883+00:00"
+    "fetchedAt": "2026-12-27T06:53:22.528414+00:00"
   },
   "platforms": [
     {
@@ -227,6 +227,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-20",
+          "displayDate": "2026-12-20",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - Jiemian.com",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ Jiemian.com",
+          "source": "Jiemian.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pcFpzdGRVV3hTUjNvWVRRV0E0MDhBa0hWRkwyOFlyRmg2NGFyMG1rQ291cm9RU3hBR1g4OGRlV3gtVzduN2x4S2hlVjFfV202dUMwVTdTd1o?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-18",
           "displayDate": "2026-12-18",
           "type": "平台新闻",
@@ -254,16 +264,6 @@
           "summary": "2026 Global AI Health 100榜单发布：全球AI医疗的“硬核交锋” 动脉网",
           "source": "动脉网",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GYjl2VzJ0RjAyYXI0SUFKTHZqVk1UWVQyZFF5Ukp5NjZ2dmVqZlJhVGxhZk5HbHVUdV9Yd3Z3Qjl4THBSRVJJ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-14",
-          "displayDate": "2026-12-14",
-          "type": "平台新闻",
-          "title": "美年健康集团入选2026全球最具影响力100家AI医疗医药公司 - 雪球",
-          "summary": "美年健康集团入选2026全球最具影响力100家AI医疗医药公司 雪球",
-          "source": "雪球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbFh0cDRfTHlfTWN0QnVQMGlSV0J1Y1E2WkthUjFGT29LZjQxQ3RxOVVxdVYtNjNoQ2tENzkxMWxadlh2VmFQT2RSM1k0dmtn?oc=5",
           "collection": "public_rss"
         }
       ],
@@ -330,6 +330,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-23",
+          "displayDate": "2026-12-23",
+          "type": "平台新闻",
+          "title": "金融壹账通携手平安健康险，与AXA安盛达成战略合作以科技助力跨境医疗服务_产经_资讯频道 - 信阳新闻网",
+          "summary": "金融壹账通携手平安健康险，与AXA安盛达成战略合作以科技助力跨境医疗服务_产经_资讯频道 信阳新闻网",
+          "source": "信阳新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPTm1QM0NUNHRGQlBUVjh6ZkplNzBMckNuQ3M1cm5NQUhvdjBlZ2hZOE45NWVFcGVySW91WlF2QzhGUTczSlJGUzhNdWxMWjlWQjlCMDI2VkJnaDl6bzhWUg?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-21",
           "displayDate": "2026-12-21",
           "type": "平台新闻",
@@ -370,6 +380,16 @@
           "collection": "public_rss"
         },
         {
+          "date": "2026-12-20",
+          "displayDate": "2026-12-20",
+          "type": "平台新闻",
+          "title": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ - Jiemian.com",
+          "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ Jiemian.com",
+          "source": "Jiemian.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pcFpzdGRVV3hTUjNvWVRRV0E0MDhBa0hWRkwyOFlyRmg2NGFyMG1rQ291cm9RU3hBR1g4OGRlV3gtVzduN2x4S2hlVjFfV202dUMwVTdTd1o?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-18",
           "displayDate": "2026-12-18",
           "type": "平台新闻",
@@ -377,26 +397,6 @@
           "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 手机新浪网",
           "source": "手机新浪网",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52XzladHlBcDF3TS1iYmg5cldoYklxVDh2ejZoSmJwV2FCMl9ScWN3RjF6ZEZXTXh6bUY3QVVuRFpQM2RpeF9TR1RsVlJFS3BidEpHVUwxUEMzWk9YNlJrSUZYY0xldm9GMHdOaERXYjc?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-18",
-          "displayDate": "2026-12-18",
-          "type": "平台新闻",
-          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 新浪财经",
-          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 新浪财经",
-          "source": "新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMWFnNmRGbnpXZ2o2YzlUbmtYRV9PSzVTXzhpczNYQkUxY3U5emdzRjA4ZS1YaUtFanEyaTZ5Tlk2NnlBXzg1bzRma25keXowZFFNb09qMG1YRkVOdVhqcHBoNkI0SlVMeEhvaHpR?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-11-24",
-          "displayDate": "2026-11-24",
-          "type": "平台新闻",
-          "title": "一只候鸟，一位远方的客人，和一份承诺约定 中国平安的APEC时间：30秒、15分钟，与20年 - 经济观察网",
-          "summary": "一只候鸟，一位远方的客人，和一份承诺约定 中国平安的APEC时间：30秒、15分钟，与20年 经济观察网",
-          "source": "经济观察网",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02TEh3a1B5N3hKeDUwN3ljNjZab01VXzgzcmRJTW9CaDk1c2RjTGpEaHNWYVJKZ3FKcUZjSkJsVFVTQ2hWQl8yWEpZQ2ZMdUJXempCVFJ3?oc=5",
           "collection": "public_rss"
         }
       ],
