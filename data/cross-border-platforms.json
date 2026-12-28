@@ -1,18 +1,18 @@
 {
   "meta": {
-    "asOf": "2026-12-27",
+    "asOf": "2026-12-28",
     "publicStatus": "公开资料整理",
     "demoStatus": "演示数据 · 非真实经营指标",
     "demoPeriod": "2026-11-09 至 2026-12-06",
     "demoCurrency": "美元",
     "note": "平台新闻、产品进展与功能状态来自公开报道或官网，保留原始链接。海外投放与使用数据没有采用公开经营口径，当前数值仅用于展示未来的监测界面。",
     "method": "“未披露”仅表示本次检索到的公开资料未说明，不等于平台不支持该功能。规划、试点与已上线状态分开标注。",
-    "lastAttemptAt": "2026-12-27T06:53:22.528414+00:00",
+    "lastAttemptAt": "2026-12-28T07:47:25.416253+00:00",
     "publicProvider": "Google News RSS · 无需密钥",
     "collectionStatus": "ok",
     "collectionErrors": [],
     "publicNote": "公开动态由 RSS 与人工核验资料合并；自动条目请打开来源复核。核心功能与上线状态不凭标题自动变更。",
-    "fetchedAt": "2026-12-27T06:53:22.528414+00:00"
+    "fetchedAt": "2026-12-28T07:47:25.416253+00:00"
   },
   "platforms": [
     {
@@ -27,7 +27,7 @@
       "stage": "国际化已宣布 · 香港版规划中",
       "stageTone": "planned",
       "channel": "现有 App；国际版与香港版为计划",
-      "updated": "2026-12-25",
+      "updated": "2026-12-27",
       "summary": "已宣布启动国际化，香港版规划加入跨境就医、预约与跨境商保直付；国际版的实际上线范围仍需后续核验。",
       "highlights": [
         "国际版规划",
@@ -54,6 +54,16 @@
           "url": "https://m.stnn.cc/c/2026-01-25/4033130.shtml"
         },
         {
+          "date": "2026-12-27",
+          "displayDate": "2026-12-27",
+          "type": "平台新闻",
+          "title": "外国代表想把中国AI带回家 - 央广网",
+          "summary": "外国代表想把中国AI带回家 央广网",
+          "source": "央广网",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ITGZrbVY3S2o4YXZxUDhRLUZwVU1hZW5zMldES1dOcUQtdkRQQ09DUDhiYzNVSDZ3MHp2blJ5WFVvN05kVTR4UWVYZ0pRcUk4VTdXSXR3bVdwbmxQQmFaU1g2eEx3ejZlRWkyQmJOYXQ2N2xUdHl6dmpR?oc=5",
+          "collection": "public_rss"
+        },
+        {
           "date": "2026-12-25",
           "displayDate": "2026-12-25",
           "type": "平台新闻",
@@ -61,6 +71,16 @@
           "summary": "在外滩大会上，我看到下一代健康 AI +硬件的样子 新浪网",
           "source": "新浪网",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFp0MEdWVWMxdVRWUUhEWGdZZzBReGtKMW1MMWR0VTZhM3JCYmJrR2hSVUo3a21XYkNZNzlmYWNHWFRJUE9mMmxwTzB0SUxxTjVFOWlTVWs3ZDhVSVZycXJqVktSY3Bka0JNSmZLYWZkYTRMN1hOSDlHSkpUQ0ZGMFdCM1QxMXFvaTljSmE1UTgtMmpzbkdnWGJkZDhwTW9mSjlYUVhTQ2l3ZXVHdGl0Q1VjdEpfSVAzc2VaaFZoTUNaSlEwY2lNNjFWOWp2cktMa0xTU3lqX3d6dkNyamMwb0lReXI2aFVEU0xyeTdwM3hvRlU2aTVmMFEweWZNT3RuXzVB?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-25",
+          "displayDate": "2026-12-25",
+          "type": "平台新闻",
+          "title": "中国健康ai领跑全球:安诊儿亮相世界卫生大会 蚂蚁阿福用户量全球第一 - 财联社",
+          "summary": "中国健康ai领跑全球:安诊儿亮相世界卫生大会 蚂蚁阿福用户量全球第一 财联社",
+          "source": "财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GSnl6eHpQWGNvZ0k3WVc1WkhOcjUxR2VmaTh3eG1nWTdydUlPeEFLWHN1MTdFcHhHajg2ZG5jNmYxdHpSeWZhcA?oc=5",
           "collection": "public_rss"
         },
         {
@@ -112,26 +132,6 @@
           "source": "ThePaper.cn",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GVmM0YmZVS3VZR2w1Q1FnS0o2aENFNnRvWVg5S3Z5ZzZNZV9oVlFXLWpjWGwyeUNtUG1XMURRRzlycm9fWE93TVhsZklUbDFkUlJ5d1pYTE0xY1dHcVRQSg?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-16",
-          "displayDate": "2026-12-16",
-          "type": "平台新闻",
-          "title": "浙江援藏引入专业健康AI，本地居民能用藏语问“阿福”了 - 川观新闻",
-          "summary": "浙江援藏引入专业健康AI，本地居民能用藏语问“阿福”了 川观新闻",
-          "source": "川观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rR3lpNVFMcTBNR2pHUjNHaWRDMGIycERYaWJTaFFocm96ZWxINTQwT1gtdEpvcllGYU1wRUJyc0xNZERVaW9QVzltMU9kUQ?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-15",
-          "displayDate": "2026-12-15",
-          "type": "平台新闻",
-          "title": "1.5亿用户、四分之一是老人：蚂蚁阿福下场造手环+戒指，图什么？ - AgeClub",
-          "summary": "1.5亿用户、四分之一是老人：蚂蚁阿福下场造手环+戒指，图什么？ AgeClub",
-          "source": "AgeClub",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BY2FVeEFKbndtd0JYc1hxTVpfb0F4V3FpUm9QYUhQWXlkVzU3elk1NEl6dTFNUVBINlA4NXZ0bkNMZWdWR3RPWlNCQS1nUWF0N0pIOUxycw?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -160,7 +160,7 @@
       "stage": "国内及海外多端已上线",
       "stageTone": "live",
       "channel": "国内 iOS、海外 iOS、海外 Google 版本",
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "summary": "JoyDoctor 以来华前、在华期间和归国后的服务链为主线，公开资料已明确多端上线、首批重点市场与双语陪诊等能力。",
       "highlights": [
         "多端已上线",
@@ -185,6 +185,26 @@
           "summary": "公开报道显示，国内 iOS、海外 iOS 与海外 Google 版本均已上线；首批重点服务卡塔尔、阿联酋、哈萨克斯坦、印度尼西亚等市场，并覆盖中东、中亚、东南亚及蒙古国等区域。",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727338.shtml"
+        },
+        {
+          "date": "2026-12-27",
+          "displayDate": "2026-12-27",
+          "type": "平台新闻",
+          "title": "老外开始组团来中国看病了 - 潮起网",
+          "summary": "老外开始组团来中国看病了 潮起网",
+          "source": "潮起网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElZc1lybmMzNmNtSl9iVUxjSHlINVRqWTA5aXg2SHJ0S2M5RnQtemRXSEhiM1ExZ01FU2kySzQxdDlQTnROdHMwNFZIVzlvMmJwOWJJRmFnTXhnNUtKLWJZdw?oc=5",
+          "collection": "public_rss"
+        },
+        {
+          "date": "2026-12-27",
+          "displayDate": "2026-12-27",
+          "type": "平台新闻",
+          "title": "老外开始组团来中国看病了 - 搜狐网",
+          "summary": "老外开始组团来中国看病了 搜狐网",
+          "source": "搜狐网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pRzlUR2tyXzRKUWs0clVlaVBTWXJCZHlEQlJhajBLY294Ym1zQWY5dEpMTXRSWjNEbzdkQ2FhT0x6YmZNQV9naUoyOHlwNHlza2l1TkJ1RGlRODdqQm0ySXlPSjNLOG1rNDVpdm9odmZOcmU3bkNnU3p4SEFWd1k?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-21",
@@ -245,26 +265,6 @@
           "source": "手机新浪网",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52XzladHlBcDF3TS1iYmg5cldoYklxVDh2ejZoSmJwV2FCMl9ScWN3RjF6ZEZXTXh6bUY3QVVuRFpQM2RpeF9TR1RsVlJFS3BidEpHVUwxUEMzWk9YNlJrSUZYY0xldm9GMHdOaERXYjc?oc=5",
           "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-18",
-          "displayDate": "2026-12-18",
-          "type": "平台新闻",
-          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 新浪财经",
-          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 新浪财经",
-          "source": "新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMWFnNmRGbnpXZ2o2YzlUbmtYRV9PSzVTXzhpczNYQkUxY3U5emdzRjA4ZS1YaUtFanEyaTZ5Tlk2NnlBXzg1bzRma25keXowZFFNb09qMG1YRkVOdVhqcHBoNkI0SlVMeEhvaHpR?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-14",
-          "displayDate": "2026-12-14",
-          "type": "APP／产品进展",
-          "title": "2026 Global AI Health 100榜单发布：全球AI医疗的“硬核交锋” - 动脉网",
-          "summary": "2026 Global AI Health 100榜单发布：全球AI医疗的“硬核交锋” 动脉网",
-          "source": "动脉网",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GYjl2VzJ0RjAyYXI0SUFKTHZqVk1UWVQyZFF5Ukp5NjZ2dmVqZlJhVGxhZk5HbHVUdV9Yd3Z3Qjl4THBSRVJJ?oc=5",
-          "collection": "public_rss"
         }
       ],
       "demo": {
@@ -293,7 +293,7 @@
       "stage": "深圳地区试点",
       "stageTone": "pilot",
       "channel": "H5／小程序扫码接入，无需下载 App",
-      "updated": "2026-12-23",
+      "updated": "2026-12-28",
       "summary": "以低门槛扫码入口、多语言实时互译和线上线下衔接为特色；公开资料明确深圳试点、19 种语言及 198 个国家和地区手机号登录支持。",
       "highlights": [
         "深圳试点",
@@ -318,6 +318,16 @@
           "summary": "公开展会报道将其定位为面向在华外籍人士的医疗服务，提供线上音视频问诊、专车接送和线下全程陪诊，并明确深圳地区试点口径。",
           "source": "经济观察网",
           "url": "https://www.eeo.com.cn/2026/0907/1026877.shtml"
+        },
+        {
+          "date": "2026-12-28",
+          "displayDate": "2026-12-28",
+          "type": "平台新闻",
+          "title": "老外开始组团来中国看病了!大厂疯抢外国人的挂号单 - 加拿大新闻网",
+          "summary": "老外开始组团来中国看病了!大厂疯抢外国人的挂号单 加拿大新闻网",
+          "source": "加拿大新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxSWZmZlhjc3hpNl96c2lDTTY0d1oxeUx2ZjBVOFdwODFiUkE5Mm5jakJwSFJjRVgtNldpc1JxSUtFZFZO?oc=5",
+          "collection": "public_rss"
         },
         {
           "date": "2026-12-23",
@@ -387,16 +397,6 @@
           "summary": "携程、字节等巨头相继布局，跨境医疗赛道为何爆火？ Jiemian.com",
           "source": "Jiemian.com",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pcFpzdGRVV3hTUjNvWVRRV0E0MDhBa0hWRkwyOFlyRmg2NGFyMG1rQ291cm9RU3hBR1g4OGRlV3gtVzduN2x4S2hlVjFfV202dUMwVTdTd1o?oc=5",
-          "collection": "public_rss"
-        },
-        {
-          "date": "2026-12-18",
-          "displayDate": "2026-12-18",
-          "type": "平台新闻",
-          "title": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 - 手机新浪网",
-          "summary": "128万外国人来中国看病，互联网大厂争相杀入600亿跨境医疗赛道 手机新浪网",
-          "source": "手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52XzladHlBcDF3TS1iYmg5cldoYklxVDh2ejZoSmJwV2FCMl9ScWN3RjF6ZEZXTXh6bUY3QVVuRFpQM2RpeF9TR1RsVlJFS3BidEpHVUwxUEMzWk9YNlJrSUZYY0xldm9GMHdOaERXYjc?oc=5",
           "collection": "public_rss"
         }
       ],

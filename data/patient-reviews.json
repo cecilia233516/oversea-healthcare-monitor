@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-27",
-  "fetched_at": "2026-12-27T06:55:55.347770+00:00",
+  "date": "2026-12-28",
+  "fetched_at": "2026-12-28T07:49:58.367133+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 5,
-    "cached": 3,
+    "refreshed": 2,
+    "cached": 5,
     "intervalHours": 48.0
   },
   "items": [
@@ -436,7 +436,7 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -635,9 +635,9 @@
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
       "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4968,
+      "reviewCount": 4969,
       "ratingDelta": null,
-      "reviewCountDelta": -16,
+      "reviewCountDelta": -11,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -700,7 +700,7 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -714,10 +714,10 @@
           "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
           "rating": 5.0,
-          "reviewCount": 787,
+          "reviewCount": 788,
           "ratingDelta": 0.0,
-          "reviewCountDelta": -4,
-          "previousDate": "2026-12-14",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-25",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -743,10 +743,15 @@
               "date": "2026-12-25",
               "rating": 5.0,
               "reviewCount": 787
+            },
+            {
+              "date": "2026-12-28",
+              "rating": 5.0,
+              "reviewCount": 788
             }
           ],
-          "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -782,8 +787,8 @@
             }
           ],
           "fetchedAt": "2026-12-26T07:02:44.427276+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
         },
         {
           "key": "1152681fb042188c",
@@ -947,7 +952,7 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1135,7 +1140,7 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1221,9 +1226,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1615,
+      "reviewCount": 1616,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 6,
+      "reviewCountDelta": 1,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1239,10 +1244,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1615,
+          "reviewCount": 1616,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 6,
-          "previousDate": "2026-12-22",
+          "reviewCountDelta": 1,
+          "previousDate": "2026-12-25",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1283,10 +1288,15 @@
               "date": "2026-12-25",
               "rating": 3.6,
               "reviewCount": 1615
+            },
+            {
+              "date": "2026-12-28",
+              "rating": 3.6,
+              "reviewCount": 1616
             }
           ],
-          "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1359,7 +1369,7 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1741,7 +1751,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1937,7 +1947,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1951,10 +1961,10 @@
       "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "rating": 5.0,
-      "reviewCount": 787,
+      "reviewCount": 788,
       "ratingDelta": 0.0,
-      "reviewCountDelta": -4,
-      "previousDate": "2026-12-14",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-25",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1980,10 +1990,15 @@
           "date": "2026-12-25",
           "rating": 5.0,
           "reviewCount": 787
+        },
+        {
+          "date": "2026-12-28",
+          "rating": 5.0,
+          "reviewCount": 788
         }
       ],
-      "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2019,8 +2034,8 @@
         }
       ],
       "fetchedAt": "2026-12-26T07:02:44.427276+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
     },
     {
       "key": "1152681fb042188c",
@@ -2134,7 +2149,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2271,7 +2286,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2324,10 +2339,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1615,
+      "reviewCount": 1616,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 6,
-      "previousDate": "2026-12-22",
+      "reviewCountDelta": 1,
+      "previousDate": "2026-12-25",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2368,10 +2383,15 @@
           "date": "2026-12-25",
           "rating": 3.6,
           "reviewCount": 1615
+        },
+        {
+          "date": "2026-12-28",
+          "rating": 3.6,
+          "reviewCount": 1616
         }
       ],
-      "fetchedAt": "2026-12-25T07:29:50.092184+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2427,7 +2447,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -17239,6 +17259,11 @@
       "entity": "Samitivej Hospitals",
       "location": "Samitivej Sukhumvit Hospital（Bangkok）",
       "error": "Samitivej Hospitals / Samitivej Sukhumvit Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Samitivej Sukhumvit Hospital']"
+    },
+    {
+      "entity": "Bangkok Hospital Group",
+      "location": "Bangkok Cancer Hospital（Bangkok）",
+      "error": "Bangkok Hospital Group / Bangkok Cancer Hospital（Bangkok） 地点核验失败：唯一匹配数=0；候选=['Bangkok Cancer Specialized Hospital']"
     },
     {
       "entity": "Bangkok Hospital Group",
