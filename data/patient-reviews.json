@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T07:49:58.367133+00:00",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T07:57:25.784091+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 2,
-    "cached": 5,
+    "refreshed": 4,
+    "cached": 2,
     "intervalHours": 48.0
   },
   "items": [
@@ -436,8 +436,8 @@
             }
           ],
           "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "cached",
-          "error": ""
+          "status": "stale",
+          "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
         },
         {
           "key": "dda3a43e17857a5a",
@@ -656,7 +656,7 @@
           "reviewCount": 1,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-24",
+          "previousDate": "2026-12-27",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -697,10 +697,15 @@
               "date": "2026-12-27",
               "rating": 5.0,
               "reviewCount": 1
+            },
+            {
+              "date": "2026-12-29",
+              "rating": 5.0,
+              "reviewCount": 1
             }
           ],
-          "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -751,7 +756,7 @@
             }
           ],
           "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -887,9 +892,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.9,
-      "reviewCount": 802,
+      "reviewCount": 804,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
+      "reviewCountDelta": 2,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -905,10 +910,10 @@
           "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
           "rating": 3.9,
-          "reviewCount": 802,
+          "reviewCount": 804,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-24",
+          "reviewCountDelta": 2,
+          "previousDate": "2026-12-27",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -949,10 +954,15 @@
               "date": "2026-12-27",
               "rating": 3.9,
               "reviewCount": 802
+            },
+            {
+              "date": "2026-12-29",
+              "rating": 3.9,
+              "reviewCount": 804
             }
           ],
-          "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1080,9 +1090,9 @@
       "note": "",
       "status": "ok",
       "rating": 4.7,
-      "reviewCount": 17394,
+      "reviewCount": 17401,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 6,
+      "reviewCountDelta": 7,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1098,10 +1108,10 @@
           "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
           "rating": 4.7,
-          "reviewCount": 17394,
+          "reviewCount": 17401,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 6,
-          "previousDate": "2026-12-24",
+          "reviewCountDelta": 7,
+          "previousDate": "2026-12-27",
           "snapshots": [
             {
               "date": "2026-12-09",
@@ -1137,10 +1147,15 @@
               "date": "2026-12-27",
               "rating": 4.7,
               "reviewCount": 17394
+            },
+            {
+              "date": "2026-12-29",
+              "rating": 4.7,
+              "reviewCount": 17401
             }
           ],
-          "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1296,7 +1311,7 @@
             }
           ],
           "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1309,9 +1324,9 @@
       "note": "",
       "status": "ok",
       "rating": 3.4,
-      "reviewCount": 707,
+      "reviewCount": 710,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
+      "reviewCountDelta": 3,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
@@ -1327,10 +1342,10 @@
           "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
           "rating": 3.4,
-          "reviewCount": 707,
+          "reviewCount": 710,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 0,
-          "previousDate": "2026-12-24",
+          "reviewCountDelta": 3,
+          "previousDate": "2026-12-27",
           "snapshots": [
             {
               "date": "2026-12-10",
@@ -1366,10 +1381,15 @@
               "date": "2026-12-27",
               "rating": 3.4,
               "reviewCount": 707
+            },
+            {
+              "date": "2026-12-29",
+              "rating": 3.4,
+              "reviewCount": 710
             }
           ],
-          "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1751,8 +1771,8 @@
         }
       ],
       "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "cached",
-      "error": ""
+      "status": "stale",
+      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
     },
     {
       "key": "dda3a43e17857a5a",
@@ -1903,7 +1923,7 @@
       "reviewCount": 1,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-24",
+      "previousDate": "2026-12-27",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1944,10 +1964,15 @@
           "date": "2026-12-27",
           "rating": 5.0,
           "reviewCount": 1
+        },
+        {
+          "date": "2026-12-29",
+          "rating": 5.0,
+          "reviewCount": 1
         }
       ],
-      "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -1998,7 +2023,7 @@
         }
       ],
       "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2102,10 +2127,10 @@
       "address": "Thonburi Hospital, 34/1 Soi Itsaraphap 44, Ban Chang Lo, Bangkok Noi, Bangkok 10700",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thonburi%20Hospital&query_place_id=ChIJ6zrbEKSZ4jARDO2F6Ng_c2g",
       "rating": 3.9,
-      "reviewCount": 802,
+      "reviewCount": 804,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-24",
+      "reviewCountDelta": 2,
+      "previousDate": "2026-12-27",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2146,10 +2171,15 @@
           "date": "2026-12-27",
           "rating": 3.9,
           "reviewCount": 802
+        },
+        {
+          "date": "2026-12-29",
+          "rating": 3.9,
+          "reviewCount": 804
         }
       ],
-      "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2244,10 +2274,10 @@
       "address": "Sunway Medical Centre, 5, Jalan Lagoon Selatan, Bandar Sunway, 47500 Petaling Jaya, Selangor",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "rating": 4.7,
-      "reviewCount": 17394,
+      "reviewCount": 17401,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 6,
-      "previousDate": "2026-12-24",
+      "reviewCountDelta": 7,
+      "previousDate": "2026-12-27",
       "snapshots": [
         {
           "date": "2026-12-09",
@@ -2283,10 +2313,15 @@
           "date": "2026-12-27",
           "rating": 4.7,
           "reviewCount": 17394
+        },
+        {
+          "date": "2026-12-29",
+          "rating": 4.7,
+          "reviewCount": 17401
         }
       ],
-      "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2391,7 +2426,7 @@
         }
       ],
       "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2405,10 +2440,10 @@
       "address": "Outram Rd, Singapore General Hospital, Singapore 169608",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Singapore%20General%20Hospital&query_place_id=ChIJ1WxMlW8Z2jERlkpUYbEJYFw",
       "rating": 3.4,
-      "reviewCount": 707,
+      "reviewCount": 710,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 0,
-      "previousDate": "2026-12-24",
+      "reviewCountDelta": 3,
+      "previousDate": "2026-12-27",
       "snapshots": [
         {
           "date": "2026-12-10",
@@ -2444,10 +2479,15 @@
           "date": "2026-12-27",
           "rating": 3.4,
           "reviewCount": 707
+        },
+        {
+          "date": "2026-12-29",
+          "rating": 3.4,
+          "reviewCount": 710
         }
       ],
-      "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2603,7 +2643,7 @@
       "locationKey": "7bb20a7ae602f67d",
       "rating": 5.0,
       "publishedAt": null,
-      "relativeDate": "a week ago",
+      "relativeDate": "2 weeks ago",
       "lastEditedAt": null,
       "text": "This was our third time coming into Sunmed and the expectations were far exceeded once again.\n\nSmooth and fast process from children’s emergency up to ward admission. This time we got into the new paeds ward in Tower F. The environment and rooms were colourfully decorated, thus making it an even more comfortable stay.\n\nThank you to Dr Noor Zehan once again and to the nurses in ward 3H especially Ruby and Zahida. Your service and utmost care will be one that we shall remember for a very long time.",
       "textZh": "",
@@ -2615,7 +2655,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-21T06:59:31.290175+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-29T07:57:25.784091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2919,7 +2959,7 @@
       "locationKey": "7bb20a7ae602f67d",
       "rating": 5.0,
       "publishedAt": null,
-      "relativeDate": "2 weeks ago",
+      "relativeDate": "3 weeks ago",
       "lastEditedAt": null,
       "text": "Had a wonderful experience at Tower F (Sunway Children's Specialist Centre) when my kids were admitted recently. From start to finish, the service was truly seamless and reassuring. The doctors were thorough and patient, and the nurses were incredibly gentle, attentive, and caring with my kids. The facilities are tiptop—super clean, modern, and very kid-friendly, which really helped keep the little ones calm and comfortable. Even the food was great! Thank you to the entire team at Tower F for taking such good care of us.",
       "textZh": "",
@@ -2932,7 +2972,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-29T07:57:25.784091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -2956,7 +2996,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Sunway%20Medical%20Centre&query_place_id=ChIJMS_DjYRMzDERM2FzC9R9GXc",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-21T06:59:31.290175+00:00",
+      "lastSeenAt": "2026-12-29T07:57:25.784091+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -17234,6 +17274,11 @@
       "entity": "Prince Court Medical Centre",
       "location": "Prince Court Medical Centre",
       "error": "Prince Court Medical Centre / Prince Court Medical Centre 地点核验失败：唯一匹配数=0；候选=['Prince Court Medical Centre']"
+    },
+    {
+      "entity": "Fortis Healthcare",
+      "location": "Fortis Memorial Research Institute（Gurugram）",
+      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
     },
     {
       "entity": "Fortis Healthcare",
