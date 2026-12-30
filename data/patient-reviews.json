@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-29",
-  "fetched_at": "2026-12-29T07:57:25.784091+00:00",
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T07:42:28.826308+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 4,
-    "cached": 2,
+    "refreshed": 1,
+    "cached": 6,
     "intervalHours": 48.0
   },
   "items": [
@@ -392,7 +392,7 @@
           "reviewCount": 44,
           "ratingDelta": 0.0,
           "reviewCountDelta": 0,
-          "previousDate": "2026-12-24",
+          "previousDate": "2026-12-27",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -433,11 +433,16 @@
               "date": "2026-12-27",
               "rating": 3.4,
               "reviewCount": 44
+            },
+            {
+              "date": "2026-12-30",
+              "rating": 3.4,
+              "reviewCount": 44
             }
           ],
-          "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-          "status": "stale",
-          "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
+          "fetchedAt": "2026-12-30T07:42:28.826308+00:00",
+          "status": "ok",
+          "error": ""
         },
         {
           "key": "dda3a43e17857a5a",
@@ -705,7 +710,7 @@
             }
           ],
           "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -962,7 +967,7 @@
             }
           ],
           "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1155,7 +1160,7 @@
             }
           ],
           "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1389,7 +1394,7 @@
             }
           ],
           "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1727,7 +1732,7 @@
       "reviewCount": 44,
       "ratingDelta": 0.0,
       "reviewCountDelta": 0,
-      "previousDate": "2026-12-24",
+      "previousDate": "2026-12-27",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -1768,11 +1773,16 @@
           "date": "2026-12-27",
           "rating": 3.4,
           "reviewCount": 44
+        },
+        {
+          "date": "2026-12-30",
+          "rating": 3.4,
+          "reviewCount": 44
         }
       ],
-      "fetchedAt": "2026-12-27T06:55:55.347770+00:00",
-      "status": "stale",
-      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
+      "fetchedAt": "2026-12-30T07:42:28.826308+00:00",
+      "status": "ok",
+      "error": ""
     },
     {
       "key": "dda3a43e17857a5a",
@@ -1972,7 +1982,7 @@
         }
       ],
       "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2179,7 +2189,7 @@
         }
       ],
       "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2321,7 +2331,7 @@
         }
       ],
       "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2487,7 +2497,7 @@
         }
       ],
       "fetchedAt": "2026-12-29T07:57:25.784091+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -17274,11 +17284,6 @@
       "entity": "Prince Court Medical Centre",
       "location": "Prince Court Medical Centre",
       "error": "Prince Court Medical Centre / Prince Court Medical Centre 地点核验失败：唯一匹配数=0；候选=['Prince Court Medical Centre']"
-    },
-    {
-      "entity": "Fortis Healthcare",
-      "location": "Fortis Memorial Research Institute（Gurugram）",
-      "error": "Fortis Healthcare / Fortis Memorial Research Institute（Gurugram） 地点核验失败：唯一匹配数=0；候选=['Fortis Memorial Research Institute: Oncology Department']"
     },
     {
       "entity": "Fortis Healthcare",
