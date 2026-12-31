@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T07:42:28.826308+00:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T07:46:29.372351+00:00",
   "baseline": false,
-  "translation_status": "current",
+  "translation_status": "unconfigured",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 1,
-    "cached": 6,
+    "refreshed": 2,
+    "cached": 5,
     "intervalHours": 48.0
   },
   "items": [
@@ -441,7 +441,7 @@
             }
           ],
           "fetchedAt": "2026-12-30T07:42:28.826308+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -640,9 +640,9 @@
       "note": "覆盖官网列出的曼谷 4 个医院实体；逐院采集，按评论数加权汇总，非集团官方评分。",
       "status": "partial",
       "rating": 4.92,
-      "reviewCount": 4969,
+      "reviewCount": 4971,
       "ratingDelta": null,
-      "reviewCountDelta": -11,
+      "reviewCountDelta": -10,
       "newReviewCount": 0,
       "lowRatingNewCount": 0,
       "aggregation": "已监测院区按评论数加权，非集团官方评分",
@@ -724,10 +724,10 @@
           "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
           "rating": 5.0,
-          "reviewCount": 788,
+          "reviewCount": 790,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-25",
+          "reviewCountDelta": 2,
+          "previousDate": "2026-12-28",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -758,10 +758,15 @@
               "date": "2026-12-28",
               "rating": 5.0,
               "reviewCount": 788
+            },
+            {
+              "date": "2026-12-31",
+              "rating": 5.0,
+              "reviewCount": 790
             }
           ],
-          "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-31T07:46:29.372351+00:00",
+          "status": "ok",
           "error": ""
         },
         {
@@ -1246,10 +1251,10 @@
       "note": "",
       "status": "ok",
       "rating": 3.6,
-      "reviewCount": 1616,
+      "reviewCount": 1618,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "newReviewCount": 0,
+      "reviewCountDelta": 2,
+      "newReviewCount": 1,
       "lowRatingNewCount": 0,
       "aggregation": "具体院区评分",
       "locations": [
@@ -1264,10 +1269,10 @@
           "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
           "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
           "rating": 3.6,
-          "reviewCount": 1616,
+          "reviewCount": 1618,
           "ratingDelta": 0.0,
-          "reviewCountDelta": 1,
-          "previousDate": "2026-12-25",
+          "reviewCountDelta": 2,
+          "previousDate": "2026-12-28",
           "snapshots": [
             {
               "date": "2026-12-08",
@@ -1313,10 +1318,15 @@
               "date": "2026-12-28",
               "rating": 3.6,
               "reviewCount": 1616
+            },
+            {
+              "date": "2026-12-31",
+              "rating": 3.6,
+              "reviewCount": 1618
             }
           ],
-          "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-          "status": "cached",
+          "fetchedAt": "2026-12-31T07:46:29.372351+00:00",
+          "status": "ok",
           "error": ""
         }
       ]
@@ -1781,7 +1791,7 @@
         }
       ],
       "fetchedAt": "2026-12-30T07:42:28.826308+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -1996,10 +2006,10 @@
       "address": "Bangkok Heart Hospital, 555 7 Soi Phetchaburi 47, Bang Kapi, Huai Khwang, Bangkok 10310",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Heart%20Hospital&query_place_id=ChIJL9VrrwOf4jARdfjaij1ama8",
       "rating": 5.0,
-      "reviewCount": 788,
+      "reviewCount": 790,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-25",
+      "reviewCountDelta": 2,
+      "previousDate": "2026-12-28",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2030,10 +2040,15 @@
           "date": "2026-12-28",
           "rating": 5.0,
           "reviewCount": 788
+        },
+        {
+          "date": "2026-12-31",
+          "rating": 5.0,
+          "reviewCount": 790
         }
       ],
-      "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-31T07:46:29.372351+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2384,10 +2399,10 @@
       "address": "585 N Bridge Rd, Raffles Hospital, Singapore 188770",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "rating": 3.6,
-      "reviewCount": 1616,
+      "reviewCount": 1618,
       "ratingDelta": 0.0,
-      "reviewCountDelta": 1,
-      "previousDate": "2026-12-25",
+      "reviewCountDelta": 2,
+      "previousDate": "2026-12-28",
       "snapshots": [
         {
           "date": "2026-12-08",
@@ -2433,10 +2448,15 @@
           "date": "2026-12-28",
           "rating": 3.6,
           "reviewCount": 1616
+        },
+        {
+          "date": "2026-12-31",
+          "rating": 3.6,
+          "reviewCount": 1618
         }
       ],
-      "fetchedAt": "2026-12-28T07:49:58.367133+00:00",
-      "status": "cached",
+      "fetchedAt": "2026-12-31T07:46:29.372351+00:00",
+      "status": "ok",
       "error": ""
     },
     {
@@ -2596,6 +2616,31 @@
     }
   ],
   "reviews": [
+    {
+      "id": "160e975233fdfe76:sha256:da353cf8f4146c941e9dee9e",
+      "reviewId": "sha256:da353cf8f4146c941e9dee9e",
+      "entity": "Raffles Medical Group",
+      "location": "Raffles Hospital（Singapore）",
+      "locationKey": "160e975233fdfe76",
+      "rating": 5.0,
+      "publishedAt": null,
+      "relativeDate": "a week ago",
+      "lastEditedAt": null,
+      "text": "I did health screening in December 2026 at Raffles Hospital Bugis. Helpful nurses and receptionists (especially Mrs. Savi at the Wellness section who was so kind and friendly), efficient doctors, relatively quick basic checks, and lounge setup and separate queues for each test. I was also provided with a buffet breakfast which was healthy and delicious. Thank you Raffles Health Screeners.",
+      "textZh": "",
+      "sentiment": "positive",
+      "themes": [
+        "等候时间",
+        "服务态度",
+        "医患沟通"
+      ],
+      "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
+      "source": "Google Maps · 公开网页",
+      "firstSeenAt": "2026-12-31T07:46:29.372351+00:00",
+      "lastSeenAt": "2026-12-31T07:46:29.372351+00:00",
+      "isNew": true,
+      "isUpdated": false
+    },
     {
       "id": "b0e4ff6b92a62b6e:sha256:5ab74bba8523e978ca010b79",
       "reviewId": "sha256:5ab74bba8523e978ca010b79",
@@ -3057,7 +3102,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hospital&query_place_id=ChIJxZfxhbAZ2jER1_HXy0rcJws",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-09T12:26:36.029478+00:00",
-      "lastSeenAt": "2026-12-25T07:29:50.092184+00:00",
+      "lastSeenAt": "2026-12-31T07:46:29.372351+00:00",
       "isNew": false,
       "isUpdated": false
     },
@@ -13801,7 +13846,7 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSWNVWmtlREZRTkVWYVVUUkJVbkJRYTJKcGJHYxAB!2m1!1s0x0:0xb27dc4acbd7f1d7!3m1!1s2@1:CAIQACodChtycF9oOjhIcUZkeDFQNEVaUTRBUnBQa2JpbGc%7C%7C?hl=en-US",
       "source": "Google Maps · 公开网页",
       "firstSeenAt": "2026-12-08T02:32:09.643320+00:00",
-      "lastSeenAt": "2026-12-25T07:29:50.092184+00:00",
+      "lastSeenAt": "2026-12-31T07:46:29.372351+00:00",
       "isNew": false,
       "isUpdated": false
     },
