@@ -11,15 +11,15 @@
   "is_demo": false,
   "status": "partial",
   "collection_status": "ok",
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T07:56:25.707659+00:00",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T07:35:52.035478+00:00",
   "baseline": false,
   "translation_status": "current",
   "method": "公开网页名称与地址核验；每院区少量公开评论；无评论 ID 时按正文去重；不推算相对时间为精确日期；院区轮换刷新",
   "reviewLimit": 3,
   "refresh": {
-    "refreshed": 5,
-    "cached": 2,
+    "refreshed": 0,
+    "cached": 7,
     "intervalHours": 48.0
   },
   "items": [
@@ -446,7 +446,7 @@
             }
           ],
           "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -720,7 +720,7 @@
             }
           ],
           "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         },
         {
@@ -987,7 +987,7 @@
             }
           ],
           "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1185,7 +1185,7 @@
             }
           ],
           "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1429,7 +1429,7 @@
             }
           ],
           "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-          "status": "ok",
+          "status": "cached",
           "error": ""
         }
       ]
@@ -1487,7 +1487,7 @@
           ],
           "pages": 2,
           "status": "stale",
-          "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
+          "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru | Multispeciality Hospital in Bannerghatta Road']"
         }
       ]
     },
@@ -1821,7 +1821,7 @@
         }
       ],
       "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2027,7 +2027,7 @@
         }
       ],
       "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2244,7 +2244,7 @@
         }
       ],
       "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2391,7 +2391,7 @@
         }
       ],
       "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2567,7 +2567,7 @@
         }
       ],
       "fetchedAt": "2027-01-01T07:56:25.707659+00:00",
-      "status": "ok",
+      "status": "cached",
       "error": ""
     },
     {
@@ -2608,7 +2608,7 @@
       ],
       "pages": 2,
       "status": "stale",
-      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
+      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru | Multispeciality Hospital in Bannerghatta Road']"
     },
     {
       "key": "7a74a2c50e31c91d",
@@ -17458,7 +17458,7 @@
     {
       "entity": "Apollo Hospitals",
       "location": "Apollo Hospitals（Bannerghatta Road, Bengaluru）",
-      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru']"
+      "error": "Apollo Hospitals / Apollo Hospitals（Bannerghatta Road, Bengaluru） 地点核验失败：唯一匹配数=0；候选=['Apollo Hospitals, Bengaluru | Multispeciality Hospital in Bannerghatta Road']"
     },
     {
       "entity": "Aster DM Healthcare",
